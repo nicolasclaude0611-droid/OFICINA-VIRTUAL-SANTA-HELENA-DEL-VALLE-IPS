@@ -30,6 +30,9 @@ h1 em{font-style:normal;color:#FFF212}
 .pill{display:inline-flex;align-items:center;gap:18px;background:#FFF212;color:#0A2233;border-radius:999px;padding:22px 40px;font-family:"Eras Bold ITC";font-size:58px;margin-top:30px}
 .eslogan{font-family:"Eras Bold ITC";color:#FFF212;font-size:46px;margin-top:26px}
 .hel{position:absolute;bottom:0}
+.esps{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;margin-top:10px}
+.esp{display:flex;align-items:center;gap:12px;background:#EAF5FC;border-radius:18px;padding:14px 16px;min-height:96px;font-size:30px;line-height:1.15;text-align:left}
+.esp::before{content:"";flex:none;width:14px;height:14px;border-radius:50%;background:#1894D1}
 .angosto{right:330px}
 </style></head><body>
 <section id="h"></section>
@@ -76,8 +79,8 @@ const H={
  'servicios-1':{tag:'Servicios',t:'Medicina general <em>y enfermería</em>',
    c:`${card('Medicina general y enfermería.<br><b>Especialidades:</b> ginecobstetricia, pediatría y medicina interna.','En nuestras 3 sedes')}`,hel:['hablar',640]},
  'servicios-2':{tag:'Servicios',t:'Más <em>especialidades</em>',
-   c:`${card('Medicina del trabajo y laboral.','Valledupar y La Jagua de Ibirico')}
-      ${card('Cardiología, cirugía general, ortopedia y/o traumatología, otorrinolaringología, psiquiatría, reumatología, infectología, medicina física y rehabilitación, medicina física y del deporte, dolor y cuidados paliativos, y toxicología.','Valledupar')}`},
+   c:`${card('<p class="tit">Medicina del trabajo y laboral</p>','Valledupar y La Jagua de Ibirico')}
+      ${`<div class="card"><p class="tit">Solo en Valledupar</p><div class="esps"><div class="esp">Cardiología</div><div class="esp">Cirugía general</div><div class="esp">Ortopedia y/o traumatología</div><div class="esp">Otorrinolaringología</div><div class="esp">Psiquiatría</div><div class="esp">Reumatología</div><div class="esp">Infectología</div><div class="esp">Medicina física y rehabilitación</div><div class="esp">Medicina física y del deporte</div><div class="esp">Dolor y cuidados paliativos</div><div class="esp" style="grid-column:1/span 2;justify-content:center;min-height:0">Toxicología</div></div></div>`}`},
  'servicios-3':{tag:'Servicios',t:'Nutrición, psicología <em>y rehabilitación</em>',
    c:`${card('Nutrición y psicología.','En nuestras 3 sedes')}${card('Fisioterapia, terapia ocupacional y fonoaudiología.','Valledupar y La Jagua de Ibirico')}`,hel:['senalar',600,'left']},
  'servicios-4':{tag:'Servicios',t:'Odontología, optometría <em>y apoyo al paciente</em>',
