@@ -56,7 +56,7 @@ const card=(t,sede)=>`<div class="card">${t}${sede?`<span class="sede">${sede}</
 const HOR='Lunes a viernes: 6:30 a. m. a 12:30 p. m. y 1:30 p. m. a 6:30 p. m.';
 const H={
  'nosotros-1':{tag:'Nosotros',t:'Bienvenido a <em>Santa Helena del Valle IPS</em>',
-   c:`<p class="p" style="margin-right:330px">Hola, soy Helenita y le doy la bienvenida. Somos una IPS de baja y mediana complejidad, con servicios ambulatorios.</p>`,hel:['saludar',780]},
+   c:`<p class="p" style="">Hola, soy Helenita y le doy la bienvenida. Somos una IPS de baja y mediana complejidad, con servicios ambulatorios.</p>`,hel:['saludar',700]},
  'nosotros-2':{tag:'Nosotros',t:'Veinte años <em>a su servicio</em>',
    c:`<p class="p">Veinte años al servicio de las familias del Cesar y La Guajira.</p><div class="cifras">
    <div class="cifra"><b>20</b><span>años de experiencia</span></div><div class="cifra"><b>3</b><span>sedes en el Cesar y La Guajira</span></div>
@@ -67,7 +67,7 @@ const H={
  'nosotros-4':{tag:'Nosotros',t:'Nuestros <em>valores</em>',
    c:`<div class="grid">${item('corazon','Sensibilidad')}${item('balanza','Responsabilidad')}${item('apreton','Respeto')}${item('estrella','Compromiso')}${item('mano','Tolerancia')}${item('ojo','Honestidad')}</div>
    <p class="eslogan">¡La Salud, nuestro compromiso!</p>`,hel:['corazon',620]},
- 'citas-1':{tag:'Citas',t:'Horario y <em>qué llevar</em>',
+ 'citas-1':{lado:1,tag:'Citas',t:'Horario y <em>qué llevar</em>',
    c:`${card(`<p class="tit">Horario</p>${HOR}<br>No atendemos domingos ni festivos.`)}
       ${card(`<p class="tit">Lleve</p>Documento de identidad del paciente y, si aplica, la orden médica y los resultados de exámenes anteriores. Para menores: carné de vacunación y de crecimiento y desarrollo.`)}`,ang:true,hel:['pulgar',600]},
  'citas-2':{tag:'Citas',t:'EPS y <em>convenios</em>',
@@ -90,7 +90,7 @@ const H={
 const sede=(n,dep,dir,img,extra)=>({tag:'Sedes',t:`${n}`,sub:dep,
    c:`<div class="foto"><img src="img/${img}"></div>${card(`<div style="display:flex;gap:18px;align-items:flex-start"><span class="ic">${I.pin}</span><span><b>${dir}</b></span></div>
    <div style="display:flex;gap:18px;align-items:flex-start;margin-top:14px"><span class="ic">${I.reloj}</span><span>${HOR}<br>No atendemos domingos ni festivos.</span></div>`)}
-   <p class="p" style="font-size:36px;margin-right:330px;text-align:left">Cómo llegar: vea el mapa en <b>www.santahelenadelvalleips.com</b></p>`,hel:['invitar',440],sedes:true});
+   <p class="p" style="font-size:36px;text-align:left">Cómo llegar: vea el mapa en <b>www.santahelenadelvalleips.com</b></p>`,sedes:true});
 H['sedes-1']=sede('Valledupar','Cesar · sede principal','Carrera 11 # 14-34','valledupar.jpg');
 H['sedes-2']=sede('La Jagua de Ibirico','Cesar','Carrera 3A # 8-17','la-jagua.jpg');
 H['sedes-3']=sede('San Juan del Cesar','La Guajira','Calle 7 # 9-73','san-juan.jpg');
@@ -106,12 +106,27 @@ H['pqrs-1']={tag:'PQRS',t:'Nuestro <em>correo de PQRS</em>',
    c:`${card(`<div style="display:flex;gap:20px;align-items:center"><span class="ic" style="width:90px;height:90px">${I.sobre.replace(/38/g,'54')}</span><b style="font-size:33px;color:#1894D1">siau@santahelenadelvalleips.com</b></div><p style="margin-top:16px;text-align:left">Sistema de Información y Atención al Usuario, con copia a <b>calidad@santahelenadelvalleips.com</b>.</p>`)}
    <p class="p">Peticiones, quejas, reclamos, sugerencias y felicitaciones.</p>`,hel:['senalar',600,'left']};
 H['pqrs-2']={tag:'PQRS',t:'Nuestro <em>compromiso</em>',
-   c:`<p class="p" style="margin-right:330px;font-size:46px">Respondemos dentro de los términos de ley. Su opinión nos ayuda a mejorar la atención.</p>`,hel:['corazon',760]};
+   c:`<p class="p" style="font-size:46px">Respondemos dentro de los términos de ley. Su opinión nos ayuda a mejorar la atención.</p>`,hel:['corazon',700]};
 
 const id=new URLSearchParams(location.search).get('id')||'nosotros-1', d=H[id];
-let h=`<img class="marca" src="img/icono-margarita-con-S-transparente.png"><img class="logo" src="img/logo-con-lema-transparente.png">`;
+let h=`<img class="logo" src="img/logo-con-lema-transparente.png">`;
 h+=`<div class="cont${d.ang?' angosto':''}"><span class="tag">${d.tag}</span><h1>${d.t}</h1>${d.sub?`<p style="font-size:34px;color:#EAF5FC;margin-top:8px">${d.sub}</p>`:''}${d.c}</div>`;
 if(d.hel){const [pose,alto,lado]=d.hel; h+=`<img class="hel" src="img/helenita-${pose}.png" style="height:${alto}px;${lado==='left'?'left:-20px':'right:-10px'}">`;}
 document.getElementById('h').innerHTML=h;
 window.IDS=Object.keys(H);
+// llenar el espacio: agranda (o achica) el bloque de contenido hasta ocupar el alto disponible
+addEventListener('load',()=>{
+ const c=document.querySelector('.cont'), hel=document.querySelector('.hel');
+ const TOP=470, W0=c.getBoundingClientRect().width;
+ let abajo=1670; if(hel&&!d.lado) abajo=Math.min(1670,1920-hel.getBoundingClientRect().height+30);
+ const avail=abajo-TOP; let k=1;
+ const alto=()=>c.getBoundingClientRect().height;
+ const mr=()=>document.querySelectorAll('[data-mr]').forEach(e=>e.style.marginRight=(330/k)+'px');
+ for(let i=0;i<60;i++){ c.style.zoom=k; mr(); c.style.width=(W0/k)+'px'; c.style.right='auto';
+   const hh=alto(); if(hh>avail && k>0.75){k-=0.02;continue;} if(hh<avail*0.97 && k<1.5){k+=0.02;continue;} break; }
+ while(alto()>avail && k>0.75){k-=0.01;c.style.zoom=k;mr();c.style.width=(W0/k)+'px';}
+ document.querySelectorAll('[data-mr]').forEach(e=>e.style.marginRight=(330/k)+'px');
+ c.style.top=(TOP+Math.max(0,(avail-alto())/2))/k+'px';
+ document.body.dataset.listo=1;
+});
 </script></body></html>
