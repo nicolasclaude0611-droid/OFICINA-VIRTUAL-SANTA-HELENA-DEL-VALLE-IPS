@@ -19,8 +19,8 @@ S = 720
 ESCALA = 0.87                      # tamaño de Helenita dentro del cuadro (deja espacio arriba para el gorro)
 # Colocación del gorro sobre el primer cuadro (coordenadas del video original de 720 px)
 CABEZA = (250, 15, 460, 210)       # zona que se sigue: x0, y0, x1, y1
-ALA_CENTRO = (362, 70)              # centro del borde blanco: centrado en la cabeza, justo sobre el flequillo, cejas visibles
-ALA_ANCHO = 162                    # ancho del borde blanco en px (≈ ancho de la cabeza)
+ALA_CENTRO = (356, 70)              # centro del borde blanco: centrado en la cabeza, justo sobre el flequillo, cejas visibles
+ALA_ANCHO = 170                    # ancho del borde blanco en px (≈ ancho de la cabeza)
 ALA_GIRO = -1                      # grados (positivo = inclinado hacia la derecha de la imagen)
 ALA_CURVA = 18                     # px que bajan los extremos del ala para que abrace la cabeza
 # Medidos el 29-nov sobre la imagen que Nicolas mandó como «así debe quedar» (gorro centrado y derecho);
