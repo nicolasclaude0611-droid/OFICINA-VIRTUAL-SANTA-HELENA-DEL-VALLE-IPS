@@ -9,7 +9,7 @@ debe tener en cuenta.»
 1. **Alimentación:** «Las comidas de temporada suelen ser altas en sal, grasa y azúcar. Si usted tiene
    hipertensión arterial o diabetes, estos excesos pueden elevar su presión y su glucosa. Modere las porciones y
    no se salte comidas.»
-2. **Hidratación:** «Con el calor del Cesar y La Guajira, la deshidratación aparece rápido, sobre todo en niños y
+2. **Hidratación:** «Con el calor de la región, la deshidratación aparece rápido, sobre todo en niños y
    adultos mayores. Beba agua con frecuencia, aunque no sienta sed.»
 3. **Alcohol y medicamentos:** «El alcohol puede interactuar con medicamentos como analgésicos, antibióticos,
    antihipertensivos y los que controlan la glucosa, y reducir su efecto o causar reacciones. Consulte a su
@@ -23,4 +23,4 @@ debe tener en cuenta.»
 compromiso!»
 **Solo en pantalla (no se lee):** WhatsApp 311 339 8988 · www.santahelenadelvalleips.com
 
-Notas de voz: escribir «Elenita» si se nombra; «Ce-sár» para el departamento.
+Notas de voz: escribir «Elenita» si se nombra;
