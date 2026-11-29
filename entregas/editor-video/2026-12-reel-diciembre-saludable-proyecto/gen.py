@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Reel «Diciembre saludable con Helenita» (9:16, 1080×1920, HyperFrames). Escribe fuentes/reel.html.
 Guion aprobado por Nicolas (29-nov-2026): entregas/copies-redes/2026-11-29-guion-reel-diciembre-saludable.md.
-Helenita con el gorro navideño aprobado; teléfono y web solo en pantalla. Paleta del manual de marca; ilustraciones
+Helenita con el gorro navideño, solo en el gancho y el cierre (voz en off en los consejos); teléfono y web solo en pantalla.
+Fondo de la campaña de la Vacunatón (Creativo Instagram). Música: «Jingle Bells Calm» – Kevin MacLeod (CC BY 4.0). Paleta del manual de marca; ilustraciones
 en colores naturales. Fuentes Eras con licencia en assets/fonts/*.TTF (ignoradas por git).
 Uso: python3 gen.py → cp fuentes/reel.html index.html → hyperframes check / render.
 """
@@ -176,11 +177,11 @@ FLECHA_ARRIBA = svg('0 0 80 100', '<path d="M40 6 L74 46 H52 V94 H28 V46 H6 Z" f
 TENSIOMETRO = svg('0 0 120 120', '<circle cx="60" cy="60" r="52" fill="#FFFFFF" stroke="#1894D1" stroke-width="8"/>'
                   '<path d="M24 74 A40 40 0 0 1 96 74" fill="none" stroke="#E3EBF0" stroke-width="10"/>'
                   '<path d="M60 64 L88 40" stroke="#E5383B" stroke-width="7" stroke-linecap="round"/><circle cx="60" cy="64" r="8" fill="#0A2233"/>'
-                  '<text x="60" y="100" text-anchor="middle" font-family="Eras Bold, sans-serif" font-size="16" fill="#0A2233">PRESIÓN</text>')
+                  '')
 GLUCOMETRO = svg('0 0 100 140', '<rect x="10" y="6" width="80" height="128" rx="18" fill="#FFFFFF" stroke="#1894D1" stroke-width="7"/>'
                  '<rect x="22" y="22" width="56" height="40" rx="6" fill="#DFF1FA"/>'
                  '<text x="50" y="50" text-anchor="middle" font-family="Eras Bold, sans-serif" font-size="20" fill="#E5383B">↑</text>'
-                 '<text x="50" y="100" text-anchor="middle" font-family="Eras Bold, sans-serif" font-size="15" fill="#0A2233">GLUCOSA</text>')
+                 '')
 
 SOL = svg('0 0 200 200', ''.join(f'<rect x="96" y="6" width="8" height="34" rx="4" fill="#FFCC29" transform="rotate({k * 30} 100 100)"/>' for k in range(12))
           + '<circle cx="100" cy="100" r="54" fill="#FFCC29"/><circle cx="100" cy="100" r="44" fill="#FFE07A"/>')
@@ -360,22 +361,20 @@ def ilustracion(n, v, sid):
     return h
 
 
+CAJAS = {1: (60, 1000, 700, 1150), 2: (60, 1010, 610, 1110), 3: (160, 970, 720, 1010), 4: (80, 970, 730, 1070), 5: (80, 920, 720, 1130)}
+
+
 def construir():
     H, tramos_h, faltan = [], [], []
     # Gancho
     vg = Voz('dic-gancho', GANCHO, 0.6, ['Diciembre', 'salud', 'vacaciones.', '5', 'cosas'])
     fin = vg.fin + 0.5
     subtitulos(vg, fin - 0.1)
-    esferas = ''.join(obj(f'esf{k}', ESFERA(c), x, y, 110, 132) for k, (c, x, y) in
-                      enumerate([('#1894D1', 70, 520), ('#FFCC29', 900, 560), ('#FFFFFF', 860, 1000), ('#FFF212', 110, 960)]))
-    H.append(f'<div class="esc" id="e0">{esferas}<div id="g-tit" class="obj gtit">DICIEMBRE<br><span>SALUDABLE</span></div>'
+    H.append(f'<div class="esc" id="e0"><div id="g-tit" class="obj gtit">Diciembre<br><span>saludable</span></div>'
              f'<div id="g-five" class="obj gfive"><b>5</b> cosas que debe tener en cuenta</div></div>')
     TL.append('tl.set("#e0", {opacity:1}, 0);')
     pop('#g-tit', 0.2, 0.7, desde='{opacity:0,scale:0.3,rotation:-8}', hasta='opacity:1,scale:1,rotation:-3', ease='back.out(1.5)')
     sfx('sparkle', 0.2, 1.5, 0.35)
-    for k in range(4):
-        pop(f'#esf{k}', 0.5 + k * 0.15, 0.5, sonido=False, desde='{opacity:0,y:-200}', ease='bounce.out')
-        TL.append(f'tl.to("#esf{k}", {{rotation:{8 if k % 2 else -8},duration:1.4,yoyo:true,repeat:5,ease:"sine.inOut",transformOrigin:"50% 0%"}}, {1.2 + k * 0.2:.2f});')
     pop('#g-five', vg.W('cuento') - 0.1, 0.5)
     tramos_h.append((0.0, fin, 'saludar'))
     TL.append(f'tl.to("#e0", {{opacity:0,x:-160,duration:0.3,ease:"power2.in"}}, {fin - 0.3:.2f});')
@@ -391,19 +390,23 @@ def construir():
             faltan.append(c['voz'])
         fin = v.fin + 1.2
         subtitulos(v, fin - 0.15)
-        chips = ''.join(f'<div id="{sid}-c{k}" class="obj chip" style="top:{1185 + k * 150}px"><i>✓</i><span>{txt}</span></div>' for k, (txt, _) in enumerate(c['chips']))
+        chips = ''.join(f'<div id="{sid}-c{k}" class="obj chip" style="top:{1290 + k * 140}px"><i>✓</i><span>{txt}</span></div>' for k, (txt, _) in enumerate(c['chips']))
+        x0, x1, y0, y1 = CAJAS[c['n']]
+        sc = min(1000 / (x1 - x0), 560 / (y1 - y0), 1.4)
+        tx, ty = 540 - sc * (x0 + x1) / 2, 975 - sc * (y0 + y1) / 2
         H.append(f'<div class="esc" id="{sid}"><div id="{sid}-tit" class="obj ctit"><b>{c["n"]}</b><span>{c["titulo"]}</span></div>'
-                 + ilustracion(c['n'], v, sid) + chips + '</div>')
+                 f'<div class="lienzo" style="transform:translate({tx:.0f}px,{ty:.0f}px) scale({sc:.3f})">' + ilustracion(c['n'], v, sid) + '</div>' + chips + '</div>')
         TL.append(f'tl.fromTo("#{sid}", {{opacity:0,x:160}}, {{opacity:1,x:0,duration:0.45,ease:"power3.out",immediateRender:false}}, {ini - 0.05:.2f});')
         sfx('whoosh-short', ini - 0.05, 0.5, 0.2)
         TL.append(f'tl.to("#{sid}", {{opacity:0,x:-160,duration:0.32,ease:"power2.in"}}, {fin - 0.3:.2f});')
         pop(f'#{sid}-tit', ini + 0.1, 0.5, desde='{opacity:0,scale:0.5,y:-40}', ease='back.out(1.7)')
-        TL.append(f'tl.to("#dot{c["n"]}", {{backgroundColor:"#FFF212",scale:1.3,duration:0.3}}, {ini + 0.1:.2f});')
-        TL.append(f'tl.to("#dot{c["n"]}", {{scale:1,duration:0.2}}, {ini + 0.4:.2f});')
+        TL.append(f'tl.set("#cnt{c["n"]}", {{opacity:1}}, {ini + 0.05:.2f});')
+        TL.append(f'tl.fromTo("#cnt{c["n"]}", {{scale:1.5}}, {{scale:1,duration:0.35,ease:"back.out(2)",immediateRender:false}}, {ini + 0.05:.2f});')
+        if c['n'] > 1:
+            TL.append(f'tl.set("#cnt{c["n"] - 1}", {{opacity:0}}, {ini + 0.05:.2f});')
         for k, (_, ancla) in enumerate(c['chips']):
             pop(f'#{sid}-c{k}', v.W(ancla) - 0.2, 0.4, sonido=False, desde='{opacity:0,x:80}', ease='power3.out')
             sfx('chime', v.W(ancla) - 0.2, 1.0, 0.2)
-        tramos_h.append((ini, fin, c['anim']))
         t = fin
 
     # Cierre
@@ -437,14 +440,14 @@ def construir():
             HEL.append(f'<video id="h{len(HEL)}" class="anim clip" src="assets/helenita/{anim}.webm" data-start="{a + n * 5.0:.2f}" data-duration="{seg:.2f}" data-track-index="5" muted playsinline></video>')
             n += 1
     TL.insert(0, 'tl.fromTo("#guia", {opacity:0,y:120}, {opacity:1,y:0,duration:0.6,ease:"power3.out",immediateRender:false}, 0.1);')
-    estrellas = ''.join(f'<div class="estr" id="st{k}" style="left:{x}px;top:{y}px;width:{s}px;height:{s}px">{svg("0 0 100 100", estrella(50, 50, 48, c))}</div>'
-                        for k, (x, y, s, c) in enumerate([(60, 120, 34, '#FFF212'), (980, 90, 26, '#FFFFFF'), (930, 640, 30, '#FFCC29'),
-                                                          (40, 700, 22, '#FFFFFF'), (1000, 1400, 28, '#FFF212'), (520, 1500, 20, '#FFFFFF')]))
-    for k in range(6):
-        TL.append(f'tl.fromTo("#st{k}", {{opacity:0.25,scale:0.8}}, {{opacity:0.9,scale:1.15,duration:{1.3 + k * 0.2:.1f},yoyo:true,repeat:{int(total / (1.3 + k * 0.2)) - 1},ease:"sine.inOut",immediateRender:false}}, {k * 0.3:.1f});')
-    AUD.append(f'<audio id="musica" class="clip" src="assets/bgm/the-corporate-upbeat.mp3" data-start="0" data-duration="{total:.2f}" data-media-start="4" data-track-index="12" data-volume="0.05" data-fade-in="0.5" data-fade-out="2"></audio>')
+    TL.append(f'tl.fromTo("#nieve", {{y:-1920}}, {{y:0,duration:30,ease:"none",repeat:{int(total / 30) + 1},immediateRender:false}}, 0);')
+    TL.append(f'tl.fromTo("#esferas", {{rotation:-0.6}}, {{rotation:0.6,duration:2.2,yoyo:true,repeat:{int(total / 2.2)},ease:"sine.inOut",immediateRender:false}}, 0);')
+    # Helenita solo en el gancho y el cierre: sale durante los consejos
+    TL.append(f'tl.to("#guia", {{opacity:0,y:260,duration:0.4,ease:"power2.in"}}, {tramos_h[0][1] - 0.45:.2f});')
+    TL.append(f'tl.to("#guia", {{opacity:1,y:0,duration:0.5,ease:"power3.out"}}, {tramos_h[1][0] - 0.1:.2f});')
+    AUD.append(f'<audio id="musica" class="clip" src="assets/bgm/jingle-bells-calm.mp3" data-start="0" data-duration="{total:.2f}" data-track-index="12" data-volume="0.12" data-fade-in="0.5" data-fade-out="2.5"></audio>')
     escenas_ini = vg.fin + 0.4
-    dots = ''.join(f'<i id="dot{k + 1}"></i>' for k in range(len(CONSEJOS)))
+    dots = ''.join(f'<b id="cnt{k + 1}">{k + 1}/{len(CONSEJOS)}</b>' for k in range(len(CONSEJOS)))
     css = open(os.path.join(AQUI, 'estilo.css'), encoding='utf-8').read()
     doc = f'''<!doctype html>
 <html lang="es">
@@ -457,19 +460,17 @@ def construir():
 <body>
 <!-- Diciembre saludable con Helenita · generado con gen.py -->
 <div id="root" data-composition-id="reel" data-start="0" data-duration="{total:.2f}" data-width="1080" data-height="1920" data-layout-allow-overflow>
-<div id="fondo"></div>
-<img id="flor" src="assets/img/flor.png" alt="" />
-<div id="puntos"></div>
-{estrellas}
+<img id="fondo" src="assets/img/capa-1-degradado.png" alt="" />
+<div id="nieve"><img src="assets/img/capa-2-nieve.png" alt="" /><img src="assets/img/capa-2-nieve.png" alt="" /></div>
+<img id="esferas" src="assets/img/capa-3-esferas-estrellas.png" alt="" />
 {''.join(H)}
-<div id="progreso"><span>DICIEMBRE SALUDABLE</span>{dots}</div>
+<div id="progreso"><span>DICIEMBRE SALUDABLE</span><em>{dots}</em></div>
 {chr(10).join(SUB)}
 <div id="guia">{''.join(HEL)}</div>
 {chr(10).join(AUD)}
 </div>
 <script>
 const tl = gsap.timeline({{ paused: true }});
-tl.fromTo("#flor", {{rotation:0}}, {{rotation:40, duration:{total:.2f}, ease:"none", immediateRender:false}}, 0);
 tl.fromTo("#progreso", {{opacity:0}}, {{opacity:1,duration:0.4,immediateRender:false}}, {escenas_ini:.2f});
 {chr(10).join(TL)}
 window.__timelines["reel"] = tl;
