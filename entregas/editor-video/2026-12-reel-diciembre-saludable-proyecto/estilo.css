@@ -68,3 +68,4 @@ svg { display: block; width: 100%; height: 100%; overflow: visible; }
 /* Helenita con gorro, anclada al borde de abajo */
 #guia { position: absolute; left: -150px; top: 1100px; width: 820px; height: 820px; opacity: 0; }
 #guia .anim { position: absolute; left: 0; top: 0; width: 820px; height: 820px; }
+.nota-p { font-family: "Eras Demi", sans-serif; font-size: 30px; color: #FFCC29; }

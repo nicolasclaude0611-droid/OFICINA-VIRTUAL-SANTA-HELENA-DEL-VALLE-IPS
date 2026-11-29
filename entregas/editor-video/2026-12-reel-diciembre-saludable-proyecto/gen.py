@@ -292,7 +292,7 @@ def ilustracion(n, v, sid):
              + obj(f'{sid}-gra', GOTA_GRASA, 860, 720, 120, 168) + obj(f'{sid}-azu', AZUCAR, 800, 940, 190, 163)
              + tag(f'{sid}-t1', 80, 940, 'SAL') + tag(f'{sid}-t2', 850, 900, 'GRASA') + tag(f'{sid}-t3', 790, 1110, 'AZÚCAR')
              + obj(f'{sid}-ten', TENSIOMETRO, 70, 760, 230, 230) + obj(f'{sid}-f1', FLECHA_ARRIBA, 240, 720, 80, 100)
-             + obj(f'{sid}-glu', GLUCOMETRO, 820, 740, 150, 210) + obj(f'{sid}-f2', FLECHA_ARRIBA, 940, 700, 80, 100)
+             + obj(f'{sid}-glu', GLUCOMETRO, 820, 740, 150, 210) + obj(f'{sid}-f2', FLECHA_ARRIBA, 890, 690, 80, 100)
              + tag(f'{sid}-t4', 60, 1010, 'PRESIÓN', '#FFFFFF') + tag(f'{sid}-t5', 790, 970, 'GLUCOSA', '#FFFFFF'))
         pop(p('plato'), v.t - 0.3, 0.55)
         for a, b, w in [('sal', 't1', 'sal'), ('gra', 't2', 'grasa'), ('azu', 't3', 'azúcar')]:
@@ -310,7 +310,7 @@ def ilustracion(n, v, sid):
         TL.append(f'tl.to(["{p("ten")}","{p("glu")}","{p("f1")}","{p("f2")}","{p("t4")}","{p("t5")}"], {{opacity:0,scale:0.6,duration:0.3}}, {tm:.2f});')
         TL.append(f'tl.to("{p("plato")}", {{scale:0.72,duration:0.6,ease:"power2.inOut"}}, {tm + 0.2:.2f});')
     elif n == 2:
-        h = (obj(f'{sid}-sol', SOL, 760, 610, 250, 250) + obj(f'{sid}-vaso', VASO, 420, 720, 260, 357)
+        h = (obj(f'{sid}-sol', SOL, 720, 620, 240, 240) + obj(f'{sid}-vaso', VASO, 420, 720, 260, 357)
              + ''.join(obj(f'{sid}-g{k}', GOTA, x, y, 60, 80) for k, (x, y) in enumerate([(720, 900), (780, 1000), (700, 1050)]))
              + obj(f'{sid}-fam', FAMILIA_EDADES, 60, 860, 330, 206)
              + tag(f'{sid}-t1', 90, 1080, 'NIÑOS Y ADULTOS MAYORES', '#FFFFFF'))
@@ -342,8 +342,8 @@ def ilustracion(n, v, sid):
         pop(p('x'), v.W('conduzca') - 0.05, 0.35)
     elif n == 4:
         h = (obj(f'{sid}-pst', PASTILLERO, 80, 730, 520, 220) + tag(f'{sid}-t1', 110, 975, 'SIN SUSPENDER', '#FFFFFF')
-             + obj(f'{sid}-mal', MALETA, 640, 740, 230, 256) + obj(f'{sid}-for', FORMULA, 820, 860, 150, 190)
-             + tag(f'{sid}-t2', 640, 1030, 'EQUIPAJE DE MANO', '#FFFFFF'))
+             + obj(f'{sid}-mal', MALETA, 640, 740, 230, 256) + obj(f'{sid}-for', FORMULA, 780, 860, 150, 190)
+             + tag(f'{sid}-t2', 590, 1060, 'EQUIPAJE DE MANO', '#FFFFFF'))
         pop(p('pst'), v.W('tratamiento') - 0.2, 0.5, desde='{opacity:0,scale:0.4,x:200}', hasta='opacity:1,scale:1,x:200')
         pop(p('t1'), v.W('suspenda'), 0.3, sonido=False, desde='{opacity:0,scale:0.4,x:200}', hasta='opacity:1,scale:1,x:200')
         TL.append(f'tl.to(["{p("pst")}","{p("t1")}"], {{x:0,duration:0.5,ease:"power3.inOut"}}, {v.W("viajes") - 0.45:.2f});')
@@ -352,8 +352,9 @@ def ilustracion(n, v, sid):
         pop(p('for'), v.W('fórmula') - 0.15, 0.45, desde='{opacity:0,y:60,rotation:-20}', hasta='opacity:1,y:0,rotation:8,scale:1', ease='back.out(1.6)')
     else:
         h = (obj(f'{sid}-avi', AVION, 80, 720, 360, 229) + obj(f'{sid}-car', CARNET, 560, 720, 360, 260)
-             + obj(f'{sid}-jer', JERINGA, 120, 980, 330, 132)
-             + tag(f'{sid}-t1', 540, 1010, 'INFLUENZA', '#FFFFFF') + tag(f'{sid}-t2', 540, 1080, 'FIEBRE AMARILLA · SEGÚN EL DESTINO', '#FFCC29'))
+             + obj(f'{sid}-jer', JERINGA, 110, 990, 330, 132)
+             + tag(f'{sid}-t1', 500, 1000, 'INFLUENZA', '#FFFFFF') + tag(f'{sid}-t2', 500, 1065, 'FIEBRE AMARILLA', '#FFCC29')
+             + f'<div id="{sid}-t3" class="obj nota-p" style="left:500px;top:1130px">según el destino</div>')
         pop(p('avi'), v.t - 0.2, 0.8, desde='{opacity:0,x:-200,y:160,rotation:12}', hasta='opacity:1,x:240,y:0,rotation:-6,scale:1.1', ease='power3.out')
         TL.append(f'tl.to("{p("avi")}", {{x:0,rotation:0,scale:1,duration:0.55,ease:"power3.inOut"}}, {v.W("esquema") - 0.6:.2f});')
         sfx('whoosh', v.t - 0.2, 0.6, 0.25)
@@ -361,6 +362,7 @@ def ilustracion(n, v, sid):
         pop(p('jer'), v.W('influenza') - 0.3, 0.45, desde='{opacity:0,x:-120}', ease='power3.out')
         pop(p('t1'), v.W('influenza') - 0.05, 0.35, sonido=False)
         pop(p('t2'), v.W('fiebre') - 0.05, 0.35)
+        pop(p('t3'), v.W('fiebre') + 0.3, 0.3, sonido=False)
     return h
 
 
