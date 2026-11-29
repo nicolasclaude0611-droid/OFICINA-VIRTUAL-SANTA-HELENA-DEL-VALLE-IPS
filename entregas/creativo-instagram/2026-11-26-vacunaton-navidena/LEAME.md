@@ -17,3 +17,9 @@ Encargo directo del Agente Copies Redes con texto aprobado por Nicolas
 - Pantalla 2: sello «GRATIS para toda la familia» abajo a la izquierda. Pantallas 3 y recordatorio: tarjeta
   «Lleve: carné de vacunación · documento de identidad» con íconos.
 - Gorro (versión final del montaje): centrado en la cabeza, ala curvada que baja a los lados, sombra suave sobre el flequillo y color armonizado. Script: `fuente/gorro-montaje.py` (parámetros 368 77 168 0 18).
+
+## Estado
+Nicolas eligió la **variación A (navideña)** el 29 nov 2026. Subida a Drive:
+- «01 Posts / 2026-11 Noviembre / 2026-11-26 Vacunatón Navideña»: post + caption (documento de Google).
+- «03 Historias / 2026-11 Noviembre / 2026-11-26 Vacunatón Navideña»: historias 1, 2 y 3 + recordatorio del viernes 11 dic.
+La variación B queda solo en el repositorio (no aprobada).
