@@ -85,6 +85,10 @@ Público amplio: lenguaje claro y letra grande.
 - Cabello castaño rojizo con flequillo, trenza y cola de caballo ondulada sobre el hombro derecho; ojos cafés
   grandes; scrub y pantalón **azul rey**, cuello mao, escote en V, logo bordado en el pecho.
 - Habla en primera persona, amable, de usted: «Hola, soy Helenita. Con gusto le acompaño…».
+- **Habla como profesional de la salud** (pedido de Nicolas, 29 nov 2026): con términos correctos y precisos
+  (hipertensión arterial, diabetes, tratamiento, interacción con medicamentos, deshidratación…) explicados en
+  palabras claras para el paciente. Nada genérico ni infantil («si toma algo»), pero tampoco técnico de más.
+  Recomendaciones generales con respaldo, nunca indicaciones personales; datos «por validar con el área médica».
 - **Voz (ElevenLabs):** «Valeria - Friendly Woman» (id `JddqVF50ZSIR7SRbJE6u`), modelo `eleven_v4`.
   Para que la pronuncie bien escribe **«Elenita»** en el texto de la voz (H muda).
 - Imágenes en `marca/img/helenita/`: `helenita-referencia.jpg` (cuerpo), `helenita-closeup.jpg` (rostro) y poses
