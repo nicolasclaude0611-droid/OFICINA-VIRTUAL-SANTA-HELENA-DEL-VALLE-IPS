@@ -2,7 +2,7 @@
 """Reel «Diciembre saludable con Helenita» (9:16, 1080×1920, HyperFrames). Escribe fuentes/reel.html.
 Guion aprobado por Nicolas (29-nov-2026): entregas/copies-redes/2026-11-29-guion-reel-diciembre-saludable.md.
 Helenita con el gorro navideño, solo en el gancho y el cierre (voz en off en los consejos); teléfono y web solo en pantalla.
-Fondo de la campaña de la Vacunatón (Creativo Instagram). Música: «Jingle Bells Calm» – Kevin MacLeod (CC BY 4.0). Paleta del manual de marca; ilustraciones
+Fondo de la campaña de la Vacunatón (Creativo Instagram). Música: «Jingle Bells» – Kevin MacLeod (CC BY 4.0). Paleta del manual de marca; ilustraciones
 en colores naturales. Fuentes Eras con licencia en assets/fonts/*.TTF (ignoradas por git).
 Uso: python3 gen.py → cp fuentes/reel.html index.html → hyperframes check / render.
 """
@@ -389,18 +389,19 @@ def construir():
     for c in CONSEJOS:
         sid = f'e{c["n"]}'
         ini = t
-        v = Voz(c['voz'], c['texto'], ini + 0.6, c['claves'])
+        v = Voz(c['voz'] + '-r', c['texto'], ini + 0.35, c['claves'])  # voz en off un 8 % más rápida
         if v.falta:
             faltan.append(c['voz'])
-        fin = v.fin + 1.2
+        fin = v.fin + 0.75
         subtitulos(v, fin - 0.15)
         chips = ''.join(f'<div id="{sid}-c{k}" class="obj chip" style="top:{1290 + k * 140}px"><i>✓</i><span>{txt}</span></div>' for k, (txt, _) in enumerate(c['chips']))
         x0, x1, y0, y1 = CAJAS[c['n']]
         sc = min(1000 / (x1 - x0), 560 / (y1 - y0), 1.4)
         tx, ty = 540 - sc * (x0 + x1) / 2, 975 - sc * (y0 + y1) / 2
         H.append(f'<div class="esc" id="{sid}"><div id="{sid}-tit" class="obj ctit"><b>{c["n"]}</b><span>{c["titulo"]}</span></div>'
-                 f'<div class="lienzo" style="transform:translate({tx:.0f}px,{ty:.0f}px) scale({sc:.3f})">' + ilustracion(c['n'], v, sid) + '</div>' + chips + '</div>')
-        TL.append(f'tl.fromTo("#{sid}", {{opacity:0,x:160}}, {{opacity:1,x:0,duration:0.45,ease:"power3.out",immediateRender:false}}, {ini - 0.05:.2f});')
+                 f'<div class="zoom" id="{sid}-z"><div class="lienzo" style="transform:translate({tx:.0f}px,{ty:.0f}px) scale({sc:.3f})">' + ilustracion(c['n'], v, sid) + '</div></div>' + chips + '</div>')
+        TL.append(f'tl.fromTo("#{sid}", {{opacity:0,x:220}}, {{opacity:1,x:0,duration:0.35,ease:"power3.out",immediateRender:false}}, {ini - 0.05:.2f});')
+        TL.append(f'tl.fromTo("#{sid}-z", {{scale:0.96}}, {{scale:1.07,duration:{fin - ini:.2f},ease:"none",immediateRender:false}}, {ini:.2f});')
         sfx('whoosh-short', ini - 0.05, 0.5, 0.2)
         TL.append(f'tl.to("#{sid}", {{opacity:0,x:-160,duration:0.32,ease:"power2.in"}}, {fin - 0.3:.2f});')
         pop(f'#{sid}-tit', ini + 0.1, 0.5, desde='{opacity:0,scale:0.5,y:-40}', ease='back.out(1.7)')
@@ -418,7 +419,7 @@ def construir():
     vc = Voz('dic-cierre-boca-audio', CIERRE, ini + 0.5, ['control.', 'Salud,', 'compromiso!'])
     if vc.falta:
         faltan.append('dic-cierre')
-    fin = vc.fin + 2.6
+    fin = vc.fin + 1.9
     subtitulos(vc, fin - 0.1)
     H.append('<div class="esc" id="ec"><img id="c-logo" class="obj" src="assets/img/logo-lema.png" alt="Santa Helena del Valle IPS" />'
              '<div id="c-txt" class="obj ctxt">Antes de las fiestas, <b>agende su control</b></div>'
@@ -445,12 +446,12 @@ def construir():
             HEL.append(f'<video id="h{len(HEL)}" class="anim clip" src="assets/helenita/{anim}.webm" data-start="{a + n * trozo:.2f}" data-duration="{seg:.2f}" data-track-index="5" muted playsinline></video>')
             n += 1
     TL.insert(0, 'tl.fromTo("#guia", {opacity:0,y:120}, {opacity:1,y:0,duration:0.6,ease:"power3.out",immediateRender:false}, 0.1);')
-    TL.append(f'tl.fromTo("#nieve", {{y:-1920}}, {{y:0,duration:30,ease:"none",repeat:{int(total / 30) + 1},immediateRender:false}}, 0);')
+    TL.append(f'tl.fromTo("#nieve", {{y:-1920}}, {{y:0,duration:18,ease:"none",repeat:{int(total / 18) + 1},immediateRender:false}}, 0);')
     TL.append(f'tl.fromTo("#esferas", {{rotation:-0.6}}, {{rotation:0.6,duration:2.2,yoyo:true,repeat:{int(total / 2.2)},ease:"sine.inOut",immediateRender:false}}, 0);')
     # Helenita solo en el gancho y el cierre: sale durante los consejos
     TL.append(f'tl.to("#guia", {{opacity:0,y:260,duration:0.4,ease:"power2.in"}}, {tramos_h[0][1] - 0.45:.2f});')
     TL.append(f'tl.to("#guia", {{opacity:1,y:0,duration:0.5,ease:"power3.out"}}, {tramos_h[1][0] - 0.1:.2f});')
-    AUD.append(f'<audio id="musica" class="clip" src="assets/bgm/jingle-bells-calm.mp3" data-start="0" data-duration="{total:.2f}" data-track-index="12" data-volume="0.12" data-fade-in="0.5" data-fade-out="2.5"></audio>')
+    AUD.append(f'<audio id="musica" class="clip" src="assets/bgm/jingle-bells.mp3" data-start="0" data-duration="{total:.2f}" data-track-index="12" data-volume="0.06" data-fade-in="0.5" data-fade-out="2.5"></audio>')
     escenas_ini = vg.fin + 0.4
     dots = ''.join(f'<b id="cnt{k + 1}">{k + 1}/{len(CONSEJOS)}</b>' for k in range(len(CONSEJOS)))
     css = open(os.path.join(AQUI, 'estilo.css'), encoding='utf-8').read()

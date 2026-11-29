@@ -34,6 +34,7 @@ svg { display: block; width: 100%; height: 100%; overflow: visible; }
 #progreso span { margin-right: 8px; }
 #progreso em { position: relative; width: 86px; height: 44px; font-style: normal; }
 #progreso em b { position: absolute; inset: 0; opacity: 0; background: #FFF212; color: #0A2233; border-radius: 22px; text-align: center; line-height: 44px; font-weight: normal; }
+.zoom { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 540px 975px; }
 .lienzo { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
 
 /* gancho */
