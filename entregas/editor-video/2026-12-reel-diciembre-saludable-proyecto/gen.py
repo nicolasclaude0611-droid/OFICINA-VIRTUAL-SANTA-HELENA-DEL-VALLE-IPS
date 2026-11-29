@@ -325,11 +325,12 @@ def ilustracion(n, v, sid):
         TL.append(f'tl.fromTo("{p("vaso")} #agua", {{attr:{{y:214}}}}, {{attr:{{y:60}},duration:1.6,ease:"power1.inOut",immediateRender:false}}, {tb - 0.1:.2f});')
         sfx('sparkle', tb, 1.5, 0.25)
     elif n == 3:
-        h = (obj(f'{sid}-copa', COPA, 160, 720, 170, 283) + f'<div id="{sid}-mas" class="obj signo" style="left:375px;top:790px">+</div>'
-             + obj(f'{sid}-pas', PASTILLAS, 500, 730, 220, 220) + obj(f'{sid}-cap', CAPSULAS, 520, 960, 190, 109)
-             + obj(f'{sid}-ale', ALERTA, 790, 740, 180, 162) + tag(f'{sid}-t1', 760, 920, 'REACCIONES', '#FFCC29')
+        h = (obj(f'{sid}-copa', COPA, 200, 710, 170, 283) + f'<div id="{sid}-mas" class="obj signo" style="left:415px;top:780px">+</div>'
+             + obj(f'{sid}-pas', PASTILLAS, 530, 720, 220, 220) + obj(f'{sid}-cap', CAPSULAS, 790, 820, 190, 109)
+             + obj(f'{sid}-ale', ALERTA, 370, 1010, 170, 153) + tag(f'{sid}-t1', 560, 1060, 'REACCIONES', '#FFCC29')
              + obj(f'{sid}-car', CARRO, 330, 760, 420, 252) + obj(f'{sid}-x', EQUIS, 420, 720, 260, 260))
-        pop(p('copa'), v.W('alcohol') - 0.2, 0.45)
+        pop(p('copa'), v.W('alcohol') - 0.2, 0.45, desde='{opacity:0,scale:0.4,x:300}', hasta='opacity:1,scale:1,x:300')
+        TL.append(f'tl.to("{p("copa")}", {{x:0,duration:0.5,ease:"power3.inOut"}}, {v.W("interactuar") - 0.35:.2f});')
         pop(p('mas'), v.W('interactuar') - 0.1, 0.3, sonido=False)
         pop(p('pas'), v.W('medicamentos') - 0.15, 0.45)
         pop(p('cap'), v.W('analgésicos') - 0.1, 0.4)
@@ -343,8 +344,9 @@ def ilustracion(n, v, sid):
         h = (obj(f'{sid}-pst', PASTILLERO, 80, 730, 520, 220) + tag(f'{sid}-t1', 110, 975, 'SIN SUSPENDER', '#FFFFFF')
              + obj(f'{sid}-mal', MALETA, 640, 740, 230, 256) + obj(f'{sid}-for', FORMULA, 820, 860, 150, 190)
              + tag(f'{sid}-t2', 640, 1030, 'EQUIPAJE DE MANO', '#FFFFFF'))
-        pop(p('pst'), v.W('tratamiento') - 0.2, 0.5)
-        pop(p('t1'), v.W('suspenda'), 0.3, sonido=False)
+        pop(p('pst'), v.W('tratamiento') - 0.2, 0.5, desde='{opacity:0,scale:0.4,x:200}', hasta='opacity:1,scale:1,x:200')
+        pop(p('t1'), v.W('suspenda'), 0.3, sonido=False, desde='{opacity:0,scale:0.4,x:200}', hasta='opacity:1,scale:1,x:200')
+        TL.append(f'tl.to(["{p("pst")}","{p("t1")}"], {{x:0,duration:0.5,ease:"power3.inOut"}}, {v.W("viajes") - 0.45:.2f});')
         pop(p('mal'), v.W('viajes') - 0.2, 0.45)
         pop(p('t2'), v.W('equipaje') - 0.05, 0.3, sonido=False)
         pop(p('for'), v.W('fórmula') - 0.15, 0.45, desde='{opacity:0,y:60,rotation:-20}', hasta='opacity:1,y:0,rotation:8,scale:1', ease='back.out(1.6)')
@@ -352,7 +354,8 @@ def ilustracion(n, v, sid):
         h = (obj(f'{sid}-avi', AVION, 80, 720, 360, 229) + obj(f'{sid}-car', CARNET, 560, 720, 360, 260)
              + obj(f'{sid}-jer', JERINGA, 120, 980, 330, 132)
              + tag(f'{sid}-t1', 540, 1010, 'INFLUENZA', '#FFFFFF') + tag(f'{sid}-t2', 540, 1080, 'FIEBRE AMARILLA · SEGÚN EL DESTINO', '#FFCC29'))
-        pop(p('avi'), v.t - 0.2, 0.7, desde='{opacity:0,x:-380,y:80,rotation:10}', hasta='opacity:1,x:0,y:0,rotation:0,scale:1', ease='power3.out')
+        pop(p('avi'), v.t - 0.2, 0.8, desde='{opacity:0,x:-200,y:160,rotation:12}', hasta='opacity:1,x:240,y:0,rotation:-6,scale:1.1', ease='power3.out')
+        TL.append(f'tl.to("{p("avi")}", {{x:0,rotation:0,scale:1,duration:0.55,ease:"power3.inOut"}}, {v.W("esquema") - 0.6:.2f});')
         sfx('whoosh', v.t - 0.2, 0.6, 0.25)
         pop(p('car'), v.W('esquema') - 0.15, 0.45)
         pop(p('jer'), v.W('influenza') - 0.3, 0.45, desde='{opacity:0,x:-120}', ease='power3.out')
@@ -361,7 +364,7 @@ def ilustracion(n, v, sid):
     return h
 
 
-CAJAS = {1: (60, 1000, 700, 1150), 2: (60, 1010, 610, 1110), 3: (160, 970, 720, 1010), 4: (80, 970, 730, 1070), 5: (80, 920, 720, 1130)}
+CAJAS = {1: (60, 1000, 700, 1150), 2: (60, 1010, 610, 1110), 3: (190, 990, 700, 1170), 4: (80, 970, 730, 1070), 5: (80, 920, 720, 1130)}
 
 
 def construir():
