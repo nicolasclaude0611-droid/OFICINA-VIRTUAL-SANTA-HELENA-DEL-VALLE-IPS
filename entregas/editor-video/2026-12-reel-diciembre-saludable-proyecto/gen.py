@@ -418,13 +418,13 @@ def construir():
     subtitulos(vc, fin - 0.1)
     H.append('<div class="esc" id="ec"><img id="c-logo" class="obj" src="assets/img/logo-lema.png" alt="Santa Helena del Valle IPS" />'
              '<div id="c-txt" class="obj ctxt">Antes de las fiestas, <b>agende su control</b></div>'
-             f'<div id="c-wa" class="obj wa">WhatsApp {WHATSAPP}</div><div id="c-web" class="obj cweb">{WEB}</div></div>')
+             f'<div id="c-web" class="obj cweb">{WEB}</div><div id="c-wa" class="obj wa">WhatsApp {WHATSAPP}</div></div>')
     TL.append(f'tl.fromTo("#ec", {{opacity:0,x:160}}, {{opacity:1,x:0,duration:0.45,ease:"power3.out",immediateRender:false}}, {ini - 0.05:.2f});')
     TL.append(f'tl.to("#progreso", {{opacity:0,duration:0.3}}, {ini - 0.1:.2f});')
     pop('#c-logo', ini + 0.15, 0.6)
     pop('#c-txt', vc.W('agende') - 0.2, 0.4, sonido=False, desde='{opacity:0,y:30}', ease='power3.out')
-    pop('#c-wa', vc.W('control') - 0.1, 0.5)
-    pop('#c-web', vc.W('control') + 0.2, 0.4, sonido=False, desde='{opacity:0,y:20}', ease='power3.out')
+    pop('#c-web', vc.W('control') - 0.1, 0.5)
+    pop('#c-wa', vc.W('control') + 0.35, 0.45, sonido=False, desde='{opacity:0,y:20}', ease='power3.out')
     TL.append(f'tl.to("#c-logo", {{scale:1.06,yoyo:true,repeat:1,duration:0.35}}, {vc.W("Santa"):.2f});')
     sfx('sparkle', vc.W('compromiso'), 1.5, 0.3)
     t_cor = vc.W('Santa') - 0.2
