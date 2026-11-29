@@ -19,11 +19,12 @@ S = 720
 ESCALA = 0.87                      # tamaño de Helenita dentro del cuadro (deja espacio arriba para el gorro)
 # Colocación del gorro sobre el primer cuadro (coordenadas del video original de 720 px)
 CABEZA = (250, 15, 460, 210)       # zona que se sigue: x0, y0, x1, y1
-ALA_CENTRO = (368, 77)              # centro del borde blanco: centrado en la cabeza, justo sobre el flequillo, cejas visibles
-ALA_ANCHO = 168                    # ancho del borde blanco en px (≈ ancho de la cabeza)
-ALA_GIRO = 0                       # grados (positivo = inclinado hacia la derecha de la imagen)
+ALA_CENTRO = (362, 70)              # centro del borde blanco: centrado en la cabeza, justo sobre el flequillo, cejas visibles
+ALA_ANCHO = 162                    # ancho del borde blanco en px (≈ ancho de la cabeza)
+ALA_GIRO = -1                      # grados (positivo = inclinado hacia la derecha de la imagen)
 ALA_CURVA = 18                     # px que bajan los extremos del ala para que abrace la cabeza
-# Valores de la referencia aprobada por Nicolas el 26-nov: marca/helenita/referencias/gorro-navidad/ (pose corazón)
+# Medidos el 29-nov sobre la imagen que Nicolas mandó como «así debe quedar» (gorro centrado y derecho);
+# antes (368, 77, 168, 0) quedaba corrido hacia la derecha de la imagen y torcido. Referencia: marca/helenita/referencias/gorro-navidad/
 
 def leer(path):
     p = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(path), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, check=True)
