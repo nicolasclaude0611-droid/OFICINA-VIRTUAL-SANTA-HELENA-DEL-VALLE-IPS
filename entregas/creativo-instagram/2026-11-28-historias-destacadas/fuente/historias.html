@@ -31,7 +31,8 @@ h1 em{font-style:normal;color:#FFF212}
 .eslogan{font-family:"Eras Bold ITC";color:#FFF212;font-size:46px;margin-top:26px}
 .hel{position:absolute;bottom:0}
 .esps{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;margin-top:10px}
-.esp{display:flex;align-items:center;gap:12px;background:#EAF5FC;border-radius:18px;padding:14px 16px;min-height:96px;font-size:30px;line-height:1.15;text-align:left}
+.esp{display:flex;align-items:center;gap:12px;background:#EAF5FC;border-radius:18px;padding:14px 16px;min-height:96px;font-size:32px;line-height:1.15;text-align:left}
+.esps.par .esp:last-child:nth-child(odd){grid-column:1/span 2;justify-content:center;min-height:0}
 .esp::before{content:"";flex:none;width:14px;height:14px;border-radius:50%;background:#1894D1}
 .angosto{right:330px}
 </style></head><body>
@@ -76,19 +77,16 @@ const H={
  'citas-2':{tag:'Citas',t:'EPS y <em>convenios</em>',
    c:`${card('Sanitas, Salud Total, Unisalud, SURA, FOMAG, Ecopetrol, AXA Colpatria, Colsanitas y Particular.','Valledupar')}
       ${card('Nueva EPS y Particular.','La Jagua de Ibirico')}${card('Sanitas y Particular.','San Juan del Cesar')}`},
- 'servicios-1':{tag:'Servicios',t:'Medicina general <em>y enfermería</em>',
-   c:`${card('Medicina general y enfermería.<br><b>Especialidades:</b> ginecobstetricia, pediatría y medicina interna.','En nuestras 3 sedes')}`,hel:['hablar',640]},
+ 'servicios-1':{tag:'Servicios',t:'Medicina general <em>y especialidades</em>',
+   c:`<div class="card"><div class="esps par" style="grid-template-columns:repeat(2,1fr)"><div class="esp">Medicina general</div><div class="esp">Enfermería</div><div class="esp">Ginecobstetricia</div><div class="esp">Pediatría</div><div class="esp">Medicina interna</div><div class="esp">Medicina del trabajo y laboral</div></div></div>`,hel:['hablar',600]},
  'servicios-2':{tag:'Servicios',t:'Más <em>especialidades</em>',
-   c:`${card('<p class="tit">Medicina del trabajo y laboral</p>','Valledupar y La Jagua de Ibirico')}
-      ${`<div class="card"><p class="tit">Solo en Valledupar</p><div class="esps"><div class="esp">Cardiología</div><div class="esp">Cirugía general</div><div class="esp">Ortopedia y/o traumatología</div><div class="esp">Otorrinolaringología</div><div class="esp">Psiquiatría</div><div class="esp">Reumatología</div><div class="esp">Infectología</div><div class="esp">Medicina física y rehabilitación</div><div class="esp">Medicina física y del deporte</div><div class="esp">Dolor y cuidados paliativos</div><div class="esp" style="grid-column:1/span 2;justify-content:center;min-height:0">Toxicología</div></div></div>`}`},
+   c:`<div class="card"><div class="esps par" style="grid-template-columns:repeat(2,1fr)"><div class="esp">Cardiología</div><div class="esp">Cirugía general</div><div class="esp">Ortopedia y/o traumatología</div><div class="esp">Otorrinolaringología</div><div class="esp">Psiquiatría</div><div class="esp">Reumatología</div><div class="esp">Infectología</div><div class="esp">Medicina física y rehabilitación</div><div class="esp">Medicina física y del deporte</div><div class="esp">Dolor y cuidados paliativos</div><div class="esp">Toxicología</div></div></div>`},
  'servicios-3':{tag:'Servicios',t:'Nutrición, psicología <em>y rehabilitación</em>',
-   c:`${card('Nutrición y psicología.','En nuestras 3 sedes')}${card('Fisioterapia, terapia ocupacional y fonoaudiología.','Valledupar y La Jagua de Ibirico')}`,hel:['senalar',600,'left']},
+   c:`<div class="card"><div class="esps par" style="grid-template-columns:repeat(2,1fr)"><div class="esp">Nutrición</div><div class="esp">Psicología</div><div class="esp">Fisioterapia</div><div class="esp">Terapia ocupacional</div><div class="esp">Fonoaudiología</div></div></div>`,hel:['senalar',600,'left']},
  'servicios-4':{tag:'Servicios',t:'Odontología, optometría <em>y apoyo al paciente</em>',
-   c:`${card('Odontología general.','Valledupar y La Jagua de Ibirico')}${card('Optometría.','Valledupar')}
-      ${card('<b>Apoyo al paciente:</b> albergue para pacientes de zonas apartadas, telesalud y atención domiciliaria.')}`},
+   c:`<div class="card"><p class="tit">Odontología y optometría</p><div class="esps par" style="grid-template-columns:repeat(2,1fr)"><div class="esp">Odontología general</div><div class="esp">Optometría</div></div></div><div class="card"><p class="tit">Apoyo al paciente</p><div class="esps" style="grid-template-columns:1fr"><div class="esp">Albergue para pacientes de zonas apartadas</div><div class="esp">Telesalud</div><div class="esp">Atención domiciliaria</div></div></div>`},
  'servicios-5':{tag:'Servicios',t:'Laboratorio <em>y prevención</em>',
-   c:`${card('Toma de muestras de laboratorio clínico y de cuello uterino y ginecológicas.','En nuestras 3 sedes')}${card('Diagnóstico vascular.','Valledupar')}
-      ${card('<b>Tamizaje de cáncer de cuello uterino sin costo</b>, por convenio con EPS Sanitas: mujeres de 30 a 65 años sin histerectomía.','Valledupar y San Juan del Cesar')}`},
+   c:`<div class="card"><div class="esps" style="grid-template-columns:repeat(1,1fr)"><div class="esp">Toma de muestras de laboratorio clínico</div><div class="esp">Toma de muestras de cuello uterino y ginecológicas</div><div class="esp">Diagnóstico vascular</div><div class="esp">Tamizaje de cáncer de cuello uterino sin costo (convenio EPS Sanitas)</div></div></div>`},
 };
 const sede=(n,dep,dir,img,extra)=>({tag:'Sedes',t:`${n}`,sub:dep,
    c:`<div class="foto"><img src="img/${img}"></div>${card(`<div style="display:flex;gap:18px;align-items:flex-start"><span class="ic">${I.pin}</span><span><b>${dir}</b></span></div>

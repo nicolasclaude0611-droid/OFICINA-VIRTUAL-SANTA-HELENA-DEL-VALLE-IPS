@@ -11,3 +11,4 @@ Encargo directo del Agente Copies Redes con textos aprobados por Nicolas
   justificados. Sin fechas. Zona segura libre.
 - Helenita como imagen fija pegada al borde inferior (se presenta solo en Nosotros 1).
 - Diseño y textos: `fuente/historias.html?id=nosotros-1` (etc.); `node fuente/capturar.js` rehace todo.
+- Servicios (pedido de Nicolas): sin separar por sedes, solo qué servicios atiende la IPS, en listas de cajitas.
