@@ -195,3 +195,5 @@ Voces (Valeria, `eleven_v4`, 1 toma c/u, silencios recortados, -16 LUFS) en `mar
 | `dic-cierre.mp3` | Antes de las fiestas, agende su control. Santa Helena del Valle IPS: ¡La salud, nuestro compromiso! (en la voz: «i pe ese») | 6,9 s |
 
 Imagen base verde con gorro para clips hablando: `entregas/helenita/2026-11-29-base-gorro-hablar/` (hecha con `tools/base-gorro.py`, 0 créditos). Costo estimado de boca sincronizada (OmniHuman 1.5): gancho 8.066, cierre 6.748 (la resolución 720p no baja el precio; Creatify Aurora sale casi igual, 7.635 el gancho).
+
+**Corrección del gorro (29-nov, Nicolas):** el gorro quedaba corrido hacia la derecha de la imagen y torcido. Se midió sobre la imagen que Nicolas mandó como «así debe quedar» (`marca/helenita/referencias/gorro-navidad/asi-debe-quedar-nicolas-29nov.png`) y quedó en `gorro.py`: ALA_CENTRO (362, 70), ALA_ANCHO 162, ALA_GIRO -1, ALA_CURVA 18. Se rehicieron las 7 animaciones de `navidad/` (corazon, saludar, hablar, senalar, pensar, pulgar, invitar) y la base verde con gorro.
