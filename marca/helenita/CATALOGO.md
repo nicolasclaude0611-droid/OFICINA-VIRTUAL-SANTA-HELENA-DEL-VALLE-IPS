@@ -177,3 +177,6 @@ Voces (Valeria, `eleven_v4`, 1 toma c/u, silencios recortados, -16 LUFS) en `mar
 | `mv5-b.mp3` | Al contrario: una vacuna le enseña al cuerpo a reconocer un germen, sin enfermarlo, para que sepa defenderse. | 6,9 s | ep. 1 |
 | `mv6-a.mp3` | «Ya casi no hay esas enfermedades, no hace falta vacunarse.» | 3,7 s | ep. 1 |
 | `mv6-b.mp3` | Son poco comunes, como el sarampión o la polio, justamente porque la mayoría se vacunó. Pero los gérmenes siguen existiendo, y si baja la vacunación, esas enfermedades pueden volver. | 11,8 s | ep. 1 |
+
+### Navidad · 6 animaciones más con gorro (2026-11-29, para el reel «Diciembre saludable»; pedido del Editor de Video; 0 créditos)
+`saludar`, `hablar`, `senalar`, `pensar`, `pulgar` e `invitar` con el gorro de la referencia aprobada, en `marca/helenita/animaciones/navidad/` (`<nombre>.webm` transparente, `<nombre>-stack.mp4` para Safari/iPhone, `<nombre>.png` primer cuadro). Hechas con `gorro.py` (ahora acepta cualquier pose: busca la cabeza respecto a la pose «corazon» de la referencia). Revisadas cuadro por cuadro: el gorro sigue la cabeza y no tapa la cara. Hoja de revisión: `entregas/helenita/2026-11-29-navidad-6-animaciones/`.

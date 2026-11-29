@@ -46,6 +46,7 @@ def preparar(path):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('nombre')
     ap.add_argument('--accesorio', default=str(ROOT / 'helenita/navidad/gorro.png'))
+    ap.add_argument('--ref', default=str(ROOT / 'media/helenita/corazon-stack.mp4'), help='animación «corazon» original (pose de referencia)')
     o = ap.parse_args()
     color, alpha = leer(ROOT / f'media/helenita/{o.nombre}-stack.mp4')
     fps = '24'
@@ -58,7 +59,24 @@ def main():
     t = np.deg2rad(ALA_GIRO)
     R = np.array([[np.cos(t), -np.sin(t)], [np.sin(t), np.cos(t)]]) * k
     centro_ala = np.array([(ala_x0 + ala_x1) / 2, ala_y])
-    base = np.hstack([R, (np.array(ALA_CENTRO) - R @ centro_ala)[:, None]])  # gorro -> cuadro 0
+    base = np.hstack([R, (np.array(ALA_CENTRO) - R @ centro_ala)[:, None]])  # gorro -> cuadro 0 de «corazon»
+    if o.nombre != 'corazon':
+        # otra pose: se busca dónde está la cabeza respecto a la pose «corazon» (la de la referencia aprobada)
+        # y se lleva el gorro ahí con el mismo desplazamiento y giro (ver marca/helenita/referencias/gorro-navidad/)
+        ref_c, _ = leer(Path(o.ref))
+        g = lambda im: cv2.GaussianBlur(cv2.cvtColor(im.astype(np.uint8), cv2.COLOR_RGB2GRAY), (5, 5), 0)
+        A, B = g(ref_c[0]), g(color[0])
+        x0, y0, x1, y1 = CABEZA
+        _, _, _, (mx, my) = cv2.minMaxLoc(cv2.matchTemplate(B, A[y0:y1, x0:x1], cv2.TM_CCOEFF_NORMED))
+        w0 = np.float32([[1, 0, mx - x0], [0, 1, my - y0]])
+        mask = np.zeros_like(A); mask[y0:y1, x0:x1] = 255
+        try:
+            _, w0 = cv2.findTransformECC(A.astype(np.float32), B.astype(np.float32), w0, cv2.MOTION_EUCLIDEAN,
+                                         (cv2.TERM_CRITERIA_EPS | cv2.TERM_CRITERIA_COUNT, 200, 1e-6), mask, 5)
+        except cv2.error:
+            pass
+        base = (np.vstack([w0, [0, 0, 1]]) @ np.vstack([base, [0, 0, 1]]))[:2]
+        print(o.nombre, 'cabeza respecto a corazon: dx %.1f dy %.1f giro %.1f°' % (w0[0, 2], w0[1, 2], np.degrees(np.arctan2(w0[1, 0], w0[0, 0]))))
 
     # seguimiento de la cabeza (cuadro 0 -> cuadro i)
     x0, y0, x1, y1 = CABEZA
