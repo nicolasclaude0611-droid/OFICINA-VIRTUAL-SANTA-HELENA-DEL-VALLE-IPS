@@ -14,5 +14,8 @@ Encargo directo del Agente Copies Redes con textos aprobados por Nicolas
 - Servicios (pedido de Nicolas): sin separar por sedes, solo qué servicios atiende la IPS, en listas de cajitas.
 
 ## Estado
-Aprobado por Nicolas el 28 nov 2026 y subido a Drive (29 nov 2026):
-«03 Historias / 2026-11 Noviembre / 2026-11-28 Destacada Nosotros | Citas | Servicios | Sedes | Vacunación | PQRS».
+Aprobado por Nicolas el 28 nov 2026. En Drive (reorganizado el 29 nov por pedido de Nicolas):
+«03 Historias / Destacadas / 1 Nosotros · 2 Citas · 3 Servicios · 4 Sedes · 5 Vacunación · 6 Empresas · 7 PQRS».
+Cada carpeta tiene su portada y sus historias; Citas y PQRS también tienen una copia de su reel tutorial
+(el original sigue en «04 Reels y videos»). La carpeta vieja «Portadas destacadas» la creó Nicolas a mano y el
+conector no puede borrarla ni renombrarla: la elimina Nicolas.
