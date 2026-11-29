@@ -370,8 +370,9 @@ CAJAS = {1: (60, 1000, 700, 1150), 2: (60, 1010, 610, 1110), 3: (190, 990, 700, 
 def construir():
     H, tramos_h, faltan = [], [], []
     # Gancho
-    vg = Voz('dic-gancho', GANCHO, 0.6, ['Diciembre', 'salud', 'vacaciones.', '5', 'cosas'])
-    fin = vg.fin + 0.5
+    vg = Voz('dic-gancho-boca-audio', GANCHO, 0.15, ['Diciembre', 'salud', 'vacaciones.', '5', 'cosas'])
+    BOCA_G, BOCA_C = 8.36, 7.08  # duración de los clips con boca sincronizada
+    fin = vg.t + BOCA_G + 0.3
     subtitulos(vg, fin - 0.1)
     H.append(f'<div class="esc" id="e0"><div id="g-tit" class="obj gtit">Diciembre<br><span>saludable</span></div>'
              f'<div id="g-five" class="obj gfive"><b>5</b> cosas que debe tener en cuenta</div></div>')
@@ -379,10 +380,10 @@ def construir():
     pop('#g-tit', 0.2, 0.7, desde='{opacity:0,scale:0.3,rotation:-8}', hasta='opacity:1,scale:1,rotation:-3', ease='back.out(1.5)')
     sfx('sparkle', 0.2, 1.5, 0.35)
     pop('#g-five', vg.W('cuento') - 0.1, 0.5)
-    tramos_h.append((0.0, fin, 'saludar'))
+    tramos_h.append((vg.t, vg.t + BOCA_G, 'dic-gancho-boca'))
     TL.append(f'tl.to("#e0", {{opacity:0,x:-160,duration:0.3,ease:"power2.in"}}, {fin - 0.3:.2f});')
     if vg.falta:
-        faltan.append('dic-gancho')
+        faltan.append('dic-gancho-boca-audio')
     t = fin
 
     for c in CONSEJOS:
@@ -414,7 +415,7 @@ def construir():
 
     # Cierre
     ini = t
-    vc = Voz('dic-cierre', CIERRE, ini + 0.5, ['control.', 'Salud,', 'compromiso!'])
+    vc = Voz('dic-cierre-boca-audio', CIERRE, ini + 0.5, ['control.', 'Salud,', 'compromiso!'])
     if vc.falta:
         faltan.append('dic-cierre')
     fin = vc.fin + 2.6
@@ -431,16 +432,17 @@ def construir():
     TL.append(f'tl.to("#c-logo", {{scale:1.06,yoyo:true,repeat:1,duration:0.35}}, {vc.W("Santa"):.2f});')
     sfx('sparkle', vc.W('compromiso'), 1.5, 0.3)
     t_cor = vc.W('Santa') - 0.2
-    tramos_h.append((ini, t_cor, 'invitar'))
-    tramos_h.append((t_cor, fin, 'corazon'))
+    tramos_h.append((vc.t, vc.t + BOCA_C, 'dic-cierre-boca'))
+    tramos_h.append((vc.t + BOCA_C, fin, 'corazon'))
     total = fin
 
     HEL = []
     for a, b, anim in tramos_h:
         n = 0
-        while (b - a) - n * 5.0 > 0.05:
-            seg = min(5.0, (b - a) - n * 5.0)
-            HEL.append(f'<video id="h{len(HEL)}" class="anim clip" src="assets/helenita/{anim}.webm" data-start="{a + n * 5.0:.2f}" data-duration="{seg:.2f}" data-track-index="5" muted playsinline></video>')
+        trozo = 99.0 if anim.endswith('-boca') else 5.0  # el clip con boca va entero, sin cortes
+        while (b - a) - n * trozo > 0.05:
+            seg = min(trozo, (b - a) - n * trozo)
+            HEL.append(f'<video id="h{len(HEL)}" class="anim clip" src="assets/helenita/{anim}.webm" data-start="{a + n * trozo:.2f}" data-duration="{seg:.2f}" data-track-index="5" muted playsinline></video>')
             n += 1
     TL.insert(0, 'tl.fromTo("#guia", {opacity:0,y:120}, {opacity:1,y:0,duration:0.6,ease:"power3.out",immediateRender:false}, 0.1);')
     TL.append(f'tl.fromTo("#nieve", {{y:-1920}}, {{y:0,duration:30,ease:"none",repeat:{int(total / 30) + 1},immediateRender:false}}, 0);')
