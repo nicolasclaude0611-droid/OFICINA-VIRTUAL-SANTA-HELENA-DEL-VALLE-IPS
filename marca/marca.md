@@ -29,7 +29,9 @@ Domingos y festivos: **no se atiende** (confirmado por Nicolas, 19 nov 2026).
 - **WhatsApp citas:** 311 339 8988 (https://wa.me/573113398988)
 - **WhatsApp 301 655 3822:** se usa **únicamente en la historia semanal de vacunas particulares**. Todo lo demás
   (incluidas otras piezas de vacunas) va con el 311 339 8988, salvo que Nicolas pida otra cosa.
-- **Línea de atención:** (605) 588 5690, ext. 201 a 301 · Móviles: 314 535 6846 · 318 768 9174
+- **Línea de atención:** (605) 588 5690, ext. 201 a 301
+- **Atención administrativa** (no para pacientes): 314 535 6846 · 318 768 9174. No usarlos en piezas para
+  pacientes; en la web van como «Atención administrativa», separados de «Atención al usuario».
 - **Correos:** gerencia@santahelenadelvalleips.com · calidadrh@santahelenadelvalleips.com ·
   PQRS: siau@santahelenadelvalleips.com (copia a calidad@santahelenadelvalleips.com)
 - **Agendar:** sección «Agende su cita» de la web (abre WhatsApp con el mensaje listo). La IPS confirma por WhatsApp.
