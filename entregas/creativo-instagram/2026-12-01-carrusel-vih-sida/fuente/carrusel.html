@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Carrusel VIH/Sida</title>
+<!-- carrusel.html?l=1..10 · captura: node fuente/capturar.js -->
+<style>
+@font-face{font-family:Bri;src:url(img/bricolage.woff2) format("woff2");font-weight:200 800}
+@font-face{font-family:Fig;src:url(img/figtree.woff2) format("woff2");font-weight:300 900}
+:root{--navy:#0A2233;--neb:#EFF4F7;--azul:#1894D1;--azulp:#004BAD;--rojo:#D62839;--gris:#3E5566}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#888}
+#l{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:Fig;color:var(--navy);background:var(--neb)}
+#l.oscura{background:radial-gradient(circle at 70% 30%,#123a5c 0%,#0A2233 65%);color:#fff}
+.marca{position:absolute;width:640px;opacity:.07;right:-150px;bottom:-110px}
+.logo{position:absolute;left:72px;top:64px;width:250px}
+.top-r{position:absolute;right:72px;top:70px;display:flex;align-items:center;gap:16px;font-family:Bri;font-weight:700;font-size:30px;color:var(--rojo)}
+.cont{position:absolute;left:72px;right:72px;top:220px;bottom:150px;display:flex;flex-direction:column}
+h1,h2{font-family:Bri;font-weight:600;letter-spacing:-.03em;line-height:1.02}
+h2{font-size:92px}
+h2 em{font-style:normal;color:var(--rojo)}
+.raya{width:120px;height:10px;border-radius:5px;background:var(--rojo);margin:30px 0 34px}
+.txt{font-size:42px;line-height:1.38;text-align:justify;hyphens:none;color:var(--gris)}
+.txt b{color:var(--rojo);font-weight:800}
+.lista{display:flex;flex-direction:column;gap:30px}
+.lista div{display:flex;gap:22px;font-size:41px;line-height:1.3;text-align:left;color:var(--gris)}
+.lista div::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:var(--rojo);margin-top:14px;box-shadow:0 0 0 7px rgba(214,40,57,.15)}
+.ilus{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;padding-top:20px}
+.ilus svg{height:100%;max-height:330px;width:auto}
+.nota{font-size:28px;font-style:italic;color:#6C7F8C;margin-top:14px}
+.pie{position:absolute;left:72px;right:72px;bottom:60px;display:flex;justify-content:space-between;align-items:center;font-size:28px;font-weight:700;color:#6C7F8C}
+.puntos{display:flex;gap:10px}.puntos i{width:12px;height:12px;border-radius:50%;background:#C6D3DC}.puntos i.on{background:var(--rojo);width:36px;border-radius:6px}
+.oscura .puntos i{background:rgba(255,255,255,.3)}.oscura .puntos i.on{background:var(--rojo)}
+.oscura .pie{color:#BFD3E0}
+.contacto{position:absolute;left:0;right:0;bottom:0;height:150px;background:var(--navy);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:31px;font-weight:700}
+.contacto small{font-size:27px;font-weight:600;color:#BFD3E0}
+</style></head><body>
+<section id="l"></section>
+<script>
+const n=+(new URLSearchParams(location.search).get('l')||1), l=document.getElementById('l');
+// lazo rojo (cinta de concientización)
+const lazo=(h)=>`<svg height="${h}" viewBox="0 0 200 300" style="overflow:visible">
+ <path d="M125 32 C108 16 88 18 76 32 C56 54 66 92 92 146 L162 292" fill="none" stroke="#A51C2B" stroke-width="34"/>
+ <path d="M38 292 L108 146 C134 92 146 54 125 32" fill="none" stroke="#D62839" stroke-width="34"/>
+ <path d="M44 280 L112 138 C134 92 142 60 128 42" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="6"/></svg>`;
+const S='fill="none" stroke-linecap="round" stroke-linejoin="round"';
+// ilustraciones sobrias (línea azul con acentos rojos)
+const IL={
+ celula:`<svg viewBox="0 0 400 300"><circle cx="200" cy="150" r="95" fill="#fff" stroke="#1894D1" stroke-width="8"/><circle cx="200" cy="150" r="42" fill="#D9ECF7" stroke="#1894D1" stroke-width="6"/>
+  ${[0,45,90,135,180,225,270,315].map(a=>{const r=a*Math.PI/180,x1=200+95*Math.cos(r),y1=150+95*Math.sin(r),x2=200+125*Math.cos(r),y2=150+125*Math.sin(r);return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#1894D1" stroke-width="7" stroke-linecap="round"/><circle cx="${x2}" cy="${y2}" r="9" fill="#1894D1"/>`}).join('')}
+  <g transform="translate(330 60)"><circle r="30" fill="#FCE4E6" stroke="#D62839" stroke-width="6"/>${[0,60,120,180,240,300].map(a=>{const r=a*Math.PI/180;return `<line x1="${30*Math.cos(r)}" y1="${30*Math.sin(r)}" x2="${44*Math.cos(r)}" y2="${44*Math.sin(r)}" stroke="#D62839" stroke-width="5" stroke-linecap="round"/>`}).join('')}</g>
+  <text x="200" y="163" text-anchor="middle" font-family="Bri" font-weight="700" font-size="36" fill="#004BAD">CD4</text></svg>`,
+ escudo:`<svg viewBox="0 0 400 300"><path d="M200 25 L310 62 V140 C310 210 262 255 200 282 C138 255 90 210 90 140 V62 Z" fill="#fff" stroke="#1894D1" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M200 25 L210 90 L185 130 L215 175 L195 230 L200 282" ${S} stroke="#D62839" stroke-width="7" stroke-dasharray="2 0"/><path d="M200 25 L310 62 V140 C310 210 262 255 200 282" fill="#D9ECF7" opacity=".55"/></svg>`,
+ abrazo:`<svg viewBox="0 0 400 300" ${S} stroke-width="9"><circle cx="150" cy="80" r="40" stroke="#1894D1" fill="#fff"/><circle cx="250" cy="80" r="40" stroke="#004BAD" fill="#fff"/>
+  <path d="M85 290 C85 190 115 150 150 150 C175 150 195 165 205 185" stroke="#1894D1"/><path d="M315 290 C315 190 285 150 250 150 C225 150 205 165 195 185" stroke="#004BAD"/>
+  <path d="M110 200 C150 240 230 240 290 195" stroke="#004BAD"/><path d="M290 200 C250 240 170 240 110 195" stroke="#1894D1"/>
+  <path d="M200 118 C185 98 160 110 175 130 L200 150 L225 130 C240 110 215 98 200 118Z" fill="#D62839" stroke="#D62839" stroke-width="4"/></svg>`,
+ termo:`<svg viewBox="0 0 400 300" ${S}><rect x="168" y="20" width="64" height="200" rx="32" fill="#fff" stroke="#1894D1" stroke-width="9"/><circle cx="200" cy="240" r="46" fill="#D62839" stroke="#1894D1" stroke-width="9"/><rect x="188" y="110" width="24" height="120" rx="12" fill="#D62839"/>
+  <path d="M245 60h22M245 95h22M245 130h22M245 165h22" stroke="#1894D1" stroke-width="6"/><circle cx="85" cy="110" r="38" stroke="#004BAD" stroke-width="8" fill="#fff"/><path d="M85 90v22l14 10" stroke="#004BAD" stroke-width="8"/><path d="M300 210 q20 -40 60 -30" stroke="#004BAD" stroke-width="7" stroke-dasharray="4 16"/></svg>`,
+ prueba:`<svg viewBox="0 0 400 300" ${S}><rect x="110" y="25" width="180" height="250" rx="22" fill="#fff" stroke="#1894D1" stroke-width="9"/><rect x="160" y="10" width="80" height="34" rx="12" fill="#D9ECF7" stroke="#1894D1" stroke-width="8"/>
+  <path d="M150 95h100M150 135h100M150 175h60" stroke="#1894D1" stroke-width="8"/><circle cx="265" cy="225" r="42" fill="#fff" stroke="#D62839" stroke-width="8"/><path d="M246 225l13 13 25-27" stroke="#D62839" stroke-width="9"/>
+  <path d="M60 120 v-18 a22 22 0 0 1 44 0 v18" stroke="#004BAD" stroke-width="8"/><rect x="50" y="118" width="64" height="52" rx="10" fill="#004BAD"/></svg>`,
+ pastillas:`<svg viewBox="0 0 400 300" ${S}><g transform="rotate(-30 150 150)"><rect x="70" y="115" width="170" height="70" rx="35" fill="#fff" stroke="#1894D1" stroke-width="9"/><path d="M155 115 v70" stroke="#1894D1" stroke-width="8"/><path d="M155 120 h50 a30 30 0 0 1 0 60 h-50z" fill="#D62839" opacity=".9"/></g>
+  <circle cx="285" cy="200" r="52" fill="#fff" stroke="#004BAD" stroke-width="9"/><path d="M250 200h70" stroke="#004BAD" stroke-width="8"/>
+  <rect x="265" y="30" width="110" height="100" rx="14" fill="#fff" stroke="#1894D1" stroke-width="7"/><path d="M265 60h110" stroke="#1894D1" stroke-width="7"/>${[0,1,2].map(i=>`<circle cx="${292+i*28}" cy="${92}" r="7" fill="${i<2?'#D62839':'#C6D3DC'}" stroke="none"/>`).join('')}</svg>`,
+ manos:`<svg viewBox="0 0 400 300" ${S} stroke-width="9"><path d="M40 200 C80 200 110 170 150 170 L230 170 C250 170 250 200 230 200 L180 200" stroke="#1894D1"/><path d="M40 260 L140 260 C190 260 260 230 330 180 C350 165 335 140 310 152 L250 185" stroke="#1894D1"/>
+  <path d="M200 120 C170 80 120 100 140 140 L200 190 L260 140 C280 100 230 80 200 120Z" fill="#D62839" stroke="#D62839" stroke-width="4"/></svg>`,
+};
+const P={
+1:{osc:1},
+2:{t:'¿Qué es el <em>VIH</em>?',x:'Es el virus de la inmunodeficiencia humana. Ataca las células de defensa del cuerpo (los linfocitos CD4), que nos ayudan a combatir las infecciones. Sin tratamiento, las debilita poco a poco y el cuerpo queda más expuesto a infecciones y otras enfermedades.',i:'celula'},
+3:{t:'¿Qué es el <em>sida</em>?',x:'Es el síndrome de inmunodeficiencia adquirida: la etapa más avanzada de la infección por VIH, cuando las defensas están muy debilitadas. <b>Tener VIH no es lo mismo que tener sida:</b> con tratamiento, muchas personas nunca llegan a esa etapa.',i:'escudo'},
+4:{t:'¿Cómo se <em>transmite</em>?',li:['Por relaciones sexuales sin protección.','Por la sangre: al compartir agujas o jeringas.','De la madre al bebé durante el embarazo, el parto o la lactancia, si no hay atención y tratamiento adecuados.'],i:'lazo'},
+5:{t:'¿Cómo <em>NO</em> se transmite?',x:'No se transmite por abrazos, besos, saludos de mano, compartir vasos, cubiertos o baño, ni por tos, estornudos o picaduras de mosquitos. <b>Convivir con una persona con VIH no es un riesgo.</b>',i:'abrazo'},
+6:{t:'¿Qué <em>síntomas</em> da?',x:'Muchas personas no sienten nada durante años. Algunas, a las pocas semanas, tienen síntomas parecidos a los de una gripe: fiebre, dolor de garganta, cansancio y ganglios inflamados. <b>Por eso la única forma de saber si se tiene el virus es la prueba.</b>',i:'termo'},
+7:{t:'La <em>prueba</em>',x:'Es voluntaria, confidencial y con orientación. Detectar a tiempo permite empezar el tratamiento pronto. Algunas pruebas pueden no detectar el virus en las primeras semanas después de una exposición; su médico le indicará cuándo repetirla.',i:'prueba',nota:1},
+8:{t:'Hoy existe <em>tratamiento</em>',x:'Los medicamentos antirretrovirales controlan el virus: reducen su cantidad en la sangre y permiten que las defensas se recuperen. Se toman todos los días y bajo indicación médica. Las personas con VIH en tratamiento pueden llevar una vida larga y saludable, y si el virus se vuelve indetectable no lo transmiten por vía sexual.',i:'pastillas'},
+9:{t:'¿Cómo se <em>previene</em>?',li:['Usar condón en las relaciones sexuales.','No compartir agujas ni objetos cortopunzantes.','Control prenatal y prueba durante el embarazo.','Existen medicamentos de prevención antes de una exposición (PrEP) y de emergencia después de ella (PEP, dentro de las primeras 72 horas): consulte a un médico.'],i:null,nota:1},
+10:{t:'<em>Respeto</em>, siempre',x:'El estigma y la discriminación hacen que muchas personas no se hagan la prueba ni reciban tratamiento. Vivir con VIH no es motivo de rechazo: todos tenemos derecho a la atención, a la privacidad y al respeto. <b>Informarse también es cuidarse.</b>',i:'manos'},
+};
+const p=P[n]; let h=`<img class="marca" src="img/icono-margarita-con-S-transparente.png">`;
+const puntos=`<div class="puntos">${Array.from({length:10},(_,i)=>`<i class="${i+1===n?'on':''}"></i>`).join('')}</div>`;
+if(p.osc){
+ l.className='oscura';
+ h+=`<img class="logo" src="img/logo-con-lema-transparente.png" style="width:300px">
+ <div style="position:absolute;right:-10px;top:330px">${lazo(700)}</div>
+ <div style="position:absolute;left:72px;top:400px;width:600px">
+  <span style="display:inline-block;background:var(--rojo);color:#fff;font-family:Bri;font-weight:700;font-size:30px;letter-spacing:.04em;text-transform:uppercase;padding:14px 28px;border-radius:999px">1 de diciembre</span>
+  <h1 style="font-size:104px;margin-top:34px">Hablemos del VIH <span style="color:#FF6B78">sin miedo</span> y <span style="color:#FF6B78">sin estigma</span></h1>
+  <p style="margin-top:38px;font-size:40px;line-height:1.3;color:#DCEAF2;font-weight:600;text-align:justify">Día Mundial de la Lucha contra el VIH/Sida. Lo que debe saber.</p></div>
+ <div class="pie"><span>Deslice →</span>${puntos}</div>`;
+} else {
+ h+=`<img class="logo" src="img/logo-completo-transparente.png">
+ <div class="top-r">${lazo(66)}<span>${String(n).padStart(2,'0')} / 10</span></div>
+ <div class="cont" id="c"><h2>${p.t}</h2><div class="raya"></div>`;
+ if(p.x) h+=`<p class="txt" id="t">${p.x}</p>`;
+ if(p.li) h+=`<div class="lista" id="t">${p.li.map(x=>`<div>${x}</div>`).join('')}</div>`;
+ if(p.nota) h+=`<p class="nota">Información general. Consulte a su médico.</p>`;
+ if(p.i) h+=`<div class="ilus">${p.i==='lazo'?lazo(300):IL[p.i]}</div>`;
+ h+=`</div>`;
+ if(n===10) h+=`<div class="contacto">Santa Helena del Valle IPS<small>WhatsApp 311 339 8988 · www.santahelenadelvalleips.com</small></div>`;
+ else h+=`<div class="pie"><span>${n<10?'Deslice →':''}</span>${puntos}</div>`;
+}
+l.innerHTML=h;
+function justificar(pe){
+ const w=document.createTreeWalker(pe,NodeFilter.SHOW_TEXT);const ns=[];while(w.nextNode())ns.push(w.currentNode);
+ if(!pe.querySelector('span.w'))ns.forEach(t=>{const f=document.createDocumentFragment();t.textContent.split(/(\s+)/).forEach(x=>{if(!x)return;if(/^\s+$/.test(x))f.appendChild(document.createTextNode(' '));else{const s=document.createElement('span');s.className='w';s.textContent=x;f.appendChild(s)}});t.replaceWith(f)});
+ const sp=[...pe.querySelectorAll('span.w')];const W0=pe.parentElement.clientWidth;let mejor=[1e9,W0];
+ for(let w=W0;w>=W0-110;w-=2){pe.style.width=w+'px';const L={};sp.forEach(e=>{const t=Math.round(e.offsetTop/10);(L[t]=L[t]||[]).push(e.offsetWidth)});
+  const ks=Object.keys(L).map(Number).sort((a,b)=>a-b);let peor=0;
+  ks.slice(0,-1).forEach(k=>{const ws=L[k];if(ws.length<2){peor=1e9;return}peor=Math.max(peor,(w-ws.reduce((a,b)=>a+b,0))/(ws.length-1))});
+  if(L[ks[ks.length-1]].length<2)peor+=40; if(peor<mejor[0]-0.5)mejor=[peor,w];}
+ pe.style.width=mejor[1]+'px';return mejor[0];}
+document.fonts.ready.then(()=>{
+ const c=document.getElementById('c');
+ if(c){ if(n===10) c.style.bottom='190px';
+  const t=document.getElementById('t'); let fs=parseFloat(getComputedStyle(t.tagName==='P'?t:t.firstElementChild).fontSize);
+  // con ilustración: deja al menos 220 px para ella; sin ilustración: llena el espacio
+  const libre=()=>c.clientHeight-[...c.children].reduce((a,e)=>a+e.offsetHeight+parseFloat(getComputedStyle(e).marginTop)+parseFloat(getComputedStyle(e).marginBottom),0)+(c.querySelector('.ilus')?.offsetHeight||0);
+  const min=p.i?(n===8?190:240):40, set=v=>{if(t.tagName==='P')t.style.fontSize=v+'px';else[...t.children].forEach(d=>d.style.fontSize=v+'px')};
+  if(t.tagName==='P'){
+   let best=null;
+   for(let f=50;f>=39;f--){set(f);t.style.width='';const g=justificar(t);if(libre()<min)continue;const sc=Math.max(0,g-f*0.32)*1.5+(50-f)*4;if(!best||sc<best[0])best=[sc,f,t.style.width];}
+   if(best){set(best[1]);t.style.width=best[2];}
+  } else {
+   while(libre()<min&&fs>32){fs-=1;set(fs)}
+   while(libre()>min+60&&fs<54){fs+=1;set(fs)} while(libre()<min&&fs>32){fs-=1;set(fs)}
+   [...t.children].forEach(d=>d.style.gap='26px');
+  }
+  if(!p.i){const extra=libre()-min; if(extra>0) t.style.marginTop=(extra/2)+'px';}
+ }
+ document.body.dataset.listo=1;});
+</script></body></html>
