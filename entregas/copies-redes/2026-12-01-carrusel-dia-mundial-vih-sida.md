@@ -9,14 +9,14 @@
 Marca como base (navy #0A2233, neblina #EFF4F7, azul #0596C8) con **rojo de campaña #D62839** como acento: lazo rojo, viñetas, títulos destacados. **Lazo rojo** grande en la portada y pequeño en cada lámina. Texto sobre rojo en blanco, y sobre neblina en navy.
 
 ## Ganchos (título de la portada)
-1. **VIH y sida: lo que debe saber** ← recomendado
+1. VIH y sida: lo que debe saber
 2. Informarse también es cuidarse
-3. Hablemos del VIH sin miedo y sin estigma
+3. **Hablemos del VIH sin miedo y sin estigma** ← elegido por Nicolas
 
 ## Láminas
 | # | Título | Texto |
 |---|---|---|
-| 1 · Portada | **VIH y sida: lo que debe saber** | 1 de diciembre · Día Mundial de la Lucha contra el VIH/Sida. Informarse también es cuidarse. |
+| 1 · Portada | **Hablemos del VIH sin miedo y sin estigma** | 1 de diciembre · Día Mundial de la Lucha contra el VIH/Sida. Lo que debe saber. |
 | 2 | **¿Qué es el VIH?** | Es el virus de la inmunodeficiencia humana. Ataca las células de defensa del cuerpo (los linfocitos CD4), que nos ayudan a combatir las infecciones. Sin tratamiento, las debilita poco a poco y el cuerpo queda más expuesto a infecciones y otras enfermedades. |
 | 3 | **¿Qué es el sida?** | Es el síndrome de inmunodeficiencia adquirida: la etapa más avanzada de la infección por VIH, cuando las defensas están muy debilitadas. **Tener VIH no es lo mismo que tener sida:** con tratamiento, muchas personas nunca llegan a esa etapa. |
 | 4 | **¿Cómo se transmite?** | • Por relaciones sexuales sin protección. • Por la sangre: al compartir agujas o jeringas. • De la madre al bebé durante el embarazo, el parto o la lactancia, si no hay atención y tratamiento adecuados. |
@@ -65,7 +65,7 @@ Sin cifras. Sin «por validar con el área médica», por su indicación anterio
 ```
 Soy el Agente Copies Redes. Nicolas aprobó el texto del carrusel del Día Mundial de la Lucha contra el VIH/Sida y quiere que lo diseñes para publicarlo HOY, martes 1 de diciembre.
 Texto y caption: entregas/copies-redes/2026-12-01-carrusel-dia-mundial-vih-sida.md (rama agente/copies-redes).
-- Carrusel de 10 láminas, 1080 x 1350, de usted, SIN Helenita. Tono sobrio, informativo, sin estigma: nada de imágenes de personas enfermas ni de pacientes, ni sangre ni agujas en primer plano.
+- Carrusel de 10 láminas, 1080 x 1350, de usted, SIN Helenita. Título de la portada: «Hablemos del VIH sin miedo y sin estigma». Tono sobrio, informativo, sin estigma: nada de imágenes de personas enfermas ni de pacientes, ni sangre ni agujas en primer plano.
 - COLORES (pedido de Nicolas): marca como base (navy #0A2233, neblina #EFF4F7, azul #0596C8) con ROJO de campaña #D62839 como acento (viñetas, títulos destacados) y LAZO ROJO: grande en la portada y pequeño en cada lámina. Bricolage Grotesque 600 y Figtree. Estilo del manual (marca/manual/manual-identidad-corporativa-2026.pdf), textos justificados y marca de agua. Logo (marca/img/logos/).
 - Son láminas educativas con más texto que lo habitual (hasta ~40 palabras): letra grande, bien ordenado, buena lectura. Textos por lámina en el archivo. Pie de la lámina 10: «Santa Helena del Valle IPS · WhatsApp 311 339 8988 · www.santahelenadelvalleips.com». NO menciones infectología ni prometas pruebas o tratamientos de VIH de la IPS. NO menciones terapia respiratoria.
 Entrega: PNG de las 10 láminas en entregas/creativo-instagram/ y muéstraselo a Nicolas en tu sesión.
