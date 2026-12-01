@@ -2,35 +2,33 @@
 <html lang="es"><head><meta charset="utf-8"><title>Carrusel VIH/Sida</title>
 <!-- carrusel.html?l=1..10 · captura: node fuente/capturar.js -->
 <style>
-@font-face{font-family:Bri;src:url(img/bricolage.woff2) format("woff2");font-weight:200 800}
-@font-face{font-family:Fig;src:url(img/figtree.woff2) format("woff2");font-weight:300 900}
 :root{--navy:#0A2233;--neb:#EFF4F7;--azul:#1894D1;--azulp:#004BAD;--rojo:#D62839;--gris:#3E5566}
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:#888}
-#l{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:Fig;color:var(--navy);background:var(--neb)}
+#l{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:"Eras Demi ITC";color:var(--navy);background:var(--neb)}
 #l.oscura{background:radial-gradient(circle at 70% 30%,#123a5c 0%,#0A2233 65%);color:#fff}
 .marca{position:absolute;width:640px;opacity:.07;right:-150px;bottom:-110px}
 .logo{position:absolute;left:72px;top:64px;width:250px}
-.top-r{position:absolute;right:72px;top:70px;display:flex;align-items:center;gap:16px;font-family:Bri;font-weight:700;font-size:30px;color:var(--rojo)}
+.top-r{position:absolute;right:72px;top:70px;display:flex;align-items:center;gap:16px;font-family:"Eras Bold ITC";font-weight:400;font-size:30px;color:var(--rojo)}
 .cont{position:absolute;left:72px;right:72px;top:220px;bottom:150px;display:flex;flex-direction:column}
-h1,h2{font-family:Bri;font-weight:600;letter-spacing:-.03em;line-height:1.02}
-h2{font-size:92px}
+h1,h2{font-family:"Eras Bold ITC";font-weight:400;letter-spacing:-.01em;line-height:1.02}
+h2{font-size:80px}
 h2 em{font-style:normal;color:var(--rojo)}
 .raya{width:120px;height:10px;border-radius:5px;background:var(--rojo);margin:30px 0 34px}
 .txt{font-size:42px;line-height:1.38;text-align:justify;hyphens:none;color:var(--gris)}
-.txt b{color:var(--rojo);font-weight:800}
+.txt b{color:var(--rojo);font-family:"Eras Bold ITC";font-weight:400}
 .lista{display:flex;flex-direction:column;gap:30px}
 .lista div{display:flex;gap:22px;font-size:41px;line-height:1.3;text-align:left;color:var(--gris)}
 .lista div::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:var(--rojo);margin-top:14px;box-shadow:0 0 0 7px rgba(214,40,57,.15)}
 .ilus{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;padding-top:20px}
 .ilus svg{height:100%;max-height:330px;width:auto}
 .nota{font-size:28px;font-style:italic;color:#6C7F8C;margin-top:14px}
-.pie{position:absolute;left:72px;right:72px;bottom:60px;display:flex;justify-content:space-between;align-items:center;font-size:28px;font-weight:700;color:#6C7F8C}
+.pie{position:absolute;left:72px;right:72px;bottom:60px;display:flex;justify-content:space-between;align-items:center;font-size:28px;font-weight:400;color:#6C7F8C}
 .puntos{display:flex;gap:10px}.puntos i{width:12px;height:12px;border-radius:50%;background:#C6D3DC}.puntos i.on{background:var(--rojo);width:36px;border-radius:6px}
 .oscura .puntos i{background:rgba(255,255,255,.3)}.oscura .puntos i.on{background:var(--rojo)}
 .oscura .pie{color:#BFD3E0}
-.contacto{position:absolute;left:0;right:0;bottom:0;height:150px;background:var(--navy);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:31px;font-weight:700}
-.contacto small{font-size:27px;font-weight:600;color:#BFD3E0}
+.contacto{position:absolute;left:0;right:0;bottom:0;height:150px;background:var(--navy);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:31px;font-weight:400}
+.contacto small{font-size:27px;font-weight:400;color:#BFD3E0}
 </style></head><body>
 <section id="l"></section>
 <script>
@@ -46,7 +44,7 @@ const IL={
  celula:`<svg viewBox="0 0 400 300"><circle cx="200" cy="150" r="95" fill="#fff" stroke="#1894D1" stroke-width="8"/><circle cx="200" cy="150" r="42" fill="#D9ECF7" stroke="#1894D1" stroke-width="6"/>
   ${[0,45,90,135,180,225,270,315].map(a=>{const r=a*Math.PI/180,x1=200+95*Math.cos(r),y1=150+95*Math.sin(r),x2=200+125*Math.cos(r),y2=150+125*Math.sin(r);return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#1894D1" stroke-width="7" stroke-linecap="round"/><circle cx="${x2}" cy="${y2}" r="9" fill="#1894D1"/>`}).join('')}
   <g transform="translate(330 60)"><circle r="30" fill="#FCE4E6" stroke="#D62839" stroke-width="6"/>${[0,60,120,180,240,300].map(a=>{const r=a*Math.PI/180;return `<line x1="${30*Math.cos(r)}" y1="${30*Math.sin(r)}" x2="${44*Math.cos(r)}" y2="${44*Math.sin(r)}" stroke="#D62839" stroke-width="5" stroke-linecap="round"/>`}).join('')}</g>
-  <text x="200" y="163" text-anchor="middle" font-family="Bri" font-weight="700" font-size="36" fill="#004BAD">CD4</text></svg>`,
+  <text x="200" y="163" text-anchor="middle" font-family="Eras Bold ITC" font-size="36" fill="#004BAD">CD4</text></svg>`,
  escudo:`<svg viewBox="0 0 400 300"><path d="M200 25 L310 62 V140 C310 210 262 255 200 282 C138 255 90 210 90 140 V62 Z" fill="#fff" stroke="#1894D1" stroke-width="9" stroke-linejoin="round"/>
   <path d="M200 25 L210 90 L185 130 L215 175 L195 230 L200 282" ${S} stroke="#D62839" stroke-width="7" stroke-dasharray="2 0"/><path d="M200 25 L310 62 V140 C310 210 262 255 200 282" fill="#D9ECF7" opacity=".55"/></svg>`,
  abrazo:`<svg viewBox="0 0 400 300" ${S} stroke-width="9"><circle cx="150" cy="80" r="40" stroke="#1894D1" fill="#fff"/><circle cx="250" cy="80" r="40" stroke="#004BAD" fill="#fff"/>
@@ -83,9 +81,9 @@ if(p.osc){
  h+=`<img class="logo" src="img/logo-con-lema-transparente.png" style="width:300px">
  <div style="position:absolute;right:-10px;top:330px">${lazo(700)}</div>
  <div style="position:absolute;left:72px;top:400px;width:600px">
-  <span style="display:inline-block;background:var(--rojo);color:#fff;font-family:Bri;font-weight:700;font-size:30px;letter-spacing:.04em;text-transform:uppercase;padding:14px 28px;border-radius:999px">1 de diciembre</span>
+  <span style="display:inline-block;background:var(--rojo);color:#fff;font-family:'Eras Bold ITC';font-weight:400;font-size:30px;letter-spacing:.04em;text-transform:uppercase;padding:14px 28px;border-radius:999px">1 de diciembre</span>
   <h1 style="font-size:104px;margin-top:34px">Hablemos del VIH <span style="color:#FF6B78">sin miedo</span> y <span style="color:#FF6B78">sin estigma</span></h1>
-  <p style="margin-top:38px;font-size:40px;line-height:1.3;color:#DCEAF2;font-weight:600;text-align:justify">Día Mundial de la Lucha contra el VIH/Sida. Lo que debe saber.</p></div>
+  <p style="margin-top:38px;font-size:40px;line-height:1.3;color:#DCEAF2;font-weight:400;text-align:justify">Día Mundial de la Lucha contra el VIH/Sida. Lo que debe saber.</p></div>
  <div class="pie"><span>Deslice →</span>${puntos}</div>`;
 } else {
  h+=`<img class="logo" src="img/logo-completo-transparente.png">
@@ -118,7 +116,7 @@ document.fonts.ready.then(()=>{
   const min=p.i?(n===8?190:240):40, set=v=>{if(t.tagName==='P')t.style.fontSize=v+'px';else[...t.children].forEach(d=>d.style.fontSize=v+'px')};
   if(t.tagName==='P'){
    let best=null;
-   for(let f=50;f>=39;f--){set(f);t.style.width='';const g=justificar(t);if(libre()<min)continue;const sc=Math.max(0,g-f*0.32)*1.5+(50-f)*4;if(!best||sc<best[0])best=[sc,f,t.style.width];}
+   for(let f=48;f>=(n===8?38:41);f--){set(f);t.style.width='';const g=justificar(t);if(libre()<min)continue;const sc=Math.max(0,g-f*0.32)*1.5+(50-f)*4;if(!best||sc<best[0])best=[sc,f,t.style.width];}
    if(best){set(best[1]);t.style.width=best[2];}
   } else {
    while(libre()<min&&fs>32){fs-=1;set(fs)}

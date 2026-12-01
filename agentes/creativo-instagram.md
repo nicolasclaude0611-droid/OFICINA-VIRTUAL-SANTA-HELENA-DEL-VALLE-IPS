@@ -87,3 +87,6 @@ escenas** (personas, familias, consultorio) y a **Helenita en escena**.
 - **Ilustraciones a la medida con IA** (ElevenLabs, unos 600 créditos cada una): solo para piezas especiales y
   con permiso de Nicolas, a través del Agente Helenita o con el costo confirmado.
 - Nada de fotos de banco que parezcan pacientes reales.
+
+## Letra Eras (licenciada)
+Está en Drive: «06 Marca / Tipografías / ERASMD.zip» (id 18Yv6q9skhd51sC9Ubm0nXjNpNRwmZ7UY). Al iniciar una sesión nueva, descárgala con el conector de Drive, descomprime los .TTF en ~/.local/share/fonts y corre `fc-cache -f`. Nunca subas los archivos de la letra al repositorio (es público).
