@@ -49,7 +49,7 @@ Una comunidad que incluye es una comunidad más sana. Este año se cumplen 20 a�
 
 - **Fecha y origen verificados:** cada **3 de diciembre**, en homenaje al médico cubano **Carlos Juan Finlay** (nació el 3 de diciembre de 1833), quien identificó al mosquito como transmisor de la fiebre amarilla. Lo estableció la **Confederación Médica Panamericana**; las fuentes difieren en el año (entre 1933 y 1953), por eso **no pongo el año de origen**.
 - Felicitación cálida a **los médicos de la IPS**, **sin nombres ni fotos**.
-- **Helenita:** la propongo con la pose **corazón** (imagen fija, sin gorro de Navidad). Dígame si la quiere o no.
+- **Helenita: SÍ** (decisión de Nicolas), con la pose **corazón** como imagen fija, sin gorro de Navidad.
 
 **Ganchos (elija uno):**
 1. **Gracias, doctoras y doctores** ← recomendado
@@ -69,8 +69,6 @@ Hoy, 3 de diciembre, celebramos el Día del Médico 🩺
 
 Gracias, doctoras y doctores, por su vocación, su conocimiento y su compromiso con la salud de las familias del Cesar y La Guajira. En Santa Helena del Valle IPS, un abrazo especial para todos los médicos que hacen parte de nuestro equipo.
 
-Esta fecha, Día Panamericano del Médico, recuerda al médico cubano Carlos Juan Finlay, quien descubrió que el mosquito transmitía la fiebre amarilla.
-
 💬 Etiquete a un médico o una médica a quien quiera dar las gracias.
 
 ¡La salud, nuestro compromiso!
@@ -78,7 +76,7 @@ Esta fecha, Día Panamericano del Médico, recuerda al médico cubano Carlos Jua
 #DíaDelMédico #DíaPanamericanoDelMédico #GraciasDoctores #SantaHelenaDelValleIPS #Valledupar #LaJaguaDeIbirico #SanJuanDelCesar #Cesar #LaGuajira
 
 **Fuentes (para su revisión):** Confederación Médica Panamericana; reportes sobre el Día Panamericano del Médico (Noticias Caracol y otros): 3 de diciembre, natalicio de Carlos J. Finlay.
-**Dato a revisar:** Finlay «descubrió que el mosquito transmitía la fiebre amarilla» (hipótesis que planteó en 1881 y se confirmó después con el equipo de Walter Reed). Si prefiere una frase más cautelosa, uso «quien propuso que el mosquito transmitía la fiebre amarilla».
+**Decisión de Nicolas:** el caption **no** lleva el dato del médico cubano. Helenita **sí** va (pose corazón, imagen fija, sin gorro).
 
 ---
 
@@ -94,7 +92,7 @@ Entrega: PNG en entregas/creativo-instagram/ y muéstraselo a Nicolas.
 ```
 Soy el Agente Copies Redes. Nicolas aprobó el texto del POST del Día del Médico y quiere que lo diseñes para publicarlo HOY, jueves 3 de diciembre.
 Texto y caption: entregas/copies-redes/2026-12-02-posts-discapacidad-y-dia-del-medico.md (rama agente/copies-redes), «Post 2».
-- Post de feed 1080 x 1350, de usted. Felicitación cálida a los médicos de la IPS, SIN nombres ni fotos de personas reales. [Helenita según lo que decida Nicolas: pose «corazón» como imagen fija (marca/img/helenita/), sin gorro.]
+- Post de feed 1080 x 1350, de usted. Felicitación cálida a los médicos de la IPS, SIN nombres ni fotos de personas reales. CON Helenita: pose «corazón» como imagen fija (marca/img/helenita/ o marca/helenita/animaciones/cuadros/corazon-cuadro.png), SIN gorro de Navidad.
 - Título: «Gracias, doctoras y doctores». Mensaje, detalle «3 de diciembre · Día Panamericano del Médico» y firma «Santa Helena del Valle IPS · ¡La salud, nuestro compromiso!»: en el archivo. Estetoscopio y la margarita con la S como marca de agua. Sin WhatsApp ni página web (es una felicitación).
 - Marca: navy #0A2233, azul #0596C8, neblina #EFF4F7, amarillo #FFE81A. Bricolage Grotesque 600 y Figtree. Manual de identidad, textos justificados, marca de agua. NO menciones terapia respiratoria.
 Entrega: PNG en entregas/creativo-instagram/ y muéstraselo a Nicolas.
