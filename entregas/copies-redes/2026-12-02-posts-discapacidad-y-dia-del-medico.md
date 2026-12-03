@@ -20,10 +20,10 @@ Dos posts de feed (1080 × 1350), de usted, **sin fotos ni nombres de personas r
 - **Apoyo:** Hoy, Día Internacional de las Personas con Discapacidad, recordamos que la inclusión, el respeto y la accesibilidad son derechos de todos. (21 palabras)
 - **Tres puntos** (viñetas azules, letra grande):
   1. Cada persona merece ser tratada con respeto y tener las mismas oportunidades.
-  2. La accesibilidad beneficia a toda la comunidad: rampas, información clara y trato digno.
+  2. Ser accesibles es comunicarnos con claridad, tener paciencia y hacer posible que cada persona participe en igualdad de condiciones.
   3. La inclusión empieza por escuchar y por reconocer las capacidades de cada persona.
 - **Firma al pie (franja navy):** Santa Helena del Valle IPS · ¡La salud, nuestro compromiso!
-- **Visual:** ilustración plana y respetuosa de personas diversas (con silla de ruedas, bastón, audífono, persona con baja visión) acompañándose, sin rostros de dolor ni de «paciente»; símbolo de accesibilidad; sin Helenita.
+- **Visual:** ilustración plana y respetuosa de personas diversas (con bastón, audífono, persona con baja visión; **sin el símbolo de la silla de ruedas**) acompañándose, sin rostros de dolor ni de «paciente»; sin símbolo de silla de ruedas; sin Helenita.
 
 **Caption (listo para copiar)**
 
@@ -32,7 +32,7 @@ Hoy, 3 de diciembre, es el Día Internacional de las Personas con Discapacidad �
 Una comunidad que incluye es una comunidad más sana. Este año se cumplen 20 años de la Convención sobre los Derechos de las Personas con Discapacidad, que recuerda que todas las personas tenemos los mismos derechos: a la salud, a la educación, al trabajo y a participar en la vida de la comunidad.
 
 ✔️ El respeto y el trato digno empiezan por cada uno de nosotros.
-✔️ La accesibilidad (rampas, información clara, espacios seguros) beneficia a todos.
+✔️ Ser accesibles es comunicarnos con claridad, tener paciencia y hacer posible que cada persona participe en igualdad de condiciones.
 ✔️ La inclusión empieza por escuchar y por reconocer las capacidades de cada persona.
 
 💬 Comparta este post: la inclusión es tarea de todos.
@@ -58,7 +58,7 @@ Una comunidad que incluye es una comunidad más sana. Este año se cumplen 20 a�
 
 **Texto de la imagen**
 - **Título:** Gracias, doctoras y doctores
-- **Mensaje:** Feliz Día del Médico. Gracias por su vocación, su conocimiento y su compromiso con la salud de las familias del Cesar y La Guajira. (25 palabras)
+- **Mensaje:** Feliz Día del Médico. Gracias por su vocación, su conocimiento y su compromiso con la salud de todas las personas.
 - **Detalle pequeño:** 3 de diciembre · Día Panamericano del Médico
 - **Visual:** estetoscopio y flor de la marca como marca de agua; Helenita `corazon` (si Nicolas la quiere); sin personas reales.
 - **Firma al pie:** Santa Helena del Valle IPS · ¡La salud, nuestro compromiso!
@@ -67,7 +67,7 @@ Una comunidad que incluye es una comunidad más sana. Este año se cumplen 20 a�
 
 Hoy, 3 de diciembre, celebramos el Día del Médico 🩺
 
-Gracias, doctoras y doctores, por su vocación, su conocimiento y su compromiso con la salud de las familias del Cesar y La Guajira. En Santa Helena del Valle IPS, un abrazo especial para todos los médicos que hacen parte de nuestro equipo.
+Gracias, doctoras y doctores, por su vocación, su conocimiento y su compromiso con la salud de todas las personas. En Santa Helena del Valle IPS, un abrazo especial para todos los médicos, y en especial para quienes hacen parte de nuestro equipo.
 
 💬 Etiquete a un médico o una médica a quien quiera dar las gracias.
 
@@ -84,7 +84,7 @@ Gracias, doctoras y doctores, por su vocación, su conocimiento y su compromiso 
 ```
 Soy el Agente Copies Redes. Nicolas aprobó el texto del POST del Día Internacional de las Personas con Discapacidad y quiere que lo diseñes para publicarlo HOY, jueves 3 de diciembre.
 Texto y caption: entregas/copies-redes/2026-12-02-posts-discapacidad-y-dia-del-medico.md (rama agente/copies-redes), «Post 1».
-- Post de feed 1080 x 1350, de usted, SIN Helenita, para publicarlo HOY. Mensaje de inclusión y respeto: ilustración plana de personas diversas (con silla de ruedas, bastón, audífono, baja visión) acompañándose, sin rostros de dolor ni de paciente, símbolo de accesibilidad. Nada de fotos de personas ni de pacientes.
+- Post de feed 1080 x 1350, de usted, SIN Helenita, para publicarlo HOY. Mensaje de inclusión y respeto: ilustración plana de personas diversas (con silla de ruedas, bastón, audífono, baja visión) acompañándose, sin rostros de dolor ni de paciente, sin símbolo de silla de ruedas. Nada de fotos de personas ni de pacientes.
 - Título: «Una comunidad que incluye es más sana». Apoyo y tres puntos: en el archivo. Firma al pie, franja navy: «Santa Helena del Valle IPS · ¡La salud, nuestro compromiso!». SIN servicios, SIN WhatsApp y SIN página web: solo conmemorar el día.
 - Marca: navy #0A2233, azul #0596C8, neblina #EFF4F7, amarillo #FFE81A solo en detalles. Bricolage Grotesque 600 y Figtree. Manual de identidad (marca/manual/manual-identidad-corporativa-2026.pdf), textos justificados, marca de agua. NO menciones terapia respiratoria.
 Entrega: PNG en entregas/creativo-instagram/ y muéstraselo a Nicolas.
