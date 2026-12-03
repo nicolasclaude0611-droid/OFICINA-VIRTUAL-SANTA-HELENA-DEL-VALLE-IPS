@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Posts 3 de diciembre</title>
+<!-- posts.html?p=1 (discapacidad) | p=2 (Día del Médico) · captura: node fuente/capturar.js -->
+<style>
+:root{--navy:#0A2233;--neb:#EFF4F7;--azul:#1894D1;--azulp:#004BAD;--am:#FFF212;--ocre:#FFCC29;--gris:#3E5566}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#888}
+#p{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:"Eras Demi ITC";color:var(--navy);background:var(--neb)}
+#p.azul{background:linear-gradient(160deg,#004BAD 0%,#1A6DBD 40%,#1894D1 78%,#4CAFDC 100%);color:#fff}
+.marca{position:absolute;opacity:.07}
+.azul .marca{opacity:.09;filter:brightness(0) invert(1)}
+.logo{position:absolute;left:70px;top:60px;width:270px}
+.chip{display:inline-block;background:var(--azul);color:#fff;font-family:"Eras Bold ITC";font-size:27px;letter-spacing:.04em;text-transform:uppercase;padding:12px 26px;border-radius:999px}
+.azul .chip{background:var(--am);color:var(--navy)}
+h1{font-family:"Eras Bold ITC";font-weight:400;line-height:1.02;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--azul)}
+.azul h1 em{color:var(--am)}
+.txt{text-align:justify;hyphens:none;line-height:1.35}
+.pts{display:flex;flex-direction:column;gap:14px}
+.pt{display:flex;align-items:center;gap:22px;background:#fff;border-radius:24px;padding:14px 26px;box-shadow:0 6px 0 rgba(24,148,209,.18)}
+.pt .n{flex:none;width:58px;height:58px;border-radius:50%;background:var(--azul);color:#fff;font-family:"Eras Bold ITC";font-size:30px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 6px rgba(255,242,18,.55)}
+.pt p{font-size:32px;line-height:1.25;color:var(--gris);text-align:justify;hyphens:none}
+.franja{position:absolute;left:0;right:0;bottom:0;height:112px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-size:32px;gap:16px}
+.franja b{font-family:"Eras Bold ITC";font-weight:400}
+.franja i{font-style:normal;font-family:"Eras Medium ITC";color:var(--am)}
+.linea{position:absolute;left:0;right:0;bottom:112px;height:8px;background:linear-gradient(90deg,var(--am),var(--ocre))}
+</style></head><body>
+<section id="p"></section>
+<script>
+const n=+(new URLSearchParams(location.search).get('p')||1), P=document.getElementById('p');
+const firma=`<div class="linea"></div><div class="franja"><b>Santa Helena del Valle IPS</b><span>·</span><i>¡La Salud, nuestro compromiso!</i></div>`;
+// ---------- ilustración: personas diversas acompañándose (plana, sin rostros) ----------
+const piel=['#F2C9A0','#C98E62','#8D5A3B','#E7B48A'];
+const persona=(x,ropa,pielc,pelo,alto=1,extra='')=>`<g transform="translate(${x} 0) scale(${alto})">${extra}</g>`;
+function gente(){
+ const S='stroke-linecap="round" stroke-linejoin="round"';
+ return `<svg viewBox="0 0 1000 420" width="940">
+ <ellipse cx="500" cy="405" rx="470" ry="16" fill="#0A2233" opacity=".08"/>
+ <!-- 1 · persona con bastón blanco (baja visión), con gafas oscuras -->
+ <g transform="translate(90 0)">
+  <path d="M40 400 L52 290 L70 290 L72 400Z" fill="#0A2233"/><path d="M78 400 L84 290 L102 290 L108 400Z" fill="#0A2233"/>
+  <path d="M30 300 C30 220 40 170 74 165 C108 170 118 220 118 300Z" fill="#1894D1"/>
+  <circle cx="74" cy="125" r="38" fill="${piel[1]}"/><path d="M36 118 C36 85 60 78 76 80 C100 80 114 96 112 120 C104 104 82 98 60 104 C50 108 42 114 36 118Z" fill="#2B1B14"/>
+  <rect x="50" y="118" width="52" height="15" rx="7" fill="#0A2233"/>
+  <path d="M112 200 C130 230 140 260 146 290" stroke="${piel[1]}" stroke-width="18" ${S} fill="none"/>
+  <path d="M150 288 L190 404" stroke="#fff" stroke-width="7" ${S}/><path d="M186 392 L192 406" stroke="#D62839" stroke-width="8" ${S}/>
+  <path d="M38 200 C28 240 34 270 60 290" stroke="${piel[1]}" stroke-width="18" ${S} fill="none"/>
+ </g>
+ <!-- 2 · persona que lo acompaña, toma del brazo -->
+ <g transform="translate(250 0)">
+  <path d="M40 400 L50 290 L68 290 L70 400Z" fill="#004BAD"/><path d="M76 400 L82 290 L100 290 L104 400Z" fill="#004BAD"/>
+  <path d="M28 300 C28 220 40 172 72 168 C106 172 116 220 116 300Z" fill="#FFCC29"/>
+  <circle cx="72" cy="128" r="36" fill="${piel[0]}"/><path d="M34 128 C30 86 60 74 82 80 C110 88 116 116 108 150 C104 128 100 112 92 106 C74 110 52 108 40 100 C36 110 36 120 34 128Z" fill="#7A3E1D"/>
+  <path d="M32 200 C10 230 -10 250 -40 262" stroke="${piel[0]}" stroke-width="18" ${S} fill="none"/>
+  <path d="M112 200 C126 236 126 262 118 290" stroke="${piel[0]}" stroke-width="18" ${S} fill="none"/>
+ </g>
+ <!-- 3 · persona en silla de ruedas -->
+ <g transform="translate(450 0)">
+  <circle cx="110" cy="330" r="72" fill="none" stroke="#0A2233" stroke-width="12"/><circle cx="110" cy="330" r="10" fill="#0A2233"/>
+  <path d="M110 330 L110 262 M110 330 L170 330 M110 330 L60 290 M110 330 L60 375" stroke="#0A2233" stroke-width="4" opacity=".5"/>
+  <circle cx="230" cy="384" r="18" fill="none" stroke="#0A2233" stroke-width="9"/>
+  <path d="M60 200 L60 290 L200 290 L230 380" stroke="#0A2233" stroke-width="12" ${S} fill="none"/>
+  <path d="M60 200 L40 196" stroke="#0A2233" stroke-width="12" ${S}/>
+  <path d="M70 290 L70 210 C70 180 90 160 120 160 C150 160 160 185 160 215 L160 285Z" fill="#1894D1"/>
+  <path d="M120 280 L200 280 L210 360 L190 360 L184 300 L120 300Z" fill="#0A2233"/><path d="M190 360 L224 360 L224 372 L188 372Z" fill="#0A2233"/>
+  <circle cx="118" cy="118" r="38" fill="${piel[2]}"/><path d="M80 116 C78 82 100 72 120 74 C146 76 160 96 156 120 C146 98 120 92 96 100 C88 104 84 110 80 116Z" fill="#1B1210"/>
+  <circle cx="86" cy="76" r="20" fill="#1B1210"/>
+  <path d="M150 196 C176 220 196 236 214 238" stroke="${piel[2]}" stroke-width="18" ${S} fill="none"/>
+ </g>
+ <!-- 4 · persona con audífono, de pie, mano en el hombro -->
+ <g transform="translate(700 0)">
+  <path d="M40 400 L52 290 L70 290 L72 400Z" fill="#0A2233"/><path d="M78 400 L84 290 L102 290 L108 400Z" fill="#0A2233"/>
+  <path d="M28 300 C28 220 40 172 72 168 C106 172 116 220 116 300Z" fill="#004BAD"/>
+  <circle cx="72" cy="128" r="36" fill="${piel[3]}"/><path d="M36 122 C36 90 56 82 74 84 C96 86 110 100 108 124 C100 108 84 102 66 104 C52 108 42 114 36 122Z" fill="#B9B4AE"/>
+  <path d="M35 128 C26 128 26 146 36 148" stroke="#FFCC29" stroke-width="8" ${S} fill="none"/><circle cx="34" cy="150" r="5" fill="#FFCC29"/>
+  <path d="M30 196 C10 210 -14 214 -34 210" stroke="${piel[3]}" stroke-width="18" ${S} fill="none"/>
+  <path d="M112 200 C126 236 126 262 118 290" stroke="${piel[3]}" stroke-width="18" ${S} fill="none"/>
+ </g>
+ <!-- símbolo de accesibilidad -->
+ <g transform="translate(890 40)"><circle r="54" fill="#1894D1"/><circle cx="2" cy="-30" r="8" fill="#fff"/>
+  <path d="M-2 -18 L-4 8 L18 8 L28 30 M-16 -6 C-34 4 -34 32 -12 40 C6 46 22 34 20 18 M-4 -6 L14 -6" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+ <!-- corazones pequeños -->
+ <path d="M430 60 c-10-14 -32-6 -24 10 l24 22 24-22 c8-16 -14-24 -24-10z" fill="#FFF212" stroke="#FFCC29" stroke-width="3"/>
+ </svg>`;
+}
+// ---------- estetoscopio (línea) ----------
+const esteto=`<svg viewBox="0 0 400 520" width="300" style="position:absolute;left:640px;top:1010px;opacity:.9;transform:rotate(-90deg)">
+ <g fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" opacity=".28">
+ <path d="M90 40 C60 40 50 70 50 110 C50 200 120 250 170 250 C220 250 290 200 290 110 C290 70 280 40 250 40"/>
+ <path d="M170 250 L170 340 C170 420 230 460 290 430 C330 410 340 370 340 340"/>
+ <circle cx="340" cy="310" r="34" fill="#fff" fill-opacity=".25"/></g>
+ <g fill="#FFF212" opacity=".9"><circle cx="90" cy="40" r="12"/><circle cx="250" cy="40" r="12"/></g></svg>`;
+let h='';
+if(n===1){
+ h+=`<img class="marca" src="img/icono-margarita-con-S-transparente.png" style="right:-170px;top:120px;width:700px">
+ <img class="logo" src="img/logo-completo-transparente.png">
+ <div id="c" style="position:absolute;left:70px;right:70px;top:190px;bottom:150px;display:flex;flex-direction:column">
+  <div><span class="chip">3 de diciembre</span></div>
+  <h1 style="font-size:80px;margin-top:18px">Una comunidad que <em>incluye</em> es más sana</h1>
+  <p class="txt" id="t1" style="font-size:33px;margin-top:20px;color:var(--gris)">Hoy, Día Internacional de las Personas con Discapacidad, recordamos que la inclusión, el respeto y la accesibilidad son derechos de todos.</p>
+  <div id="ilus" style="flex:1;min-height:0;display:flex;align-items:center;justify-content:center;margin:6px 0">${gente()}</div>
+  <div class="pts">
+   <div class="pt"><span class="n">1</span><p>Cada persona merece ser tratada con respeto y tener las mismas oportunidades.</p></div>
+   <div class="pt"><span class="n">2</span><p>La accesibilidad beneficia a toda la comunidad: rampas, información clara y trato digno.</p></div>
+   <div class="pt"><span class="n">3</span><p>La inclusión empieza por escuchar y por reconocer las capacidades de cada persona.</p></div>
+  </div>
+ </div>${firma}`;
+} else {
+ P.className='azul';
+ h+=`<img class="marca" src="img/icono-margarita-con-S-transparente.png" style="right:-160px;top:60px;width:720px">
+ <img class="logo" src="img/logo-con-lema-transparente.png" style="width:290px">
+ <div style="position:absolute;left:70px;top:250px;width:940px">
+  <span class="chip">3 de diciembre · Día Panamericano del Médico</span>
+  <h1 style="font-size:100px;margin-top:30px">Gracias,<br><em>doctoras<br>y doctores</em></h1>
+ </div>
+ <div style="position:absolute;left:70px;top:700px;width:560px;background:#fff;color:var(--navy);border-radius:30px;padding:34px 36px;box-shadow:0 10px 0 rgba(255,242,18,.85)"><svg viewBox="0 0 120 120" width="130" style="position:absolute;right:-30px;top:-60px;background:#FFF212;border-radius:50%;padding:18px;box-shadow:0 6px 0 rgba(10,34,51,.15)"><g fill="none" stroke="#004BAD" stroke-width="7" stroke-linecap="round"><path d="M28 14 C18 14 16 24 16 36 C16 62 34 74 48 74 C62 74 80 62 80 36 C80 24 78 14 68 14"/><path d="M48 74 L48 88 C48 104 64 110 78 104 C88 100 92 90 92 82"/><circle cx="92" cy="72" r="10" fill="#fff"/></g><circle cx="28" cy="14" r="5" fill="#004BAD"/><circle cx="68" cy="14" r="5" fill="#004BAD"/></svg>
+  <p style="font-family:'Eras Bold ITC';font-size:42px;color:var(--azulp)">Feliz Día del Médico</p>
+  <p class="txt" id="t2" style="font-size:35px;margin-top:14px;color:var(--gris)">Gracias por su vocación, su conocimiento y su compromiso con la salud de las familias del Cesar y La Guajira.</p>
+ </div>
+ <img src="img/helenita-corazon.png" style="position:absolute;right:-150px;bottom:112px;width:820px">${firma}`;
+}
+P.innerHTML=h;
+function justificar(pe){
+ const w=document.createTreeWalker(pe,NodeFilter.SHOW_TEXT);const ns=[];while(w.nextNode())ns.push(w.currentNode);
+ ns.forEach(t=>{const f=document.createDocumentFragment();t.textContent.split(/(\s+)/).forEach(x=>{if(!x)return;if(/^\s+$/.test(x))f.appendChild(document.createTextNode(' '));else{const s=document.createElement('span');s.textContent=x;f.appendChild(s)}});t.replaceWith(f)});
+ const sp=[...pe.querySelectorAll('span')];const W0=pe.parentElement.clientWidth-(n===2?0:0);let mejor=[1e9,pe.offsetWidth];const w0=pe.offsetWidth;
+ for(let w=w0;w>=w0-100;w-=2){pe.style.width=w+'px';const L={};sp.forEach(e=>{const t=Math.round(e.offsetTop/8);(L[t]=L[t]||[]).push(e.offsetWidth)});
+  const ks=Object.keys(L).map(Number).sort((a,b)=>a-b);let peor=0;
+  ks.slice(0,-1).forEach(k=>{const ws=L[k];if(ws.length<2){peor=1e9;return}peor=Math.max(peor,(w-ws.reduce((a,b)=>a+b,0))/(ws.length-1))});
+  if(L[ks[ks.length-1]].length<2)peor+=40; if(peor<mejor[0]-0.5)mejor=[peor,w];}
+ pe.style.width=mejor[1]+'px';}
+document.fonts.ready.then(()=>{document.querySelectorAll('.txt,.pt p').forEach(justificar);
+ const il=document.getElementById('ilus'); if(il){const s=il.querySelector('svg');s.style.height=il.clientHeight+'px';s.style.width='auto';}
+ document.body.dataset.listo=1});
+</script></body></html>
