@@ -8,3 +8,5 @@ Texto aprobado por Nicolas, enviado por el Agente Copies Redes (`entregas/copies
 ## Versión 3 (7 dic, tras «no me gustó» de Nicolas)
 - `post-velitas-v3-B.png`: sin marca de agua, título grande a todo el ancho, mensaje justificado debajo, tres velas grandes con ramitas en la mitad inferior izquierda y Helenita grande a la derecha. Diseño: `fuente/post-v3.html?v=B` (`node fuente/capturar-v3.js`; la variante A, «calle de velitas», se descartó).
 - `post-velitas.png` (v2, tarjeta centrada) no le gustó a Nicolas.
+
+**Aprobado por Nicolas el 7 dic 2026 (v3-B).** En Drive: «01 Posts / 2026-12 Diciembre / 2026-12-07 Post Noche de Velitas» (imagen + caption).
