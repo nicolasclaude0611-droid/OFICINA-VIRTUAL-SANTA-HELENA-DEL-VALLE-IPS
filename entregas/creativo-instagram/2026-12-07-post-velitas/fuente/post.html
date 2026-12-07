@@ -1,65 +1,70 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><title>Post Velitas</title>
-<!-- captura: node fuente/capturar.js -->
+<html lang="es"><head><meta charset="utf-8"><title>Post Velitas · tarjeta</title>
+<!-- Tarjeta de saludo a toda escena · captura: node fuente/capturar.js -->
 <style>
-:root{--navy:#0A2233;--azul:#1894D1;--am:#FFF212;--ocre:#FFCC29}
+:root{--navy:#0A2233;--azul:#1894D1;--neb:#EFF4F7;--am:#FFF212;--ocre:#FFCC29}
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:#888}
-#p{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:"Eras Demi ITC";color:#fff;
- background:radial-gradient(ellipse at 30% 92%,rgba(255,204,41,.28) 0%,rgba(255,204,41,0) 45%),radial-gradient(circle at 75% 20%,#14406A 0%,#0A2233 60%)}
-.marca{position:absolute;right:-170px;top:-60px;width:700px;opacity:.07}
-.logo{position:absolute;left:66px;top:56px;width:280px}
-.chip{display:inline-block;background:var(--am);color:var(--navy);font-family:"Eras Bold ITC";font-size:27px;letter-spacing:.04em;text-transform:uppercase;padding:12px 26px;border-radius:999px}
-h1{font-family:"Eras Bold ITC";font-weight:400;line-height:1;font-size:92px}
-h1 em{font-style:normal;color:var(--am);text-shadow:0 0 40px rgba(255,204,41,.55)}
-.sub{font-size:32px;line-height:1.3;color:#DCEAF2;text-align:justify;hyphens:none}
-.tips{display:flex;flex-direction:column;gap:12px}
-.tip{display:flex;align-items:center;gap:20px;background:rgba(255,255,255,.09);border:2px solid rgba(255,255,255,.16);border-radius:24px;padding:11px 22px}
-.tip .ic{flex:none;width:72px;height:72px;border-radius:50%;background:var(--am);display:flex;align-items:center;justify-content:center;box-shadow:0 0 22px rgba(255,204,41,.45)}
-.tip p{font-size:31px;line-height:1.22}
-.tip b{font-family:"Eras Bold ITC";font-weight:400;color:var(--am)}
-.hel{position:absolute;right:-6px;bottom:104px;height:760px}
-.amarilla{position:absolute;left:0;right:0;bottom:96px;height:8px;background:linear-gradient(90deg,var(--am),var(--ocre))}
-.banda{position:absolute;left:0;right:0;bottom:0;height:96px;background:#fff;display:flex;align-items:center;justify-content:center}
-.banda p{font-family:"Eras Medium ITC";font-size:36px;color:var(--azul)}
+#p{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:"Eras Demi ITC";color:var(--neb);
+ background:radial-gradient(ellipse 80% 38% at 45% 100%,rgba(255,204,41,.55) 0%,rgba(255,170,40,.18) 45%,rgba(255,204,41,0) 75%),
+ linear-gradient(180deg,#0A2233 0%,#0C2E4D 38%,#125A8F 72%,#1894D1 100%)}
+.marca{position:absolute;left:50%;top:330px;width:760px;transform:translateX(-50%);opacity:.06}
+.cap{position:absolute;inset:0;pointer-events:none}
+h1{font-family:"Eras Bold ITC";font-weight:400;text-align:center;line-height:1.04;font-size:96px;text-shadow:0 6px 30px rgba(0,0,0,.35)}
+h1 em{font-style:normal;color:var(--am);text-shadow:0 0 36px rgba(255,204,41,.7)}
+.msg{font-size:38px;line-height:1.35;text-align:justify;text-align-last:center;hyphens:none;color:#DCEAF2}
+.msg b{font-family:"Eras Bold ITC";font-weight:400;color:#fff}
+.hel{position:absolute;right:-190px;bottom:0;width:720px}
 </style></head><body>
 <section id="p"></section>
 <script>
-const S='fill="none" stroke="#0A2233" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"';
-const ic={
- nino:`<svg width="42" height="42" viewBox="0 0 40 40" ${S}><circle cx="20" cy="11" r="6"/><path d="M10 36c0-8 4-14 10-14s10 6 10 14"/><path d="M4 4l32 32" stroke="#D62839"/></svg>`,
- cortina:`<svg width="42" height="42" viewBox="0 0 40 40" ${S}><path d="M4 5h32"/><path d="M8 5c0 12 2 22 6 30M32 5c0 12-2 22-6 30"/><path d="M14 35h-6M26 35h6"/><path d="M20 14c-3 4-3 7 0 9 3-2 3-5 0-9z" fill="#0A2233"/></svg>`,
- ojo:`<svg width="42" height="42" viewBox="0 0 40 40" ${S}><path d="M3 20s6-11 17-11 17 11 17 11-6 11-17 11S3 20 3 20z"/><circle cx="20" cy="20" r="5" fill="#0A2233"/></svg>`,
- polvora:`<svg width="42" height="42" viewBox="0 0 40 40" ${S}><path d="M20 22v14"/><path d="M20 22l-9-9M20 22l9-9M20 22V8M20 22l-12 2M20 22l12 2"/><circle cx="20" cy="20" r="17" stroke="#D62839"/><path d="M8 8l24 24" stroke="#D62839"/></svg>`,
-};
-// velitas: vela con llama y halo
-const vela=(x,h,w=34)=>`<g transform="translate(${x} 0)">
- <ellipse cx="${w/2}" cy="${200-h-26}" rx="46" ry="56" fill="url(#halo)"/>
- <path d="M${w/2} ${200-h-50} C${w/2+13} ${200-h-30} ${w/2+9} ${200-h-8} ${w/2} ${200-h-6} C${w/2-9} ${200-h-8} ${w/2-13} ${200-h-30} ${w/2} ${200-h-50}Z" fill="#FFCC29"/>
- <path d="M${w/2} ${200-h-36} C${w/2+6} ${200-h-24} ${w/2+4} ${200-h-12} ${w/2} ${200-h-10} C${w/2-4} ${200-h-12} ${w/2-6} ${200-h-24} ${w/2} ${200-h-36}Z" fill="#FFF7C0"/>
- <path d="M${w/2} ${200-h-6} v-6" stroke="#3a2a1a" stroke-width="3"/>
- <rect x="0" y="${200-h}" width="${w}" height="${h}" rx="6" fill="#FFFBEA"/><rect x="${w*0.62}" y="${200-h}" width="${w*0.38}" height="${h}" rx="6" fill="#EADFC0"/>
- <path d="M4 ${200-h+4} q6 14 0 22" stroke="#FFFBEA" stroke-width="7" stroke-linecap="round" fill="none"/></g>`;
-const velas=`<svg viewBox="0 0 600 210" width="540" style="position:absolute;left:50px;bottom:104px">
- <defs><radialGradient id="halo"><stop offset="0" stop-color="#FFCC29" stop-opacity=".75"/><stop offset="1" stop-color="#FFCC29" stop-opacity="0"/></radialGradient></defs>
- <path d="M0 202 H600" stroke="#FFCC29" stroke-opacity=".35" stroke-width="4"/>
- ${vela(40,70)}${vela(130,100)}${vela(220,55)}${vela(310,85)}${vela(400,62)}${vela(490,95)}</svg>`;
-let h=`<img class="marca" src="img/icono-margarita-con-S-transparente.png">
-<img class="logo" src="img/logo-con-lema-transparente.png">
-<div style="position:absolute;left:66px;top:222px;width:660px">
- <span class="chip">7 de diciembre</span>
- <h1 style="margin-top:22px">Feliz noche<br>de <em>Velitas</em></h1>
- <p class="sub" id="sub" style="margin-top:22px">Que la luz de esta noche ilumine su hogar. Celebre en familia y con cuidado:</p>
+const W=1080,H=1350;
+let seed=11;const r=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+// lucecitas flotantes como estrellas
+let luces='';
+for(let i=0;i<70;i++){const x=r()*W,y=r()*860,R=[1.5,2,2.5,3,4][Math.floor(r()*5)],o=(.35+r()*.6).toFixed(2);
+ luces+=`<circle cx="${x}" cy="${y}" r="${R*3.5}" fill="url(#brillo)" opacity="${o*.6}"/><circle cx="${x}" cy="${y}" r="${R}" fill="#FFF7C0" opacity="${o}"/>`}
+// velita
+const vela=(x,base,h,w=30)=>{const c=x+w/2,t=base-h;return `
+ <ellipse cx="${c}" cy="${t-24}" rx="52" ry="64" fill="url(#halo)"/>
+ <path d="M${c} ${t-52} C${c+13} ${t-32} ${c+9} ${t-8} ${c} ${t-6} C${c-9} ${t-8} ${c-13} ${t-32} ${c} ${t-52}Z" fill="#FFE81A"/>
+ <path d="M${c} ${t-38} C${c+6} ${t-26} ${c+4} ${t-13} ${c} ${t-11} C${c-4} ${t-13} ${c-6} ${t-26} ${c} ${t-38}Z" fill="#FFFBE0"/>
+ <path d="M${c} ${t-6} v-6" stroke="#3a2a1a" stroke-width="3"/>
+ <rect x="${x}" y="${t}" width="${w}" height="${h}" rx="6" fill="#FFFBEA"/><rect x="${x+w*.62}" y="${t}" width="${w*.38}" height="${h}" rx="6" fill="#E9DDBA"/>
+ <path d="M${x+5} ${t+4} q6 14 0 22" stroke="#FFFBEA" stroke-width="7" stroke-linecap="round" fill="none"/>`};
+// farolito de papel (cilindro con pliegues y vela por dentro)
+const farol=(x,base,h,col)=>{const w=h*.62,t=base-h;return `
+ <ellipse cx="${x+w/2}" cy="${t+h/2}" rx="${w*1.3}" ry="${h*.95}" fill="url(#halo)" opacity=".9"/>
+ <rect x="${x+w*.3}" y="${t-10}" width="${w*.4}" height="12" rx="3" fill="#C9A24A"/>
+ <path d="M${x} ${t+8} Q${x+w/2} ${t-6} ${x+w} ${t+8} L${x+w} ${base-8} Q${x+w/2} ${base+6} ${x} ${base-8}Z" fill="${col}"/>
+ <path d="M${x} ${t+8} Q${x+w/2} ${t-6} ${x+w} ${t+8} L${x+w} ${base-8} Q${x+w/2} ${base+6} ${x} ${base-8}Z" fill="url(#luzfarol)"/>
+ ${[.2,.4,.6,.8].map(f=>`<path d="M${x+w*f} ${t+2} L${x+w*f} ${base-2}" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>`).join('')}
+ <path d="M${x} ${t+h*.33} Q${x+w/2} ${t+h*.33+10} ${x+w} ${t+h*.33}M${x} ${t+h*.66} Q${x+w/2} ${t+h*.66+10} ${x+w} ${t+h*.66}" stroke="#fff" stroke-opacity=".3" stroke-width="2.5" fill="none"/>
+ <rect x="${x+w*.28}" y="${base-6}" width="${w*.44}" height="8" rx="3" fill="#C9A24A"/>`};
+const B=1330;
+const fila=farol(26,B,230,'#D63A3A')+vela(200,B,120,34)+vela(258,B,175,34)+farol(320,B,195,'#FFCC29')+vela(462,B,140,34)+vela(520,B,95,34)+farol(578,B,215,'#1E8F5A')+vela(730,B,150,34);
+let h=`
+<svg class="cap" viewBox="0 0 ${W} ${H}"><defs>
+ <radialGradient id="brillo"><stop offset="0" stop-color="#FFE81A" stop-opacity=".9"/><stop offset="1" stop-color="#FFE81A" stop-opacity="0"/></radialGradient>
+ <radialGradient id="halo"><stop offset="0" stop-color="#FFCC29" stop-opacity=".75"/><stop offset="1" stop-color="#FFCC29" stop-opacity="0"/></radialGradient>
+ <radialGradient id="luzfarol" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="#FFF6B0" stop-opacity=".85"/><stop offset="1" stop-color="#FFF6B0" stop-opacity="0"/></radialGradient>
+</defs>${luces}</svg>
+<img class="marca" src="img/icono-margarita-con-S-transparente.png">
+<img src="img/logo-con-lema-transparente.png" style="position:absolute;left:50%;top:54px;width:260px;transform:translateX(-50%)">
+<div style="position:absolute;left:80px;right:80px;top:236px">
+ <h1>Que la luz de las <em>velitas</em><br>ilumine su hogar</h1>
+ <p class="msg" id="msg" style="margin:44px auto 0;width:820px">A nuestros usuarios, a sus familias y a todo nuestro equipo: <b>¡feliz noche de Velitas y feliz inicio de la Navidad!</b></p>
 </div>
-<div class="tips" style="position:absolute;left:66px;top:620px;width:640px">
- <div class="tip"><span class="ic">${ic.nino}</span><p>Ponga las velas <b>lejos del alcance de los niños.</b></p></div>
- <div class="tip"><span class="ic">${ic.cortina}</span><p>Aléjelas de <b>cortinas, adornos</b> y cosas que se puedan quemar.</p></div>
- <div class="tip"><span class="ic">${ic.ojo}</span><p><b>Nunca las deje encendidas</b> sin que alguien las vigile.</p></div>
- <div class="tip"><span class="ic">${ic.polvora}</span><p>Celebre <b>sin pólvora.</b></p></div>
-</div>
-${velas}
-<img class="hel" src="img/helenita-navidad.png">
-<div class="amarilla"></div><div class="banda"><p>¡La Salud, nuestro compromiso!</p></div>`;
+<svg class="cap" viewBox="0 0 ${W} ${H}">${fila}</svg>
+<img class="hel" src="img/helenita-corazon-gorro.png">`;
 document.getElementById('p').innerHTML=h;
-document.fonts.ready.then(()=>{document.body.dataset.listo=1});
+function justificar(pe){const w=document.createTreeWalker(pe,NodeFilter.SHOW_TEXT);const ns=[];while(w.nextNode())ns.push(w.currentNode);
+ ns.forEach(t=>{const f=document.createDocumentFragment();t.textContent.split(/(\s+)/).forEach(x=>{if(!x)return;if(/^\s+$/.test(x))f.appendChild(document.createTextNode(' '));else{const s=document.createElement('span');s.textContent=x;f.appendChild(s)}});t.replaceWith(f)});
+ const sp=[...pe.querySelectorAll('span')];const w0=pe.offsetWidth;let mejor=[1e9,w0];
+ for(let w=w0+60;w>=w0-120;w-=2){pe.style.width=w+'px';const L={};sp.forEach(e=>{const t=Math.round(e.offsetTop/8);(L[t]=L[t]||[]).push(e.offsetWidth)});
+  const ks=Object.keys(L).map(Number).sort((a,b)=>a-b);let peor=0;
+  ks.slice(0,-1).forEach(k=>{const ws=L[k];if(ws.length<2){peor=1e9;return}peor=Math.max(peor,(w-ws.reduce((a,b)=>a+b,0))/(ws.length-1))});
+  if(L[ks[ks.length-1]].length<2)peor+=40; if(peor<mejor[0]-0.5)mejor=[peor,w];}
+ pe.style.width=mejor[1]+'px';}
+document.fonts.ready.then(()=>{justificar(document.getElementById('msg'));document.body.dataset.listo=1});
 </script></body></html>
