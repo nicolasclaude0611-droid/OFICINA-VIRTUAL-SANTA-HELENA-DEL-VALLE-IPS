@@ -180,3 +180,22 @@ Voces (Valeria, `eleven_v4`, 1 toma c/u, silencios recortados, -16 LUFS) en `mar
 
 ### Navidad · 6 animaciones más con gorro (2026-11-29, para el reel «Diciembre saludable»; pedido del Editor de Video; 0 créditos)
 `saludar`, `hablar`, `senalar`, `pensar`, `pulgar` e `invitar` con el gorro de la referencia aprobada, en `marca/helenita/animaciones/navidad/` (`<nombre>.webm` transparente, `<nombre>-stack.mp4` para Safari/iPhone, `<nombre>.png` primer cuadro). Hechas con `gorro.py` (ahora acepta cualquier pose: busca la cabeza respecto a la pose «corazon» de la referencia). Revisadas cuadro por cuadro: el gorro sigue la cabeza y no tapa la cara. Hoja de revisión: `entregas/helenita/2026-11-29-navidad-6-animaciones/`.
+
+### Reel «Diciembre saludable» (2026-11-29, guion aprobado por Nicolas; pedido del Editor de Video y JARVIS)
+Voces (Valeria, `eleven_v4`, 1 toma c/u, silencios recortados, -16 LUFS) en `marca/helenita/voces/diciembre-saludable/`. Total real: 1.217 créditos. Flujo ElevenLabs `GTrrNuF3MSkFSy5CTerT` (ahí también está la base verde con gorro y los nodos de boca sincronizada, sin generar). Originales y escucha de prueba: `entregas/helenita/2026-11-29-voces-diciembre-saludable/`.
+
+| Archivo | Texto | Duración |
+|---|---|---|
+| `dic-gancho.mp3` | Diciembre es para disfrutar… pero su salud no se va de vacaciones. Le cuento cinco cosas que sí o sí debe tener en cuenta. | 8,3 s |
+| `dic-1.mp3` | Las comidas de temporada suelen ser altas en sal, grasa y azúcar. Si usted tiene hipertensión arterial o diabetes, estos excesos pueden elevar su presión y su glucosa. Modere las porciones y no se salte comidas. | 13,7 s |
+| `dic-2.mp3` | Con el calor de la región, la deshidratación aparece rápido, sobre todo en niños y adultos mayores. Beba agua con frecuencia, aunque no sienta sed. | 9,0 s |
+| `dic-3.mp3` | El alcohol puede interactuar con medicamentos como analgésicos, antibióticos, antihipertensivos y los que controlan la glucosa, y reducir su efecto o causar reacciones. Consulte a su médico antes de combinarlos y, si toma, no conduzca. | 14,7 s |
+| `dic-4.mp3` | Si está en tratamiento, no lo suspenda ni cambie la dosis durante las fiestas o los viajes. Lleve sus medicamentos en el equipaje de mano, con su fórmula médica. | 9,2 s |
+| `dic-5.mp3` | Si va a viajar, revise que su esquema de vacunación esté al día, en especial influenza y, según el destino, fiebre amarilla. | 8,4 s |
+| `dic-cierre.mp3` | Antes de las fiestas, agende su control. Santa Helena del Valle IPS: ¡La salud, nuestro compromiso! (en la voz: «i pe ese») | 6,9 s |
+
+Imagen base verde con gorro para clips hablando: `entregas/helenita/2026-11-29-base-gorro-hablar/` (hecha con `tools/base-gorro.py`, 0 créditos). Costo estimado de boca sincronizada (OmniHuman 1.5): gancho 8.066, cierre 6.748 (la resolución 720p no baja el precio; Creatify Aurora sale casi igual, 7.635 el gancho).
+
+**Corrección del gorro (29-nov, Nicolas):** el gorro quedaba corrido hacia la derecha de la imagen y torcido. Se midió sobre la imagen que Nicolas mandó como «así debe quedar» (`marca/helenita/referencias/gorro-navidad/asi-debe-quedar-nicolas-29nov.png`) y quedó en `gorro.py`: ALA_CENTRO (356, 70), ALA_ANCHO 170, ALA_GIRO -1, ALA_CURVA 18 (segundo ajuste de Nicolas el mismo día: un poco más grande y corrido hacia la izquierda de la imagen para cubrir ese lado; `entregas/helenita/2026-11-29-base-gorro-hablar/correccion-nicolas.jpg`). Se rehicieron las 7 animaciones de `navidad/` (corazon, saludar, hablar, senalar, pensar, pulgar, invitar) y la base verde con gorro.
+
+**Boca sincronizada · «Diciembre saludable» (29-nov, aprobado por Nicolas: «gorro bien, opción A»):** OmniHuman 1.5 en 1080p sobre la base verde con gorro (2.º ajuste), en `marca/helenita/animaciones/navidad/`: `dic-gancho-boca` (8,4 s, 8.066 créditos) y `dic-cierre-boca` (7,1 s, 6.748 créditos). De cada uno: `.webm` transparente, `-stack.mp4` (Safari/iPhone), `.png`, `-verde.mp4` (original sin recortar) y `-audio.mp3` (la voz exacta que mueve la boca, sin recortar silencios: usar junto con su video desde el segundo 0). Son tomas únicas para ese texto; no se repiten en bucle. Vistas previas con sonido: `entregas/helenita/2026-11-29-boca-diciembre-saludable/`. Total del reel (voces + boca): 16.031 créditos.
