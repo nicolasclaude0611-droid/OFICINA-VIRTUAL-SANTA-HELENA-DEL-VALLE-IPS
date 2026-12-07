@@ -113,7 +113,7 @@ Información general. Si tiene dudas, consulte a su médico.
 
 ¡La salud, nuestro compromiso!
 
-#MitoOVerdad #Vacunación #ChequeoMédico #VacunasSeguras #SaludParaTodos #SantaHelenaDelValleIPS #Valledupar #LaJaguaDeIbirico #SanJuanDelCesar #Cesar #LaGuajira
+#MitoOVerdad #Vacunación #ChequeoMédico #SaludParaTodos #SantaHelenaDelValleIPS
 
 ## Fuentes (para su revisión, no van en el reel)
 1. **OMS**, hojas informativas «Hipertensión» y «Diabetes», y **OMS / CDC**, dislipidemias: suelen no dar síntomas al comienzo y se detectan con controles y exámenes.

@@ -25,7 +25,7 @@ Celebremos con cuidado: velas lejos de niños y cortinas, nunca encendidas sin v
 
 ¡La Salud, nuestro compromiso!
 
-#NocheDeVelitas #Velitas #FelizNavidad #SantaHelenaDelValleIPS #Valledupar #LaJaguaDeIbirico #SanJuanDelCesar #Cesar #LaGuajira
+#NocheDeVelitas #FelizNavidad #Velitas #SantaHelenaDelValleIPS #Valledupar
 
 ## Mensaje para el Agente Creativo Instagram (enviado)
 ```

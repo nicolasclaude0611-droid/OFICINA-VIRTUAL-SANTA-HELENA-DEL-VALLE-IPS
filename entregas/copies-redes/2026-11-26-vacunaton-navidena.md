@@ -75,7 +75,7 @@ Lleve su carné de vacunación y su documento de identidad.
 
 ¡La salud, nuestro compromiso!
 
-#VacunatónNavideña #JornadaNacionalDeVacunación #Vacunación #PAI #Valledupar #Cesar #SantaHelenaDelValleIPS
+#VacunatónNavideña #JornadaNacionalDeVacunación #Vacunación #Valledupar #SantaHelenaDelValleIPS
 
 ---
 
