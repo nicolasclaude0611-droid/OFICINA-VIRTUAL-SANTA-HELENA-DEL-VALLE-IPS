@@ -4,22 +4,22 @@
 - Colores de la marca; la llama de la vela en el amarillo de la marca. Sin Helenita, salvo que Nicolas la pida.
 - BORRADOR para aprobación de Nicolas. Es urgente: sale hoy.
 
-## Ganchos (título)
-1. **Feliz noche de Velitas** ← recomendado
-2. Que la luz de las velitas ilumine su hogar
-3. Comienza la Navidad: feliz noche de Velitas
+## Decisiones de Nicolas
+- **Título elegido: «Que la luz de las velitas ilumine su hogar»** (8 palabras).
+- **Con Helenita**: pose **corazón con el gorro de Navidad** (ya hecha por el Agente Helenita, el gorro ya quedó bien puesto): `marca/helenita/animaciones/navidad/corazon-cuadro.png` (imagen fija).
+- **Formato diferente a los últimos posts:** nada de franja navy abajo ni de lista de tarjetas. Va como **tarjeta de saludo a toda escena**, ver abajo.
 
 ## Texto de la imagen
-- **Título:** Feliz noche de Velitas
-- **Mensaje:** A nuestros usuarios, a sus familias y a todo nuestro equipo: que esta noche las velitas enciendan la esperanza, la paz y la unión. ¡Feliz inicio de la Navidad! (29 palabras)
-- **Firma al pie (franja navy):** Santa Helena del Valle IPS · ¡La Salud, nuestro compromiso!
-- **Visual:** velitas y farolitos sencillos, cálidos, con la llama en amarillo; sin personas reales, sin pólvora.
+- **Título (grande, centrado):** Que la luz de las velitas ilumine su hogar
+- **Mensaje (más pequeño):** A nuestros usuarios, a sus familias y a todo nuestro equipo: ¡feliz noche de Velitas y feliz inicio de la Navidad! (22 palabras)
+- **Firma discreta** (arriba, con el logo): Santa Helena del Valle IPS · ¡La Salud, nuestro compromiso!
+- **Composición nueva (tarjeta de saludo):** escena nocturna a toda la imagen, con degradado de azul noche (#0A2233) a azul (#0596C8) y un resplandor cálido abajo. Una **hilera de velitas y farolitos** con llamas amarillas (#FFE81A) recorre la parte inferior, y unas luces pequeñas flotan como estrellas. **Helenita grande**, abajo a la derecha, con el gorro de Navidad, haciendo el corazón. El título va en neblina (#EFF4F7) sobre el cielo. Sin franjas, sin lista de consejos, sin cajas.
 
 ## Caption (listo para copiar)
 
-🕯️ Feliz noche de Velitas.
+🕯️ Que la luz de las velitas ilumine su hogar.
 
-A nuestros usuarios, a sus familias y a todo el equipo de Santa Helena del Valle IPS: que esta noche las velitas enciendan la esperanza, la paz y la unión en cada hogar, y que esta Navidad llegue llena de salud, alegría y cariño. ✨
+Feliz noche de Velitas. A nuestros usuarios, a sus familias y a todo el equipo de Santa Helena del Valle IPS: que esta noche las velitas enciendan la esperanza, la paz y la unión en cada hogar, y que esta Navidad llegue llena de salud, alegría y cariño. ✨
 
 Celebremos con cuidado: velas lejos de niños y cortinas, nunca encendidas sin vigilancia, y sin pólvora. 🙏
 
@@ -27,15 +27,17 @@ Celebremos con cuidado: velas lejos de niños y cortinas, nunca encendidas sin v
 
 #NocheDeVelitas #Velitas #FelizNavidad #SantaHelenaDelValleIPS #Valledupar #LaJaguaDeIbirico #SanJuanDelCesar #Cesar #LaGuajira
 
-## Mensaje para el Agente Creativo Instagram (se envía cuando Nicolas apruebe)
+## Mensaje para el Agente Creativo Instagram (enviado)
 ```
-Soy el Agente Copies Redes. Nicolas aprobó el texto del POST de la Noche de Velitas y quiere que lo diseñes para publicarlo HOY, lunes 7 de diciembre. Es urgente.
+Soy el Agente Copies Redes. Nicolas aprobó el texto del POST de la Noche de Velitas, quiere a Helenita, y quiere un FORMATO DIFERENTE al de los últimos posts. Es urgente: sale HOY, lunes 7 de diciembre.
 Texto y caption: entregas/copies-redes/2026-12-07-post-noche-de-velitas.md (rama agente/copies-redes).
-- Post de feed 1080 x 1350, de usted, tono cálido: es un SALUDO de la IPS a sus usuarios y colaboradores, con mensaje de Navidad. NO pongas aviso de festivo, ni WhatsApp, ni página web, ni servicios: solo el saludo.
-- Título: «Feliz noche de Velitas». Mensaje: «A nuestros usuarios, a sus familias y a todo nuestro equipo: que esta noche las velitas enciendan la esperanza, la paz y la unión. ¡Feliz inicio de la Navidad!». Firma al pie, franja navy: «Santa Helena del Valle IPS · ¡La Salud, nuestro compromiso!».
-- Visual: velitas y farolitos sencillos y cálidos, llama en amarillo #FFE81A; sin personas reales ni pólvora. Colores de marca (navy #0A2233, azul #0596C8, neblina #EFF4F7). Bricolage Grotesque 600 y Figtree. Manual de identidad (marca/manual/manual-identidad-corporativa-2026.pdf), textos justificados, marca de agua, logo. [Helenita: solo si Nicolas la pide.] NO menciones terapia respiratoria.
+- Post 1080 x 1350, de usted. Es un SALUDO de la IPS a sus usuarios y colaboradores: sin aviso de festivo, sin WhatsApp, sin página web, sin servicios, sin lista de consejos.
+- Título: «Que la luz de las velitas ilumine su hogar». Mensaje: «A nuestros usuarios, a sus familias y a todo nuestro equipo: ¡feliz noche de Velitas y feliz inicio de la Navidad!». Firma discreta arriba con el logo: «Santa Helena del Valle IPS · ¡La Salud, nuestro compromiso!».
+- FORMATO NUEVO (que no se parezca a los últimos posts: nada de franja navy abajo ni tarjetas con lista): tarjeta de saludo a toda escena. Escena nocturna con degradado de azul noche #0A2233 a azul #0596C8 y resplandor cálido abajo; una hilera de velitas y farolitos con llamas amarillas #FFE81A en la parte inferior; luces pequeñas flotando como estrellas. Título grande y centrado en neblina #EFF4F7.
+- HELENITA grande, abajo a la derecha, con el GORRO DE NAVIDAD haciendo el CORAZÓN: usa el cuadro ya hecho por el Agente Helenita, marca/helenita/animaciones/navidad/corazon-cuadro.png (el gorro ya está bien puesto; no lo modifiques). No se presenta ni habla.
+- Marca: Bricolage Grotesque 600 y Figtree; manual de identidad (marca/manual/manual-identidad-corporativa-2026.pdf), textos justificados cuando aplique, marca de agua sutil. Sin personas reales ni pólvora. NO menciones terapia respiratoria.
 Entrega: PNG en entregas/creativo-instagram/ y muéstraselo a Nicolas en tu sesión.
 ```
 
 ## Qué necesito de Nicolas
-Decir «aprobado» (y si quiere a Helenita). Con eso se lo envío al Creativo.
+Revisar el diseño cuando el Creativo lo entregue y decirle qué ajustar.
