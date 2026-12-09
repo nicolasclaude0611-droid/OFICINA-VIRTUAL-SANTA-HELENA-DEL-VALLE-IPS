@@ -23,3 +23,6 @@ Nicolas eligió la **variación A (navideña)** el 29 nov 2026. Subida a Drive:
 - «01 Posts / 2026-11 Noviembre / 2026-11-26 Vacunatón Navideña»: post + caption (documento de Google).
 - «03 Historias / 2026-11 Noviembre / 2026-11-26 Vacunatón Navideña»: historias 1, 2 y 3 + recordatorio del viernes 11 dic.
 La variación B queda solo en el repositorio (no aprobada).
+
+## Carrusel (9 dic 2026) · BORRADOR
+Pedido de Nicolas vía JARVIS: convertir el post aprobado en carrusel. `carrusel/lamina-1.png` = post aprobado (sin cambios); `lamina-2.png` vacunas por grupo (menores de 6, 9 a 17, mujeres 10 a 49, gestantes); `lamina-3.png` mayores de 60 (vacuna POR CONFIRMAR), población susceptible, cuándo y dónde, «Lleve…» y la web. Neumococo una sola vez. Diseño: `fuente/piezas.html?v=A&p=car2|car3`; `node fuente/capturar-carrusel.js`.
