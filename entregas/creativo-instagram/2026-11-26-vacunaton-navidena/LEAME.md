@@ -28,3 +28,4 @@ La variación B queda solo en el repositorio (no aprobada).
 Pedido de Nicolas vía JARVIS: convertir el post aprobado en carrusel. `carrusel/lamina-1.png` = post aprobado (sin cambios); `lamina-2.png` vacunas por grupo (menores de 6, 9 a 17, mujeres 10 a 49, gestantes); (ver abajo: quedó en 2 láminas). Neumococo una sola vez. Diseño: `fuente/piezas.html?v=A&p=car2|car3`; `node fuente/capturar-carrusel.js`.
 - 9 dic: Nicolas confirmó que mayores de 60 ya NO van (sin influenza). Se quitó de las láminas 1 y 3 (`sin60=1`); la lámina 1 del carrusel se vuelve a generar sin ese grupo. Los PNG ya aprobados de `A/` no se tocaron.
 - 9 dic: Nicolas pidió SOLO DOS láminas y que la lista de vacunas no pareciera de IA: lámina 2 = tabla sobria (grupo en dorado a la izquierda, vacunas a la derecha, líneas finas doradas), con fecha, hora, lugar, «Lleve…» y web al pie. Se eliminó la lámina 3.
+- Aprobado; Nicolas lo subió a Drive el 9 dic 2026.
