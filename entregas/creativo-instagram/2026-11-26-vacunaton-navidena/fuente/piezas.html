@@ -53,6 +53,13 @@ h1{font-family:"Lobster";font-weight:400;color:var(--tit);line-height:1;text-sha
 .chips span{background:#FCE9E9;color:#8E1B1B;border:2px solid rgba(211,47,47,.35);border-radius:999px;padding:8px 18px;font-family:"Eras Demi ITC";line-height:1.15}
 .chips span.pc{background:#FFF8D6;color:#7A5A00;border:2px dashed #E0B000}
 .B .chips span{background:#EAF5FC;color:#004BAD;border-color:rgba(24,148,209,.4)}
+.tabla{display:flex;flex-direction:column}
+.fila2{display:grid;grid-template-columns:330px minmax(0,1fr);gap:26px;padding:14px 0;border-top:2px solid rgba(242,201,76,.45);align-items:start}
+.fila2:last-child{border-bottom:2px solid rgba(242,201,76,.45)}
+.fila2 .gr{font-family:"Eras Bold ITC";color:var(--oro);line-height:1.2;display:flex;gap:12px;align-items:flex-start}
+.fila2 .gr svg{flex:none;margin-top:2px}
+.fila2 .va{color:#fff;line-height:1.32;min-width:0;padding-top:1px}
+.fila2 .va i{font-style:normal;color:var(--oro);padding:0 2px}
 </style></head><body>
 <section id="pz"></section>
 <script>
@@ -154,26 +161,22 @@ if(P==='car2'||P==='car3'){
  h+=`<img class="logo" src="img/logo-con-lema-transparente.png" style="left:${(W-240)/2}px;top:34px;width:240px">`;
 }
 if(P==='car2'){
- h+=`<div style="position:absolute;left:56px;right:56px;top:205px;text-align:center"><span class="enc">Vacunatón Navideña · 12 de diciembre</span>
-  <h1 style="font-size:${V==='A'?84:70}px;margin:16px 0 26px">¿Qué vacunas se aplican?</h1></div>
-  <div style="position:absolute;left:56px;right:56px;top:390px;display:flex;flex-direction:column;gap:24px">
-  ${vg(ICO['Menores de 6 años'],'Menores de 6 años',['Pentavalente','Polio','Rotavirus','Neumococo','Triple viral','Varicela','Hepatitis A','Fiebre amarilla'],30)}
-  ${vg(ICO['Niños, niñas y adolescentes de 9 a 17 años'],'Niños, niñas y adolescentes de 9 a 17 años',['Virus del papiloma humano (VPH)'],30)}
-  ${vg(ICO['Mujeres de 10 a 49 años'],'Mujeres en edad fértil de 10 a 49 años',['Toxoide tetánico y diftérico del adulto (Td)'],30)}
-  ${vg(ICO['Gestantes'],'Gestantes',['Tdap (tétanos, difteria y tos ferina acelular)','Virus sincitial respiratorio (VSR)'],30)}
+ const icoG=t=>ICO[t].replace(/stroke="#1894D1"/,'stroke="#F2C94C"').replace(/width="40" height="40"/,'width="38" height="38"');
+ const fila=(t,lab,v)=>`<div class="fila2"><div class="gr">${icoG(t)}<span>${lab}</span></div><div class="va">${v.join(' <i>·</i> ')}</div></div>`;
+ h+=`<div style="position:absolute;left:64px;right:64px;top:200px;text-align:center"><span class="enc">Vacunatón Navideña</span>
+  <h1 style="font-size:${V==='A'?82:70}px;margin-top:14px">¿Qué vacunas se aplican?</h1></div>
+  <div class="tabla" style="position:absolute;left:60px;right:60px;top:380px;font-size:30px">
+  ${fila('Menores de 6 años','Menores de 6 años',['Pentavalente','Polio','Rotavirus','Neumococo','Triple viral','Varicela','Hepatitis A','Fiebre amarilla'])}
+  ${fila('Niños, niñas y adolescentes de 9 a 17 años','Niños, niñas y adolescentes de 9 a 17 años',['Virus del papiloma humano (VPH)'])}
+  ${fila('Mujeres de 10 a 49 años','Mujeres en edad fértil de 10 a 49 años',['Toxoide tetánico y diftérico del adulto (Td)'])}
+  ${fila('Gestantes','Gestantes',['Tdap (tétanos, difteria y tos ferina acelular)','Virus sincitial respiratorio (VSR)'])}
+  ${fila('Fiebre amarilla (población susceptible)','Población susceptible',['Fiebre amarilla'])}
   </div>
-`;
-}
-if(P==='car3'){
- h+=`<div style="position:absolute;left:56px;right:56px;top:205px;text-align:center"><span class="enc">Vacunatón Navideña · 12 de diciembre</span></div>
-  <div style="position:absolute;left:56px;right:56px;top:290px">
-  ${vg(ICO['Fiebre amarilla (población susceptible)'],'Población susceptible',['Fiebre amarilla'],32)}</div>
-  <div style="position:absolute;left:56px;right:56px;top:525px;text-align:center"><h1 style="font-size:${V==='A'?88:72}px">¿Cuándo y dónde?</h1></div>
-  <img class="hel" src="img/helenita-navidad.png" style="right:-14px;bottom:0;height:640px">
-  <div style="position:absolute;left:56px;width:700px;top:660px">${cuando(42)}
-  <p class="lleve" style="margin-top:30px;font-size:32px;color:#fff;font-family:'Eras Bold ITC';line-height:1.3">Lleve su carné de vacunación<br>y su documento de identidad</p>
-  <p style="margin-top:16px;font-size:33px;color:var(--oro);font-family:'Eras Bold ITC'">www.santahelenadelvalleips.com</p>
-  <p class="esperamos" style="font-size:58px;margin-top:18px">¡Lo esperamos!</p></div>`;
+  <div id="cierre" style="position:absolute;left:60px;right:60px;bottom:44px;text-align:center">
+   <p style="font-family:'Eras Bold ITC';font-size:34px;color:#fff">Sábado 12 de diciembre · 8:00 a. m. a 12:00 m.</p>
+   <p style="font-size:29px;color:#DCEAF2;margin-top:8px">Diagonal 23 # 61-38, Leandro Díaz, Etapa 1 · Valledupar</p>
+   <p style="font-family:'Eras Bold ITC';font-size:30px;color:var(--oro);margin-top:20px">Lleve su carné de vacunación y su documento de identidad</p>
+   <p style="font-size:29px;color:#fff;margin-top:10px">www.santahelenadelvalleips.com</p></div>`;
 }
 pz.innerHTML=h;
 </script></body></html>
