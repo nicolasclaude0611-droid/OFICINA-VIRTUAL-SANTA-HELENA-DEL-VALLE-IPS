@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Post Derechos Humanos</title>
+<!-- captura: node fuente/capturar.js -->
+<style>
+:root{--navy:#0A2233;--azul:#1894D1;--azulp:#004BAD;--neb:#EFF4F7;--am:#FFF212;--ocre:#FFCC29;--gris:#3E5566}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#888}
+#p{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:"Eras Demi ITC";color:var(--navy);background:linear-gradient(180deg,#fff 0%,#EFF4F7 100%)}
+.marca{position:absolute;right:-120px;top:150px;width:560px;opacity:.07}
+.fecha{font-family:"Eras Bold ITC";font-size:27px;letter-spacing:.05em;text-transform:uppercase;color:var(--azulp);display:flex;align-items:center;gap:14px}
+.fecha i{display:block;width:44px;height:6px;border-radius:3px;background:var(--ocre)}
+h1{font-family:"Eras Bold ITC";font-weight:400;line-height:1.02;font-size:88px;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--azul)}
+.apoyo{font-size:40px;line-height:1.32;color:var(--gris);text-align:justify;hyphens:none}
+.lin{display:flex;align-items:center;gap:24px;padding:16px 0;border-top:2px solid #D3E1EA}
+.lin:last-child{border-bottom:2px solid #D3E1EA}
+.lin .ic{flex:none;width:70px;height:70px;border-radius:50%;border:3px solid var(--azul);display:flex;align-items:center;justify-content:center}
+.lin p{font-size:33px;line-height:1.25;color:var(--gris)}
+.lin b{font-family:"Eras Bold ITC";font-weight:400;color:var(--navy)}
+.pie{position:absolute;left:0;right:0;bottom:0;height:170px;background:linear-gradient(120deg,#004BAD 0%,#1A6DBD 45%,#1894D1 85%);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 72px;clip-path:polygon(0 26%,100% 0,100% 100%,0 100%)}
+</style></head><body>
+<section id="p"></section>
+<script>
+const S='fill="none" stroke="#1894D1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"';
+const ic={
+ chat:`<svg width="38" height="38" viewBox="0 0 40 40" ${S}><path d="M6 9h28v18H18l-8 7v-7H6z"/><path d="M13 16h14M13 21h9"/></svg>`,
+ sobre:`<svg width="38" height="38" viewBox="0 0 40 40" ${S}><rect x="5" y="9" width="30" height="22" rx="4"/><path d="M6 11l14 11 14-11"/></svg>`,
+ web:`<svg width="38" height="38" viewBox="0 0 40 40" ${S}><circle cx="20" cy="20" r="14"/><path d="M6 20h28M20 6c5 5 5 23 0 28M20 6c-5 5-5 23 0 28"/></svg>`,
+};
+// ilustración: globo de diálogo grande con sobre y corazón, y una mano abierta que recibe
+const ilus=`<svg viewBox="0 0 400 320" width="380" style="flex:none">
+ <path d="M40 30 H360 a30 30 0 0 1 30 30 V220 a30 30 0 0 1 -30 30 H170 L100 310 V250 H40 a30 30 0 0 1 -30 -30 V60 a30 30 0 0 1 30 -30Z" fill="#1894D1"/>
+ <path d="M40 30 H360 a30 30 0 0 1 30 30 V90 C300 60 140 70 10 120 V60 a30 30 0 0 1 30 -30Z" fill="#fff" opacity=".12"/>
+ <rect x="110" y="78" width="180" height="124" rx="14" fill="#fff"/><path d="M114 84 L200 150 L286 84" fill="none" stroke="#004BAD" stroke-width="8" stroke-linejoin="round"/>
+ <path d="M300 58 c-12-16 -38-6 -28 12 l28 26 28-26 c10-18 -16-28 -28-12z" fill="#FFF212" stroke="#FFCC29" stroke-width="4"/>
+
+</svg>`;
+let h=`<img class="marca" src="img/icono-margarita-con-S-transparente.png">
+<img src="img/logo-completo-transparente.png" style="position:absolute;left:72px;top:56px;width:250px">
+<div style="position:absolute;left:72px;right:72px;top:190px;bottom:170px;display:flex;flex-direction:column">
+ <p class="fecha"><i></i>10 de diciembre · Día de los Derechos Humanos</p>
+ <h1 style="margin-top:18px;font-size:76px">Ser <em>escuchado</em> también<br>hace parte de una<br>buena atención</h1>
+ <div style="display:flex;align-items:center;gap:30px;margin-top:22px">
+  <p class="apoyo" id="ap" style="flex:1">La salud es un derecho, y su voz nos ayuda a mejorar.</p>${ilus}
+ </div>
+ <div style="margin-top:auto;margin-bottom:24px">
+ <div class="lin"><span class="ic">${ic.chat}</span><p>Usted puede enviarnos una <b>petición, queja, reclamo o sugerencia (PQRS).</b></p></div>
+ <div class="lin"><span class="ic">${ic.sobre}</span><p>Escríbanos a <b>siau@santahelenadelvalleips.com</b></p></div>
+ <div class="lin"><span class="ic">${ic.web}</span><p>O hágalo en la sección <b>PQRS</b> de <b>www.santahelenadelvalleips.com</b></p></div>
+ </div>
+</div>
+<div class="pie"><p style="font-family:'Eras Bold ITC';font-size:34px;margin-top:34px">Su opinión nos ayuda a mejorar la atención.</p>
+ <p style="font-size:27px;margin-top:6px;color:#DCEAF2">Santa Helena del Valle IPS · <span style="font-family:'Eras Medium ITC';color:var(--am)">¡La Salud, nuestro compromiso!</span></p></div>`;
+document.getElementById('p').innerHTML=h;
+document.fonts.ready.then(()=>{document.body.dataset.listo=1});
+</script></body></html>
