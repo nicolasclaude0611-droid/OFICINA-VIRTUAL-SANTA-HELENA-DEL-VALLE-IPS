@@ -199,3 +199,16 @@ Imagen base verde con gorro para clips hablando: `entregas/helenita/2026-11-29-b
 **Corrección del gorro (29-nov, Nicolas):** el gorro quedaba corrido hacia la derecha de la imagen y torcido. Se midió sobre la imagen que Nicolas mandó como «así debe quedar» (`marca/helenita/referencias/gorro-navidad/asi-debe-quedar-nicolas-29nov.png`) y quedó en `gorro.py`: ALA_CENTRO (356, 70), ALA_ANCHO 170, ALA_GIRO -1, ALA_CURVA 18 (segundo ajuste de Nicolas el mismo día: un poco más grande y corrido hacia la izquierda de la imagen para cubrir ese lado; `entregas/helenita/2026-11-29-base-gorro-hablar/correccion-nicolas.jpg`). Se rehicieron las 7 animaciones de `navidad/` (corazon, saludar, hablar, senalar, pensar, pulgar, invitar) y la base verde con gorro.
 
 **Boca sincronizada · «Diciembre saludable» (29-nov, aprobado por Nicolas: «gorro bien, opción A»):** OmniHuman 1.5 en 1080p sobre la base verde con gorro (2.º ajuste), en `marca/helenita/animaciones/navidad/`: `dic-gancho-boca` (8,4 s, 8.066 créditos) y `dic-cierre-boca` (7,1 s, 6.748 créditos). De cada uno: `.webm` transparente, `-stack.mp4` (Safari/iPhone), `.png`, `-verde.mp4` (original sin recortar) y `-audio.mp3` (la voz exacta que mueve la boca, sin recortar silencios: usar junto con su video desde el segundo 0). Son tomas únicas para ese texto; no se repiten en bucle. Vistas previas con sonido: `entregas/helenita/2026-11-29-boca-diciembre-saludable/`. Total del reel (voces + boca): 16.031 créditos.
+
+### Reel «Intoxicación con alimentos en Navidad» (2026-12-10, guion de Copies Redes, aprobado por Nicolas)
+Voces (Valeria, `eleven_v4`, 1 toma c/u, silencios recortados, -16 LUFS) en `marca/helenita/voces/reel-alimentos/`. Total real: 298 créditos (en diciembre la voz salió a ~0,5 créditos por carácter, la mitad que antes). Flujo ElevenLabs `Ib4UqCSNbL01AR6ZsFTW`. Animaciones con gorro para este reel: `animaciones/navidad/` (senalar, pensar, hablar, pulgar). Escucha de prueba: `entregas/helenita/2026-12-10-voces-reel-alimentos/`.
+
+| Archivo | Texto | Duración |
+|---|---|---|
+| `ali-1.mp3` | ¿Cuánto lleva esa natilla afuera? | 1,9 s |
+| `ali-2.mp3` | Con el calor de la región, la comida se daña más rápido. | 3,6 s |
+| `ali-3.mp3` | No deje la natilla, el pernil ni las ensaladas con mayonesa horas afuera. Refrigere las sobras. | 6,3 s |
+| `ali-4.mp3` | Lávese las manos antes de cocinar y de servir, y cocine bien las carnes. | 4,9 s |
+| `ali-5.mp3` | Cuidado con la comida y las bebidas de la calle, y tome agua potable. | 4,1 s |
+| `ali-6.mp3` | Si el vómito, la diarrea o la fiebre no ceden, sobre todo en niños y adultos mayores, consulte. (con artículos, corregida por Nicolas) | 6,5 s |
+| `ali-7.mp3` | Santa Helena del Valle IPS: ¡La salud, nuestro compromiso! (en la voz: «i pe ese») | 4,8 s |
