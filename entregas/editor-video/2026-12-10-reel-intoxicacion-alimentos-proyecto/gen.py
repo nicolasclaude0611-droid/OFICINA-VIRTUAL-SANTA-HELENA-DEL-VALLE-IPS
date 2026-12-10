@@ -304,11 +304,11 @@ def chip(id_, y, texto, si=True):
 ESC = [
     dict(n=1, voz='ali-1', anim='senalar', texto='¿Cuánto lleva esa natilla afuera?', claves=['natilla', 'afuera?']),
     dict(n=2, voz='ali-2', anim='pensar', texto='Con el calor de la región, la comida se daña más rápido.', claves=['calor', 'daña', 'rápido.']),
-    dict(n=3, voz='ali-3', anim='hablar', texto='No deje la natilla, el pernil ni las ensaladas con mayonesa horas afuera. Refrigere las sobras.', claves=['horas', 'afuera.', 'Refrigere', 'sobras.']),
-    dict(n=4, voz='ali-4', anim='hablar', texto='Lávese las manos antes de cocinar y de servir, y cocine bien las carnes.', claves=['manos', 'cocine', 'bien']),
-    dict(n=5, voz='ali-5', anim='hablar', texto='Cuidado con la comida y las bebidas de la calle, y tome agua potable.', claves=['calle,', 'agua', 'potable.']),
-    dict(n=6, voz='ali-6', anim='senalar', texto='Si el vómito, la diarrea o la fiebre no ceden, sobre todo en niños y adultos mayores, consulte.', claves=['vómito,', 'diarrea', 'fiebre', 'consulte.']),
-    dict(n=7, voz='ali-7', anim='pulgar', texto='Santa Helena del Valle IPS: ¡La Salud, nuestro compromiso!', claves=['Salud,', 'compromiso!']),
+    dict(n=3, voz='ali-3', anim=None, texto='No deje la natilla, el pernil ni las ensaladas con mayonesa horas afuera. Refrigere las sobras.', claves=['horas', 'afuera.', 'Refrigere', 'sobras.']),
+    dict(n=4, voz='ali-4', anim=None, texto='Lávese las manos antes de cocinar y de servir, y cocine bien las carnes.', claves=['manos', 'cocine', 'bien']),
+    dict(n=5, voz='ali-5', anim=None, texto='Cuidado con la comida y las bebidas de la calle, y tome agua potable.', claves=['calle,', 'agua', 'potable.']),
+    dict(n=6, voz='ali-6', anim=None, texto='Si el vómito, la diarrea o la fiebre no ceden, sobre todo en niños y adultos mayores, consulte.', claves=['vómito,', 'diarrea', 'fiebre', 'consulte.']),
+    dict(n=7, voz='ali-7', anim='cierre', texto='Santa Helena del Valle IPS: ¡La Salud, nuestro compromiso!', claves=['Salud,', 'compromiso!']),
 ]
 
 
@@ -320,7 +320,7 @@ def escena(n, v, sid):
              + obj(f'{sid}-mesa', MESA, 140, 820, 800, 381) + obj(f'{sid}-nat', NATILLA, 200, 815, 200, 140) + obj(f'{sid}-bun', BUNUELOS, 420, 830, 170, 119)
              + obj(f'{sid}-per', PERNIL, 600, 795, 230, 159) + obj(f'{sid}-ens', ENSALADA, 790, 845, 160, 104)
              + obj(f'{sid}-sol', SOL, 820, 520, 190, 190)
-             + obj(f'{sid}-rel', RELOJ, 640, 1330, 220, 220) + f'<div id="{sid}-q" class="obj preg" style="left:880px;top:1320px">?</div>')
+             + obj(f'{sid}-rel', RELOJ, 625, 1573, 170, 170) + f'<div id="{sid}-q" class="obj preg" style="left:810px;top:1560px">?</div>')
         pop(p('tit'), 0.1, 0.45, desde='{opacity:0,scale:1.6}', ease='back.out(1.6)')
         sfx('whoosh', 0.05, 0.6, 0.3)
         pop(p('mesa'), 0.25, 0.4, sonido=False, desde='{opacity:0,y:80}', ease='power3.out')
@@ -328,10 +328,10 @@ def escena(n, v, sid):
             pop(p(s), 0.4 + k * 0.1, 0.35, sonido=(k == 0))
         pop(p('sol'), 0.7, 0.5, sonido=False)
         TL.append(f'tl.fromTo("{p("sol")}", {{rotation:0}}, {{rotation:90,duration:4,ease:"none",immediateRender:false}}, 0.7);')
-        pop(p('rel'), 0.9, 0.4)
-        TL.append(f'tl.fromTo("{p("rel")} svg path:nth-of-type(1)", {{rotation:0,svgOrigin:"80 80"}}, {{rotation:1080,duration:3,ease:"none",immediateRender:false}}, 1.0);')
-        TL.append(f'tl.fromTo("{p("rel")} svg path:nth-of-type(2)", {{rotation:0,svgOrigin:"80 80"}}, {{rotation:180,duration:3,ease:"none",immediateRender:false}}, 1.0);')
-        pop(p('q'), W('afuera') - 0.1, 0.35, sonido=False)
+        pop(p('rel'), 1.3, 0.35)  # aparece cuando el dedo llega
+        TL.append(f'tl.fromTo("{p("rel")} svg path:nth-of-type(1)", {{rotation:0,svgOrigin:"80 80"}}, {{rotation:1080,duration:3,ease:"none",immediateRender:false}}, 1.3);')
+        TL.append(f'tl.fromTo("{p("rel")} svg path:nth-of-type(2)", {{rotation:0,svgOrigin:"80 80"}}, {{rotation:180,duration:3,ease:"none",immediateRender:false}}, 1.3);')
+        pop(p('q'), max(W('afuera') - 0.1, 1.5), 0.35, sonido=False)
         TL.append(f'tl.to("{p("tit")} b", {{scale:1.12,yoyo:true,repeat:3,duration:0.25}}, {W("natilla"):.2f});')
         return h
     if n == 2:
@@ -400,7 +400,7 @@ def escena(n, v, sid):
         pop(p('c1'), W('potable') - 0.2, 0.35, sonido=False, desde='{opacity:0,x:80}', ease='power3.out')
         return h
     if n == 6:
-        sint = ''.join(f'<div id="{sid}-s{k}" class="obj sint" style="left:{560 + k * 0}px;top:{1180 + k * 128}px">'
+        sint = ''.join(f'<div id="{sid}-s{k}" class="obj sint" style="left:340px;top:{1160 + k * 128}px">'
                        f'<span class="ico">{icono_sintoma(t)}</span>{nombre}</div>' for k, (t, nombre) in enumerate([('vomito', 'Vómito'), ('diarrea', 'Diarrea'), ('fiebre', 'Fiebre')]))
         h = (obj(f'{sid}-cruz', CRUZ, 140, 600, 220, 220) + obj(f'{sid}-fam', svg('0 0 240 150', personita(20, 60, 0.8, '#FFCC29', '#6B4A2E') + personita(120, 20, 1.1, '#1894D1', canas=True)), 460, 580, 380, 238)
              + tag(f'{sid}-t1', 470, 830, 'NIÑOS Y ADULTOS MAYORES')
@@ -434,7 +434,10 @@ def construir():
         fin = v.fin + (1.7 if n == 7 else 0.45)
         if n != 1:  # en el gancho el texto grande ya es el subtítulo
             subtitulos(v, fin - 0.1)
-        H.append(f'<div class="esc" id="{sid}">' + escena(n, v, sid) + '</div>')
+        cuerpo = escena(n, v, sid)
+        if e['anim'] is None:
+            cuerpo = '<div class="vo">' + cuerpo.replace('class="obj chip"', 'class="obj chip centro"') + '</div>'
+        H.append(f'<div class="esc" id="{sid}">' + cuerpo + '</div>')
         if n == 1:
             TL.append(f'tl.set("#{sid}", {{opacity:1}}, 0);')
         else:
@@ -442,7 +445,11 @@ def construir():
             sfx('whoosh-short', ini - 0.05, 0.5, 0.18)
         if n < len(ESC):
             TL.append(f'tl.to("#{sid}", {{opacity:0,x:-160,duration:0.3,ease:"power2.in"}}, {fin - 0.3:.2f});')
-        tramos_h.append((ini, fin, e['anim']))
+        if e['anim'] == 'cierre':
+            tramos_h.append((ini, ini + 3.0, 'pulgar'))
+            tramos_h.append((ini + 3.0, fin, 'corazon'))
+        elif e['anim']:
+            tramos_h.append((ini, fin, e['anim']))
         t = fin
     total = t
 
@@ -454,6 +461,12 @@ def construir():
             HEL.append(f'<video id="h{len(HEL)}" class="anim clip" src="assets/helenita/{anim}.webm" data-start="{a + k * 5.0:.2f}" data-duration="{seg:.2f}" data-track-index="5" muted playsinline></video>')
             k += 1
     TL.insert(0, 'tl.fromTo("#guia", {opacity:0,y:120}, {opacity:1,y:0,duration:0.5,ease:"power3.out",immediateRender:false}, 0.05);')
+    previo = tramos_h[0][1]
+    for a, b, _ in tramos_h[1:]:
+        if a - previo > 0.3:  # sale mientras la voz va en off y vuelve en el cierre
+            TL.append(f'tl.to("#guia", {{opacity:0,y:260,duration:0.4,ease:"power2.in"}}, {previo - 0.4:.2f});')
+            TL.append(f'tl.to("#guia", {{opacity:1,y:0,duration:0.5,ease:"power3.out"}}, {a - 0.1:.2f});')
+        previo = b
     TL.append(f'tl.fromTo("#nieve", {{y:-1920}}, {{y:0,duration:18,ease:"none",repeat:{int(total / 18) + 1},immediateRender:false}}, 0);')
     esferas = ''.join(f'<div class="esf" id="esf{k}" style="left:{x}px;top:0;height:{l + 70}px"><i style="height:{l}px"></i>{ESFERA(DORADO if k % 2 == 0 else "#FFF3C4")}</div>'
                       for k, (x, l) in enumerate([(40, 60), (150, 20), (880, 30), (980, 80)]))
