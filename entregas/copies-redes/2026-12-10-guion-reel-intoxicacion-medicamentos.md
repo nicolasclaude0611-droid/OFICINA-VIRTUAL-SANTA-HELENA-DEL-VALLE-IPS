@@ -1,5 +1,7 @@
 # Reel · Prevención de la intoxicación con medicamentos EN NAVIDAD (con Helenita) · versión 2
 
+> **DESCARTADO por Nicolas (10 dic 2026):** el reel no es de medicamentos sino de intoxicación con alimentos en Navidad. Ver `2026-12-10-guion-reel-intoxicacion-alimentos-navidad.md`.
+
 - Reel vertical 9:16 (1080 × 1920), **≈ 34 s**. De usted. **Enfoque: Navidad** (precisión de Nicolas). Sin cifras inventadas, sin números de emergencia que no estén en `marca/marca.md`, sin consejos personalizados. **Máximo 5 hashtags.**
 - **Gancho en los primeros 3 s:** «En Navidad, ¿dónde están sus medicamentos?» en pantalla y en la voz.
 - Ejemplos navideños: visitas con niños que encuentran pastillas en bolsos o mesas; botiquín en casa de los abuelos; reuniones con alcohol; viajes de fin de año (llevar la fórmula y guardarla bien); no automedicarse para el guayabo o la llenura.
