@@ -121,7 +121,7 @@ if(P==='post'){
      <p class="lleve" style="margin-top:12px;font-size:24px">Lleve su carné de vacunación y su documento de identidad</p>
      <p class="esperamos" style="font-size:44px;margin-top:6px">¡Lo esperamos!</p></div>`;
 }
-if(P==='h1'||P==='h2'||P==='h3'||P==='rec'){
+if(P==='h1'||P==='h2'||P==='h3'||P==='rec'||P==='rec2'||P==='hoy'){
  h+=`<img class="logo" src="img/logo-con-lema-transparente.png" style="left:64px;top:262px;width:300px">`;
 }
 if(P==='h1'){
@@ -157,6 +157,16 @@ if(P==='rec'){
 const vg=(icono,grupo,vac,fs=28)=>`<div class="vg"><div class="cab"><span class="gi">${icono}</span><b style="font-size:${fs+6}px">${grupo}</b></div>
  <div class="chips" style="font-size:${fs}px">${vac.map(v=>v.startsWith('?')?`<span class="pc">${v.slice(1)}</span>`:`<span>${v}</span>`).join('')}</div></div>`;
 const ICO=Object.fromEntries(grupos.map(([t,i])=>[t,i.replace(/width="34" height="34"/,'width="40" height="40"')]));
+// ---------- recordatorios 2 (10 dic): viernes 11 y sábado 12, con web ----------
+if(P==='rec2'||P==='hoy'){
+ const HOY=P==='hoy';
+ h+=`<div style="position:absolute;left:64px;right:64px;top:500px"><span class="enc">${HOY?'Vacunatón Navideña':'Recordatorio'}</span>
+     <h1 style="font-size:${HOY?100:104}px;margin:22px 0 34px">${HOY?'¡Es hoy! Lo esperamos hasta las 12:00 m.':'¡Mañana es la Vacunatón Navideña!'}</h1>${cuando(54)}
+     <div style="margin-top:36px;display:flex;flex-direction:column;align-items:flex-start;gap:22px;width:560px">
+     <span class="gratis" style="font-size:38px">Vacunación gratuita</span>${llevar(38)}
+     <p style="font-family:'Eras Bold ITC';font-size:34px;color:var(--oro)">www.santahelenadelvalleips.com</p></div></div>`;
+ h+=`<img class="hel" src="img/helenita-navidad.png" style="right:-30px;bottom:0;height:740px">`;
+}
 if(P==='car2'||P==='car3'){
  h+=`<img class="logo" src="img/logo-con-lema-transparente.png" style="left:${(W-240)/2}px;top:34px;width:240px">`;
 }

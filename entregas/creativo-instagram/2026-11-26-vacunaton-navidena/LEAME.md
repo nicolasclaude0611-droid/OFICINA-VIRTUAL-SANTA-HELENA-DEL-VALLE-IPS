@@ -29,3 +29,4 @@ Pedido de Nicolas vía JARVIS: convertir el post aprobado en carrusel. `carrusel
 - 9 dic: Nicolas confirmó que mayores de 60 ya NO van (sin influenza). Se quitó de las láminas 1 y 3 (`sin60=1`); la lámina 1 del carrusel se vuelve a generar sin ese grupo. Los PNG ya aprobados de `A/` no se tocaron.
 - 9 dic: Nicolas pidió SOLO DOS láminas y que la lista de vacunas no pareciera de IA: lámina 2 = tabla sobria (grupo en dorado a la izquierda, vacunas a la derecha, líneas finas doradas), con fecha, hora, lugar, «Lleve…» y web al pie. Se eliminó la lámina 3.
 - Aprobado; Nicolas lo subió a Drive el 9 dic 2026.
+- 10 dic: historias de recordatorio con web, sin mayores de 60: `recordatorios/historia-viernes-11.png` y `historia-sabado-12.png` (`fuente/piezas.html?v=A&p=rec2|hoy`; `node fuente/capturar-recordatorios.js`). BORRADOR.
