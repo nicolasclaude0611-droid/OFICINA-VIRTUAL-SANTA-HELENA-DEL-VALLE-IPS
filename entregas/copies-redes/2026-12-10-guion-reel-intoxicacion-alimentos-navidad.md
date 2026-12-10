@@ -6,11 +6,11 @@
 - Ideas: no dejar la comida preparada (natilla, buñuelos, pernil, ensaladas con mayonesa) horas al calor; refrigerar pronto las sobras; lavarse las manos antes de cocinar y de servir; cocinar bien las carnes; cuidado con los alimentos y bebidas de venta callejera; tomar agua potable; ante vómito, diarrea o fiebre que no ceden, sobre todo en niños y adultos mayores, consultar.
 - Helenita con su voz sobre sus **animaciones que ya existen** (sin boca sincronizada). Voces nuevas: las genera el **Agente Helenita**; el reel lo arma el **Agente Editor de Video**.
 - WhatsApp 311 339 8988 y www.santahelenadelvalleips.com **solo en pantalla** (no se dicen en la voz).
-- BORRADOR para aprobación de Nicolas. Es para **hoy si se puede**.
+- **APROBADO por Nicolas (10 dic), con gorro de Navidad en Helenita.** Es para **hoy si se puede**.
 
 ## Cómo se ve (para el Editor)
 - Fondo navy de la marca (#0A2233 a #0F2F47), tarjetas en azul de marca (#0596C8) y neblina (#EFF4F7); detalles navideños **suaves** (luces, esferas) en dorado #F2C94C, sin recargar y sin colores de campaña. Dibujos planos con contorno luminoso. **Colores de significado:** ✔ verde #2ECC71 (lo que sí), ✘ rojo #E5383B (lo que no), amarillo #FFE81A solo para destacar.
-- Subtítulos arriba, palabra por palabra. Helenita abajo a un lado, mediana, **sin gorro** salvo que Nicolas lo pida. Zona segura libre (~250 px arriba y abajo).
+- Subtítulos arriba, palabra por palabra. Helenita abajo a un lado, mediana, **con el gorro de Navidad** (animaciones con gorro del Agente Helenita en `marca/helenita/animaciones/navidad/`). Zona segura libre (~250 px arriba y abajo).
 - Sin marcas reales de comida, sin personas enfermas ni pacientes; solo platos y utensilios dibujados.
 
 ## Escenas
