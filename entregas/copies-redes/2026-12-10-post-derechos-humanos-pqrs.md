@@ -1,5 +1,7 @@
 # Post · Día de los Derechos Humanos y PQRS (HOY, jueves 10 de diciembre de 2026)
 
+> **CANCELADO por Nicolas (10 dic 2026).** No se envió al Creativo ni se publica. Se deja el borrador solo como archivo.
+
 - Fecha: el **10 de diciembre** se conmemora el Día de los Derechos Humanos (la ONU adoptó la Declaración Universal de los Derechos Humanos ese día de 1948).
 - Post de feed (1080 × 1350), de usted. Tono sobrio y cercano. Sin cifras, **sin prometer tiempos de respuesta**, **máximo 5 hashtags**.
 - Colores de la marca. Sin Helenita, salvo que Nicolas la pida.
