@@ -12,7 +12,7 @@ captions, textos de carruseles lámina por lámina, ganchos, guiones de reels y 
   - **3 opciones de gancho** (primera línea).
   - **Texto** listo para copiar.
   - **Llamado a la acción** claro (agendar cita, escribir por WhatsApp, guardar el post, compartir).
-  - **Hashtags** (5-10, mezcla de locales y de salud).
+  - **Hashtags: máximo 5** (regla de Nicolas, sin excepción), mezcla de locales y de salud.
 - Carruseles: texto lámina por lámina (máximo ~20 palabras por lámina) y el caption aparte. Al final deja un
   mensaje listo para pegar en la sesión del **Agente Creativo Instagram** para que lo diseñe.
 - Guiones de reels: duración, escenas, lo que se dice y lo que se ve en pantalla. Si hay que grabar, indica
