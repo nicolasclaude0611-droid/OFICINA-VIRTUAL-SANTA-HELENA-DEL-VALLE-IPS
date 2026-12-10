@@ -211,4 +211,4 @@ Voces (Valeria, `eleven_v4`, 1 toma c/u, silencios recortados, -16 LUFS) en `mar
 | `ali-4.mp3` | Lávese las manos antes de cocinar y de servir, y cocine bien las carnes. | 4,9 s |
 | `ali-5.mp3` | Cuidado con la comida y las bebidas de la calle, y tome agua potable. | 4,1 s |
 | `ali-6.mp3` | Si el vómito, la diarrea o la fiebre no ceden, sobre todo en niños y adultos mayores, consulte. (con artículos, corregida por Nicolas) | 6,5 s |
-| `ali-7.mp3` | Santa Helena del Valle IPS: ¡La salud, nuestro compromiso! (en la voz: «i pe ese») | 4,8 s |
+| `ali-7.mp3` | Santa Helena del Valle IPS: ¡La salud, nuestro compromiso! — **recortada de `dic-cierre`** (la toma propia sonaba cortada en «IPS»; Nicolas eligió este recorte, 0 créditos) | 4,3 s |
