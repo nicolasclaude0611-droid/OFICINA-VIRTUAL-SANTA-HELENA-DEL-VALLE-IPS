@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reel «Prevenga la intoxicación con medicamentos» (Navidad) (9:16, 1080×1920, HyperFrames). Escribe fuentes/reel.html.
+"""Reel «Intoxicación con alimentos en Navidad» (9:16, 1080×1920, HyperFrames). Escribe fuentes/reel.html.
 Guion aprobado por Nicolas (29-nov-2026): entregas/copies-redes/2026-11-29-guion-reel-diciembre-saludable.md.
 Helenita con el gorro navideño, solo en el gancho y el cierre (voz en off en los consejos); teléfono y web solo en pantalla.
 Fondo de la campaña de la Vacunatón (Creativo Instagram). Música: «Jingle Bells» – Kevin MacLeod (CC BY 4.0). Paleta del manual de marca; ilustraciones
