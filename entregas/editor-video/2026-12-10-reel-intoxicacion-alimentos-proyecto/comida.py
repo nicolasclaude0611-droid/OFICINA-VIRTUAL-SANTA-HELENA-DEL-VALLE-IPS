@@ -55,6 +55,6 @@ SOL_COMIDA = svg('0 0 200 200', ''.join(f'<rect x="96" y="6" width="8" height="3
                  + '<circle cx="100" cy="100" r="54" fill="#FFCC29"/>')
 
 MESA = svg('0 0 420 200', '<rect x="10" y="80" width="400" height="22" rx="8" fill="#9C6B3F"/><rect x="30" y="100" width="16" height="96" fill="#7E5530"/><rect x="374" y="100" width="16" height="96" fill="#7E5530"/>'
-           '<rect x="10" y="70" width="400" height="16" rx="6" fill="#FFFFFF"/><path d="M10 86 H410 V96 Q210 120 10 96 Z" fill="#D32F2F" opacity="0.85"/>'
+           '<rect x="10" y="70" width="400" height="16" rx="6" fill="#FFFFFF"/><path d="M10 86 H410 V96 Q210 120 10 96 Z" fill="#F2C94C" opacity="0.9"/>'
            '<ellipse cx="120" cy="64" rx="50" ry="10" fill="#FFFFFF"/><ellipse cx="300" cy="64" rx="50" ry="10" fill="#FFFFFF"/>'
            '<rect x="200" y="20" width="16" height="46" rx="4" fill="#FFF3C4"/><path d="M208 8 q8 8 0 14 q-8 -6 0 -14" fill="#FFCC29"/>')
