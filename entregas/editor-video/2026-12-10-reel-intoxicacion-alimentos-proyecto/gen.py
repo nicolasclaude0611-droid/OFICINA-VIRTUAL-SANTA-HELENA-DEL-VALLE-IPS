@@ -307,7 +307,7 @@ ESC = [
     dict(n=3, voz='ali-3', anim='hablar', texto='No deje la natilla, el pernil ni las ensaladas con mayonesa horas afuera. Refrigere las sobras.', claves=['horas', 'afuera.', 'Refrigere', 'sobras.']),
     dict(n=4, voz='ali-4', anim='hablar', texto='Lávese las manos antes de cocinar y de servir, y cocine bien las carnes.', claves=['manos', 'cocine', 'bien']),
     dict(n=5, voz='ali-5', anim='hablar', texto='Cuidado con la comida y las bebidas de la calle, y tome agua potable.', claves=['calle,', 'agua', 'potable.']),
-    dict(n=6, voz='ali-6', anim='senalar', texto='Si vómito, diarrea o fiebre no ceden, sobre todo en niños y adultos mayores, consulte.', claves=['vómito,', 'diarrea', 'fiebre', 'consulte.']),
+    dict(n=6, voz='ali-6', anim='senalar', texto='Si el vómito, la diarrea o la fiebre no ceden, sobre todo en niños y adultos mayores, consulte.', claves=['vómito,', 'diarrea', 'fiebre', 'consulte.']),
     dict(n=7, voz='ali-7', anim='pulgar', texto='Santa Helena del Valle IPS: ¡La Salud, nuestro compromiso!', claves=['Salud,', 'compromiso!']),
 ]
 
@@ -389,7 +389,7 @@ def escena(n, v, sid):
         h = (obj(f'{sid}-car', CARRITO, 80, 560, 380, 321) + obj(f'{sid}-ale', ALERTA, 380, 520, 130, 117)
              + obj(f'{sid}-bot', BOTELLA, 640, 560, 150, 330) + obj(f'{sid}-vas', VASO, 800, 660, 160, 220) + obj(f'{sid}-v', VISTO, 860, 540, 100, 100)
              + chip(f'{sid}-c0', 1250, '<b>Cuidado</b> con la comida y las bebidas de la calle', si=False) + chip(f'{sid}-c1', 1390, 'Tome <b>agua potable</b>'))
-        pop(p('car'), W('comida') - 0.3, 0.45, desde='{opacity:0,x:-200}', ease='power3.out')
+        pop(p('car'), W('comida') - 0.3, 0.45, desde='{opacity:0,y:80}', ease='power3.out')
         pop(p('ale'), W('calle') - 0.1, 0.35)
         pop(p('c0'), W('bebidas') - 0.2, 0.35, sonido=False, desde='{opacity:0,x:80}', ease='power3.out')
         pop(p('bot'), W('agua') - 0.3, 0.4)
@@ -428,10 +428,10 @@ def construir():
     for i, e in enumerate(ESC):
         n, sid = e['n'], f'e{e["n"]}'
         ini = t
-        v = Voz(e['voz'], e['texto'], ini + (0.25 if n == 1 else 0.3), e['claves'])
+        v = Voz(e['voz'], e['texto'], ini + (0.25 if n == 1 else 0.2), e['claves'])
         if v.falta:
             faltan.append(e['voz'])
-        fin = v.fin + (2.0 if n == 7 else 0.6)
+        fin = v.fin + (1.7 if n == 7 else 0.45)
         if n != 1:  # en el gancho el texto grande ya es el subtítulo
             subtitulos(v, fin - 0.1)
         H.append(f'<div class="esc" id="{sid}">' + escena(n, v, sid) + '</div>')
