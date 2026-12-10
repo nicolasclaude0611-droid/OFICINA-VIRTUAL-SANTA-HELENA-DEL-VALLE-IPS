@@ -21,7 +21,7 @@
 | 3 | 7–14 | La natilla, el pernil y la ensalada con mayonesa con ✘ rojo («horas afuera»); las sobras entran a la nevera con ✔ verde | **✘ Horas afuera · ✔ Refrigere las sobras pronto** | `hablar` | 🆕 `ali-3` «No deje la natilla, el pernil ni las ensaladas con mayonesa horas afuera. Refrigere las sobras.» |
 | 4 | 14–20 | Manos que se lavan con jabón; carne que se cocina bien en una sartén; ✔ verde | **✔ Lávese las manos antes de cocinar y de servir · ✔ Cocine bien las carnes** | `hablar` | 🆕 `ali-4` «Lávese las manos antes de cocinar y de servir, y cocine bien las carnes.» |
 | 5 | 20–26 | Carrito de comida callejera con una exclamación suave; vaso de agua / botella de agua potable con ✔ verde | **Cuidado con la comida y las bebidas de la calle · ✔ Tome agua potable** | `hablar` | 🆕 `ali-5` «Cuidado con la comida y las bebidas de la calle, y tome agua potable.» |
-| 6 | 26–31 | Íconos de vómito, diarrea y fiebre (símbolos sencillos, sin imágenes fuertes) con una cruz médica; un niño y un adulto mayor en silueta | **Vómito, diarrea o fiebre que no ceden: consulte, sobre todo en niños y adultos mayores** | `senalar` | 🆕 `ali-6` «Si vómito, diarrea o fiebre no ceden, sobre todo en niños y adultos mayores, consulte.» |
+| 6 | 26–31 | Íconos de vómito, diarrea y fiebre (símbolos sencillos, sin imágenes fuertes) con una cruz médica; un niño y un adulto mayor en silueta | **Vómito, diarrea o fiebre que no ceden: consulte, sobre todo en niños y adultos mayores** | `senalar` | 🆕 `ali-6` «Si el vómito, la diarrea o la fiebre no ceden, sobre todo en niños y adultos mayores, consulte.» |
 | 7 | 31–35 | Cierre con logo y margarita; Helenita con pulgar | **Santa Helena del Valle IPS: ¡La Salud, nuestro compromiso! · WhatsApp 311 339 8988 · www.santahelenadelvalleips.com** | `pulgar` | 🆕 `ali-7` «Santa Helena del Valle IPS: ¡La Salud, nuestro compromiso!» |
 
 ## Voces nuevas para el Agente Helenita
@@ -34,9 +34,9 @@ Voz Valeria (`JddqVF50ZSIR7SRbJE6u`, `eleven_v4`), una toma por frase.
 | `ali-3` | No deje la natilla, el pernil ni las ensaladas con mayonesa horas afuera. Refrigere las sobras. | 95 |
 | `ali-4` | Lávese las manos antes de cocinar y de servir, y cocine bien las carnes. | 72 |
 | `ali-5` | Cuidado con la comida y las bebidas de la calle, y tome agua potable. | 69 |
-| `ali-6` | Si vómito, diarrea o fiebre no ceden, sobre todo en niños y adultos mayores, consulte. | 86 |
+| `ali-6` | Si el vómito, la diarrea o la fiebre no ceden, sobre todo en niños y adultos mayores, consulte. | 95 |
 | `ali-7` | Santa Helena del Valle IPS: ¡La Salud, nuestro compromiso! | 58 |
-| **Total** | | **469 caracteres ≈ 469 créditos** + unos 25 por frase por las etiquetas de emoción = **≈ 644 créditos** |
+| **Total** | | **478 caracteres.** Costo real: **298 créditos** (la voz salió a la mitad de precio que antes; para estimar próximos reels, usar ≈ 0,6 créditos por carácter) |
 
 ## Caption (listo para copiar)
 
