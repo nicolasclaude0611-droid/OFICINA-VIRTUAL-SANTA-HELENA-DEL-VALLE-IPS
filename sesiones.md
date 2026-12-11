@@ -11,13 +11,13 @@ Canales directos autorizados: los pedidos de animaciones y voces al **Agente Hel
 | Agente | session_id |
 |---|---|
 | JARVIS | `session_01KgBCaN4xs4npux72usbWwU` |
-| Agente Coordinador | `session_01KgBCaLJtx7EX3yDudPPVCN` |
 | Agente Creativo Instagram | `session_01KgBCaN2Nb7mn6jAyyriR7q` |
 | Agente Editor de Video | `session_01KgBCaLkbXqZuUAhSgQfo2r` |
 | Agente Copies Redes | `session_01KgBCaJ2LjXqorjzkCFXnuX` |
 | Agente Textos Web y SEO | `session_01KgBCaHdTaY1j2KtjyjQMar` |
 | Agente Administrador Web | `session_01KgBCaLP9RysCNRVRUvwMra` |
 | Agente Helenita | `session_01KgBCaMB8QHmUGaTXAHNyUM` |
-| Agente Propuestas Comerciales (temporal) | `session_01KgBCaJWzQq3zTPHwf41gVo` |
 
 Si un agente se vuelve a abrir en una sesión nueva, JARVIS actualiza esta tabla.
+
+Archivados el 11-dic-2026 (su memoria está en `memoria/`): Coordinador (JARVIS asume la coordinación) y Propuestas Comerciales.
