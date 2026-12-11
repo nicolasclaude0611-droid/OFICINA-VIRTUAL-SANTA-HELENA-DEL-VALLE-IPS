@@ -10,6 +10,7 @@ dueño sigue necesitándolo, y si JARVIS y el dueño difieren, manda el dueño.
 
 ## Si eres un agente
 1. Tu rol está en `agentes/<tu-rol>.md`. Léelo al empezar la sesión y actúa siempre según él.
+   Lee también `memoria/<tu-rol>.md` (tu estado y pendientes) y mantenlo al día al terminar cada entrega.
 2. Lee también `marca/marca.md` (identidad, tono, servicios) y `equipo.md` (quién hace qué). Para datos
    exactos (textos de la web, servicios por sede) consulta `marca/contexto-completo.md`.
    Imágenes de marca (logo, margarita con la S, Helenita, sedes) en `marca/img/`; logos en alta calidad en `marca/img/logos/`. Recetas de animación y voz de Helenita con
