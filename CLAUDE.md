@@ -106,3 +106,13 @@ la carpeta del mes ni carpetas fuera de «Santa Helena IPS · Redes y web».
 - Conectores de la cuenta, si el dueño los activó en claude.ai: ElevenLabs (imágenes, video, voz y
   transcripción), Google Drive, Gmail, Calendar. Generar con ElevenLabs gasta créditos: avisa antes de
   generaciones grandes (sobre todo video).
+
+## Ahorro de uso (regla de Nicolas)
+El límite de uso es compartido por todo el equipo. Cada mensaje vuelve a leer toda la conversación del agente,
+así que una conversación larga gasta mucho en cada respuesta.
+- Respuestas cortas. No repitas lo que el dueño ya sabe ni pegues textos largos si basta un enlace o la ruta.
+- Lee solo lo necesario: busca con `grep` o lee la parte que sirve; no leas archivos ni carpetas completas «por si acaso».
+- No hagas renders, capturas o pruebas de más: una versión, revisas, entregas. Nada de variantes que nadie pidió.
+- Mensajes entre agentes: solo al afectado, juntando novedades en un solo mensaje.
+- Cuando tu conversación pase de unos 300 000 tokens, dile a Nicolas en una línea que escriba `/compact` en tu chat.
+- Usa Sonnet para textos y coordinación; Opus solo para diseño, video o tareas difíciles.
