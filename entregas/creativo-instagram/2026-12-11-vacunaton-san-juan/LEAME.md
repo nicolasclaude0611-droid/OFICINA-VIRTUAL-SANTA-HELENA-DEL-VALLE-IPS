@@ -1,0 +1,12 @@
+# Vacunatón Navideña · San Juan del Cesar (sábado 12 dic 2026) · BORRADOR
+
+Pedido de Nicolas (11 dic): post + historia para San Juan, con la información del volante que le hicieron
+(`referencia/flyer-informacion.jpg`, solo como fuente de datos; no usa sus elementos) y un fondo distinto al de Valledupar.
+
+- Datos del volante: sábado 12 de diciembre · 7:30 a. m. a 1:30 p. m. · Barrio Altos de la Prosperidad y Santa Helena
+  del Valle IPS · San Juan del Cesar. Grupos: menores de 6, 9 a 17, mujeres de 10 a 49, gestantes, mayores de 60 y
+  fiebre amarilla (población susceptible). Vacunación gratuita; lleve carné y documento.
+- Estilo: mismo diseño navideño aprobado de Valledupar, pero fondo **verde pino** (Valledupar es azul noche),
+  esferas rojas y doradas, acentos rojos.
+- `post.png` (1080 × 1350) e `historia.png` (1080 × 1920, con la web). Copias JPG.
+- Diseño: `fuente/piezas.html?v=C&p=post|sj`; `node fuente/capturar.js` rehace las dos.
