@@ -9,6 +9,8 @@ Rama: `agente/creativo-instagram`. Trato a Nicolas de usted, en español sencill
 ## Hecho recientemente (para no repetir)
 - Carrusel Vacunatón (2 láminas, sin mayores de 60, tabla sobria de vacunas): aprobado; **Nicolas lo subió a Drive él mismo** (9 dic).
 - Posts 3 dic (Discapacidad y Día del Médico): aprobados y subidos por Nicolas.
+- Sticker de Navidad para cajas de regalo (21 nov): aprobado, v3 (escena IA opción 1, logo más grande, más nieve) + hoja A4 ×2 en PDF; en Drive «06 Marca/2026-11 Noviembre/2026-11-21 Sticker Navidad cajas de regalo». Archivos: `entregas/creativo-instagram/2026-11-21-sticker-navidad/`. Escena hecha con ElevenLabs, flujo LIa9KsVK7ZMVr1GBiggN (Nano Banana 2, 2 imágenes, 1.624 créditos). Gastar créditos solo con permiso de Nicolas y estimado previo.
+- Historia semanal de vacunas particulares (WhatsApp 301 655 3822 exclusivo): A, B1, B2, B3 en Drive «03 Historias» (20 nov, 27 nov, 4 dic, 11 dic). Plantilla en `2026-11-20-historia-vacunas-particulares/plantilla/`.
 - Post Velitas (v3-B, tres velas grandes): aprobado y en Drive «01 Posts/2026-12 Diciembre/2026-12-07 Post Noche de Velitas».
 - Carrusel VIH/Sida (1 dic): aprobado y en Drive «02 Carruseles/2026-12 Diciembre/2026-12-01 Carrusel Día Mundial VIH-Sida».
 - Post Derechos Humanos (10 dic): **cancelado** por Nicolas. Nota de condolencia: **descartada** (no hay archivos).
