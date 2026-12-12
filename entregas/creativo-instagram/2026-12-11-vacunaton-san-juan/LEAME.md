@@ -10,3 +10,11 @@ Pedido de Nicolas (11 dic): post + historia para San Juan, con la información d
   esferas rojas y doradas, acentos rojos.
 - `post.png` (1080 × 1350) e `historia.png` (1080 × 1920, con la web). Copias JPG.
 - Diseño: `fuente/piezas.html?v=C&p=post|sj`; `node fuente/capturar.js` rehace las dos.
+
+## 12 dic 2026 · BORRADOR
+- Nicolas pidió quitar «Mayores de 60» en San Juan: se quitó del post y la historia (fiebre amarilla queda a lo ancho).
+- `historia-es-hoy.png`: «¡Es hoy! Lo esperamos hasta la 1:30 p. m.» (`p=hoysj`).
+- `historia-ambas-sedes.png`: portada para subir ANTES de las de cada sede, para que nadie crea que solo hay en una:
+  Valledupar (8:00 a. m. a 12:00 m., Diagonal 23 # 61-38) y San Juan (7:30 a. m. a 1:30 p. m.); fondo de azul noche
+  (Valledupar) a verde pino (San Juan) (`p=ambas`).
+- Orden sugerido: ambas sedes → «¡Es hoy!» Valledupar (`../2026-11-26-vacunaton-navidena/recordatorios/historia-sabado-12`) → «¡Es hoy!» San Juan.

@@ -85,7 +85,7 @@ const grupos=[
  ['Fiebre amarilla (población susceptible)',gi('<path d="M20 6l12 4v9c0 8-5 13-12 16C13 32 8 27 8 19v-9z"/><path d="M15 20l4 4 7-8"/>')],
 ];
 // sin60=1 (carrusel, 9 dic): Nicolas confirmó que mayores de 60 ya no van en la jornada
-const SIN60=q.get('sin60')==='1'||P.startsWith('car');
+const SIN60=q.get('sin60')==='1'||P.startsWith('car')||V==='C'; // San Juan: Nicolas pidió quitar mayores de 60 (12 dic)
 const gruposV=SIN60?grupos.filter(([t])=>!t.startsWith('Mayores de 60')):grupos;
 const gruposHTML=(fs,w,cols=2)=>`<div class="grupos" style="font-size:${fs}px;width:${w}px;grid-template-columns:repeat(${cols},1fr)">${gruposV.map(([t,i],k)=>`<div class="g"${(gruposV.length%cols&&k===gruposV.length-1)?` style="grid-column:span ${cols}"`:''}><span class="gi">${i}</span><span>${t}</span></div>`).join('')}</div>`;
 const cuando=(fs)=>`<div class="cuando">
@@ -197,10 +197,37 @@ if(P==='sj'){
  h+=`<div style="position:absolute;left:56px;right:56px;top:790px">${cuando(52)}</div>`;
  h+=`<div style="position:absolute;left:56px;top:1170px">${gruposHTML(25,660)}</div>`;
  h+=`<img class="hel" src="img/helenita-navidad.png" style="right:-20px;bottom:0;height:640px">`;
- h+=`<div class="pie" style="position:absolute;left:30px;width:720px;top:1560px"><span class="gratis" style="font-size:36px">Vacunación gratuita</span>
+ h+=`<div class="pie" style="position:absolute;left:30px;width:720px;top:1590px"><span class="gratis" style="font-size:36px">Vacunación gratuita</span>
      <p class="lleve" style="margin-top:14px;font-size:24px;white-space:nowrap">Lleve su carné de vacunación y su documento de identidad</p>
      <p class="esperamos" style="font-size:56px;margin-top:6px">¡Lo esperamos!</p>
      <p style="font-family:'Eras Bold ITC';font-size:28px;color:var(--oro);margin-top:8px">www.santahelenadelvalleips.com</p></div>`;
+}
+// ---------- 12 dic: «¡Es hoy!» San Juan y portada de ambas sedes ----------
+if(P==='hoysj'){
+ h+=`<img class="logo" src="img/logo-con-lema-transparente.png" style="left:64px;top:262px;width:300px">`;
+ h+=`<div style="position:absolute;left:64px;right:64px;top:500px"><span class="enc">Vacunatón Navideña</span>
+     <h1 style="font-size:100px;margin:22px 0 34px">¡Es hoy! Lo esperamos hasta la 1:30 p. m.</h1>${cuando(54)}
+     <div style="margin-top:36px;display:flex;flex-direction:column;align-items:flex-start;gap:22px;width:560px">
+     <span class="gratis" style="font-size:38px">Vacunación gratuita</span>${llevar(38)}
+     <p style="font-family:'Eras Bold ITC';font-size:34px;color:var(--oro)">www.santahelenadelvalleips.com</p></div></div>`;
+ h+=`<img class="hel" src="img/helenita-navidad.png" style="right:-30px;bottom:0;height:740px">`;
+}
+if(P==='ambas'){
+ pz.style.background='linear-gradient(180deg,#0A2233 0%,#123a5c 38%,#17573b 72%,#0F4A30 100%)';
+ const sede=(c,ciudad,hora,dir)=>`<div style="background:#fff;color:#0A2233;border-radius:30px;padding:26px 32px 26px 40px;border-left:18px solid ${c};box-shadow:0 8px 0 rgba(0,0,0,.25)">
+   <p style="font-family:'Eras Bold ITC';font-size:60px;line-height:1.05;color:${c}">${ciudad}</p>
+   <div class="fila" style="margin-top:14px"><span class="ic" style="width:56px;height:56px;background:${c}">${ico.reloj}</span><span class="t" style="font-size:44px">${hora}</span></div>
+   <div class="fila" style="margin-top:12px;align-items:flex-start"><span class="ic" style="width:56px;height:56px;background:${c}">${ico.pin}</span><span style="font-size:32px;line-height:1.2;padding-top:6px">${dir}</span></div></div>`;
+ h+=`<img class="logo" src="img/logo-con-lema-transparente.png" style="left:${(W-300)/2}px;top:240px;width:300px">`;
+ h+=`<div style="position:absolute;left:60px;right:60px;top:450px;text-align:center"><span class="enc">Sábado 12 de diciembre</span>
+     <h1 style="font-size:104px;margin-top:18px;line-height:1;white-space:nowrap">¡Hoy es la<br>Vacunatón Navideña!</h1>
+     <p class="lema" style="margin:22px auto 0;text-align:center;font-size:42px">Vacunamos en <b>nuestras dos sedes</b></p></div>`;
+ h+=`<div style="position:absolute;left:56px;width:800px;top:870px;display:flex;flex-direction:column;gap:30px">
+     ${sede('#123a5c','Valledupar','8:00 a. m. a 12:00 m.','Diagonal 23 # 61-38,<br>Leandro Díaz, Etapa 1')}
+     ${sede('#1B6B45','San Juan del Cesar','7:30 a. m. a 1:30 p. m.','Barrio Altos de la Prosperidad y<br>Santa Helena del Valle IPS')}</div>`;
+ h+=`<div style="position:absolute;left:56px;width:700px;top:1560px"><span class="gratis" style="font-size:38px;background:#C62828">Vacunación gratuita</span>
+     <p style="font-family:'Eras Bold ITC';font-size:36px;color:var(--oro);margin-top:22px;line-height:1.2">Vea los detalles de su sede en las siguientes historias ›</p></div>`;
+ h+=`<img class="hel" src="img/helenita-navidad.png" style="right:-40px;bottom:0;height:600px">`;
 }
 pz.innerHTML=h;
 if(V==='C'&&P==='post'){const cu=document.getElementById('cu'),gr=document.getElementById('gr');
