@@ -18,3 +18,4 @@ Pedido de Nicolas (11 dic): post + historia para San Juan, con la información d
   Valledupar (8:00 a. m. a 12:00 m., Diagonal 23 # 61-38) y San Juan (7:30 a. m. a 1:30 p. m.); fondo de azul noche
   (Valledupar) a verde pino (San Juan) (`p=ambas`).
 - Orden sugerido: ambas sedes → «¡Es hoy!» Valledupar (`../2026-11-26-vacunaton-navidena/recordatorios/historia-sabado-12`) → «¡Es hoy!» San Juan.
+- 12 dic: Nicolas pidió el nombre de la ciudad en grande en cada «¡Es hoy!»: «VALLEDUPAR» y «SAN JUAN DEL CESAR» en blanco bajo la etiqueta.
