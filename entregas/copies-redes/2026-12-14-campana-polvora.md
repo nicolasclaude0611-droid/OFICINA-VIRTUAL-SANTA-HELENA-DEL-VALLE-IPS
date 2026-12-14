@@ -13,7 +13,7 @@
 
 ## 1) REEL · LUNES 14 · «La pólvora no es un juego» (≈ 35 s, 9:16)
 **Gancho (0–3 s), en pantalla y en voz:** «La pólvora no es un juego.»
-Helenita (sus animaciones existentes, voz sobre ellas, sin boca sincronizada), **sin gorro** por ser tema serio (si Nicolas prefiere con gorro, se usa el de `marca/helenita/animaciones/navidad/`). Fondo navy de marca, acentos de alerta en rojo/naranja suave; sin imágenes de heridas ni niños lesionados, solo íconos y dibujos planos. Zona segura ~250 px arriba y abajo. WhatsApp y web **solo en pantalla** del cierre.
+**DECIDIDO por Nicolas (14 dic): sin boca sincronizada, «como siempre»** (voz sobre animaciones existentes). **Helenita es la protagonista y va GRANDE** (plano medio, ≥ 60 % del ancho, centrada o a un lado; nunca pequeña en una esquina); textos e íconos arriba/abajo sin taparle la cara. **No se necesitan animaciones nuevas** (se usan las que ya existen). **Sin gorro** por ser tema serio (si Nicolas prefiere con gorro, se usa el de `marca/helenita/animaciones/navidad/`). Fondo navy de marca, acentos de alerta en rojo/naranja suave; sin imágenes de heridas ni niños lesionados, solo íconos y dibujos planos. Zona segura ~250 px arriba y abajo. WhatsApp y web **solo en pantalla** del cierre.
 
 | # | Seg. | Pantalla | Texto en pantalla | Helenita | Voz (NUEVA) |
 |---|---|---|---|---|---|
