@@ -229,4 +229,7 @@ llevarse la mano al corazón (gracias), sostener una tabla de citas.
 | MiniMax H3 Max Lip Sync | 768p | ≈520 | 14,8 s (sin indicaciones) | no |
 | HeyGen Avatar 6 Turbo | 1080p | ≈325 | igual al audio | no |
 | Veed Fabric 1.0 | 720p | ≈1.300 | — | no (la más cara) |
+| MiniMax H3 Max Lip Sync | 480p / 1080p | ≈325 / ≈1.040 | 14,8 s | no |
+| Sync Lipsync v2 Pro (boca sobre animación existente) | la del video | ≈305 (hasta ≈505 si cobra por el video) | — | no |
+| Sync Lipsync v3 (boca sobre animación existente) | la del video | ≈490 (hasta ≈810) | — | no |
 Los modelos baratos están hechos para fotos de personas: antes de usarlos en una pieza, hacer una prueba corta (con el «sí» de Nicolas).
