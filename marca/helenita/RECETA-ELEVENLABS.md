@@ -219,3 +219,14 @@ llevarse la mano al corazón (gracias), sostener una tabla de citas.
 - La toma salió limpia a la primera; el fondo verde se recorta bien con `keyer.py --size 1080`.
 
 - Muchas voces a la vez: ElevenLabs las procesa de a pocas («concurrency limit») y las reintenta solo, sin cobrar de nuevo. 19 frases tardaron ~5 min.
+
+## Precios de boca sincronizada (estimados el 14-dic-2026, créditos por segundo de voz)
+| Modelo | Resolución | Créditos/s | Máx. por toma | Probado con Helenita |
+|---|---|---|---|---|
+| OmniHuman 1.5 | 720p = 1080p | ≈960 | largo | sí, queda bien |
+| Creatify Aurora | 720p | ≈910 | 5 min | no |
+| Creatify Aurora 2.0 | 720p | ≈640 | 59,7 s | no |
+| MiniMax H3 Max Lip Sync | 768p | ≈520 | 14,8 s (sin indicaciones) | no |
+| HeyGen Avatar 6 Turbo | 1080p | ≈325 | igual al audio | no |
+| Veed Fabric 1.0 | 720p | ≈1.300 | — | no (la más cara) |
+Los modelos baratos están hechos para fotos de personas: antes de usarlos en una pieza, hacer una prueba corta (con el «sí» de Nicolas).
