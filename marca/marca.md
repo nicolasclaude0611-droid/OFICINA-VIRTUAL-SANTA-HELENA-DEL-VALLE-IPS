@@ -45,9 +45,6 @@ Domingos y festivos: **no se atiende** (confirmado por Nicolas, 19 nov 2026).
 ## Servicios (solo habilitados en el REPS — no publiques otros)
 > **Terapia respiratoria:** está habilitada pero **aún no funciona** (Nicolas, 18 nov 2026). No la menciones en
 > ninguna pieza hasta que Nicolas avise que ya está funcionando.
-> **Urgencias: la IPS NO atiende urgencias.** Nunca anuncies horario ni servicio de urgencias. En piezas de
-> prevención (quemaduras, intoxicaciones, etc.) la IPS orienta y previene, y se indica «acuda al servicio de
-> urgencias más cercano».
 - **Medicina general y enfermería** (3 sedes).
 - **Especialidades:** ginecobstetricia, pediatría y medicina interna (3 sedes); medicina del trabajo y laboral
   (Valledupar y La Jagua); cardiología, cirugía general, ortopedia y/o traumatología, otorrinolaringología,
