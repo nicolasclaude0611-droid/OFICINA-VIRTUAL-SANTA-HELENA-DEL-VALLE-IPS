@@ -9,6 +9,7 @@
 - **Santa Helena del Valle IPS SAS** · NIT 900.085.612-7
 - IPS de **baja y mediana complejidad**, servicios ambulatorios. **20 años** en el Cesar y La Guajira.
 - **Lema:** «¡La salud, nuestro compromiso!»
+- **Gerente:** Dra. Sandra Rincón Guerrero (Nicolas, 16 dic 2026).
 - Vigilada por la Superintendencia Nacional de Salud. Habilitada por las Secretarías de Salud del Cesar
   (código 2000100979) y La Guajira (código 4465001142). Capacidad instalada: 95.000 usuarios.
 - **Visión 2028:** ser una de las redes de atención integral de baja y mediana complejidad más importantes de la
