@@ -87,6 +87,7 @@ Público amplio: lenguaje claro y letra grande.
 - Enfermera ilustrada 2D, guía virtual de la IPS (también está en la fachada de Valledupar).
 - Cabello castaño rojizo con flequillo, trenza y cola de caballo ondulada sobre el hombro derecho; ojos cafés
   grandes; scrub y pantalón **azul rey**, cuello mao, escote en V, logo bordado en el pecho.
+- **No ponerla encima de videos reales** (eventos, sedes, personas grabadas): a Nicolas no le gusta cómo se ve (16 dic 2026). Se usa en piezas animadas o ilustradas.
 - Habla en primera persona, amable, de usted: «Hola, soy Helenita. Con gusto le acompaño…».
 - **Habla como profesional de la salud** (pedido de Nicolas, 29 nov 2026): con términos correctos y precisos
   (hipertensión arterial, diabetes, tratamiento, interacción con medicamentos, deshidratación…) explicados en
