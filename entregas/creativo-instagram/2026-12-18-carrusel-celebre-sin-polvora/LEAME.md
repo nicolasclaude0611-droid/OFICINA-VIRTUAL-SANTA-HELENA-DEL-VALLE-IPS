@@ -11,3 +11,7 @@ Textos de `entregas/copies-redes/2026-12-14-campana-polvora.md` (rama agente/cop
 - Primeros auxilios: **por validar con el área médica** (Nicolas).
 - La cifra cambia a diario: se dejó «+500» con el corte al 13 de diciembre.
 - `lamina-1..8.png` y `.jpg`; `vista.png` resumen. Diseño: `fuente/carrusel.html?n=1..8`; `node fuente/capturar.js`.
+
+## 18 dic · cambios pedidos por Nicolas
+- Cifra al día: **+570** (572 lesionados, INS boletín 19, corte al 17 de diciembre; es el último publicado, el corte del 18 sale mañana). Fuente: La FM, «INS reporta 572 afectados y 188 menores lesionados».
+- Más ilustraciones planas (colores del manual): farol y luces, maracas y notas, novena y dados, globos y pito (lámina 3); cohete tachado (2); adulto y niño con luces (4); pasos ilustrados (5); hielo, pasta dental, mantequilla, aceite y remedio casero tachados (6).
