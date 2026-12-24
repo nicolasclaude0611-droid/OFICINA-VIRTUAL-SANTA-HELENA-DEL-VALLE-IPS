@@ -212,3 +212,10 @@ Voces (Valeria, `eleven_v4`, 1 toma c/u, silencios recortados, -16 LUFS) en `mar
 | `ali-5.mp3` | Cuidado con la comida y las bebidas de la calle, y tome agua potable. | 4,1 s |
 | `ali-6.mp3` | Si el vómito, la diarrea o la fiebre no ceden, sobre todo en niños y adultos mayores, consulte. (con artículos, corregida por Nicolas) | 6,5 s |
 | `ali-7.mp3` | Santa Helena del Valle IPS: ¡La salud, nuestro compromiso! — **recortada de `dic-cierre`** (la toma propia sonaba cortada en «IPS»; Nicolas eligió este recorte, 0 créditos) | 4,3 s |
+
+## Navidad 2026 · imagen fija «Helenita pone la margarita en el árbol» (24-dic)
+- `imagenes/navidad/arbol-margarita.png` — PNG transparente 832×1040 (4:5). Helenita con gorro, de cuerpo entero, de puntillas,
+  poniendo la margarita con la S en la punta del árbol (adornos azules y amarillos, regalos). Para el post de Navidad.
+- GPT Image 2.5 Sunburst, calidad alta, con 2 referencias (saludar con gorro + icono margarita). Costó 370 créditos.
+- Flujo ElevenLabs `70zzXtd0TkEKOSOr8Y9k`. Vista en fondo claro: `entregas/helenita/2026-12-24-navidad-arbol-margarita/`.
+- Detalle: el logo del pecho salió solo con la margarita (sin letras).
