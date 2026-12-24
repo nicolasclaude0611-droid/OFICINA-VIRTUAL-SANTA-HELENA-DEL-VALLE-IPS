@@ -1,7 +1,7 @@
 # Caption · Post ¡Feliz Navidad! (24 dic 2026)
 
 ¡Feliz Navidad! 🎄✨
-Gracias por dejarnos cuidar de su familia durante 20 años. Que esta Nochebuena llegue con paz, unión y mucha salud para su hogar.
-De parte de todo el equipo de Santa Helena del Valle IPS: ¡La Salud, nuestro compromiso! 💛
+Llevamos 20 años cuidando a las familias del Cesar y La Guajira, y eso es gracias a ustedes. Que esta Nochebuena llegue a su hogar con paz, unión y mucha salud.
+Gracias por su confianza. ¡La Salud, nuestro compromiso! 💛
 
 #FelizNavidad #NavidadEnFamilia #SantaHelenaDelValleIPS #Valledupar #SanJuanDelCesar

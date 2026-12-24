@@ -22,3 +22,6 @@ Pedido de JARVIS para Nicolas: 1080 × 1350, colores del manual, todo en Eras Bo
   A3 Parisienne · «20 años cuidando a las familias del Cesar y La Guajira. Gracias por su confianza.»
   A4 Cinzel · «Gracias por confiarnos la salud de su familia. Le deseamos una Navidad llena de bendiciones.»
   Letras libres (OFL) en `fuente/img/`. Se puede combinar cualquier letra con cualquier mensaje.
+- 24 dic, v4: Nicolas volvió a la v2 con otro mensaje: «20 años cuidando a las familias del Cesar y La Guajira. ¡Gracias por su confianza!»
+  (`fuente/post-v4.html`; `node fuente/capturar-v4.js`). Dos opciones: `post-v4.jpg` (con «Santa Helena del Valle IPS le desea una»)
+  y `post-v4-sin-linea.jpg`. Caption actualizado.
