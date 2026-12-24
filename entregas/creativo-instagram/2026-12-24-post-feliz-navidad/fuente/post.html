@@ -27,7 +27,7 @@ s+=`</svg>`;
 let h=s+`<h1>¡Feliz Navidad!</h1>`;
 h+=MODO==='marco'
  ?`<div class="heroe marco" style="top:215px;width:800px;height:780px"><img src="${IMG}"></div>`
- :`<img class="heroe" src="${IMG}" style="top:210px;height:790px">`;
+ :`<img class="heroe" src="${IMG}" style="top:210px;height:790px;transform:translateX(calc(-50% - 30px))">`;
 h+=`<p class="linea" style="top:1022px">Gracias por dejarnos cuidar de su familia <b>durante 20 años.</b></p>`;
 h+=`<img class="logo" src="img/logo-con-lema-transparente.png">`;
 document.getElementById('pz').innerHTML=h;
