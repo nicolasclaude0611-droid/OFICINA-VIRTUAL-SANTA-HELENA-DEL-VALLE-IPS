@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>¡Feliz Navidad! · tarjeta A mejorada</title>
+<!-- Tarjeta A (elegida por Nicolas, 24 dic). tarjeta-a.html?f=1..4&m=1..4 · f = letra del título, m = mensaje. Sin la etiqueta de arriba. -->
+<style>
+@font-face{font-family:"T1";src:url(img/dancing-script.woff2) format("woff2")}
+@font-face{font-family:"T2";font-style:italic;font-weight:700;src:url(img/cormorant-italic.woff2) format("woff2")}
+@font-face{font-family:"T3";src:url(img/parisienne.woff2) format("woff2")}
+@font-face{font-family:"T4";font-weight:700;src:url(img/cinzel.woff2) format("woff2")}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#888}
+#pz{position:relative;width:1080px;height:1350px;overflow:hidden;background:#fff;color:#0A2233;font-family:"Eras Demi ITC",sans-serif}
+.capa{position:absolute;inset:0}
+.msg{position:absolute;left:96px;width:390px;font-size:40px;line-height:1.28}
+.msg b{font-family:"Eras Bold ITC";font-weight:400;color:#004BAD}
+img.abs{position:absolute}
+</style></head><body>
+<section id="pz"></section>
+<script>
+const q=new URLSearchParams(location.search),F=+(q.get('f')||1),M=+(q.get('m')||1);
+const W=1080,H=1350,ORO='#D9AE1E',OROc='#FFCC29';let seed=3;const r=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+const copo=(x,y,k,c,o)=>{let p='';for(let j=0;j<6;j++)p+=`<g transform="rotate(${j*60})"><line x1="0" y1="0" x2="0" y2="-20"/><line x1="0" y1="-12" x2="-6" y2="-18"/><line x1="0" y1="-12" x2="6" y2="-18"/></g>`;return `<g transform="translate(${x} ${y}) scale(${k})" stroke="${c}" stroke-width="2.4" stroke-linecap="round" fill="none" opacity="${o}">${p}</g>`};
+const est=(x,y,k,c=ORO,o=1)=>`<path transform="translate(${x} ${y}) scale(${k})" d="M0,-20 L3.5,-3.5 20,0 3.5,3.5 0,20 -3.5,3.5 -20,0 -3.5,-3.5Z" fill="${c}" opacity="${o}"/>`;
+let pts='';for(let i=0;i<40;i++)pts+=`<circle cx="${r()*W}" cy="${120+r()*1130}" r="${1.5+r()*2.5}" fill="${['#1894D1',ORO,'#BFE0F4'][i%3]}" opacity="${(.35+r()*.4).toFixed(2)}"/>`;
+const TIT={
+ 1:{ff:'T1',fs:170,lh:.95,w:400,st:'',a:'Feliz',b:'Navidad'},
+ 2:{ff:'T2',fs:180,lh:.9,w:400,st:'font-style:italic;font-weight:700',a:'Feliz',b:'Navidad'},
+ 3:{ff:'T3',fs:176,lh:1,w:400,st:'',a:'Feliz',b:'Navidad'},
+ 4:{ff:'T4',fs:118,lh:1.05,w:400,st:'font-weight:700;letter-spacing:.04em',a:'FELIZ',b:'NAVIDAD'},
+}[F];
+const MSG={
+ 1:'Gracias por dejarnos cuidar de su familia <b>durante 20 años.</b>',
+ 2:'Que esta Navidad llegue a su hogar con <b>salud, paz y unión.</b>',
+ 3:'<b>20 años</b> cuidando a las familias del Cesar y La Guajira. <b>Gracias por su confianza.</b>',
+ 4:'Gracias por confiarnos la salud de su familia. Le deseamos <b>una Navidad llena de bendiciones.</b>',
+}[M];
+let h=`<svg class="capa" viewBox="0 0 ${W} ${H}"><circle cx="760" cy="790" r="320" fill="#EAF5FC"/><circle cx="760" cy="790" r="320" fill="none" stroke="${OROc}" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round"/>
+ ${copo(880,300,1.2,'#9CCBEA',.8)}${copo(990,440,.9,'#9CCBEA',.7)}${copo(1000,1100,1.1,'#9CCBEA',.7)}${est(540,1190,.9)}${est(975,230,.7)}${est(150,1110,.6,OROc)}
+ ${pts}<rect x="34" y="34" width="${W-68}" height="${H-68}" fill="none" stroke="${ORO}" stroke-width="3"/><rect x="46" y="46" width="${W-92}" height="${H-92}" fill="none" stroke="${ORO}" stroke-width="1.2"/>
+ <line x1="96" y1="120" x2="186" y2="120" stroke="${ORO}" stroke-width="2"/>${est(206,120,.55)}<line x1="226" y1="120" x2="316" y2="120" stroke="${ORO}" stroke-width="2"/></svg>`;
+h+=`<img class="abs" src="img/arbol-margarita.png" style="right:40px;top:420px;height:780px">`;
+h+=`<div id="t" style="position:absolute;left:90px;top:150px;font-family:'${TIT.ff}';${TIT.st};font-size:${TIT.fs}px;line-height:${TIT.lh};color:#004BAD;white-space:nowrap">${TIT.a}<br><span style="color:#1894D1">${TIT.b}</span></div>`;
+h+=`<p class="msg" id="m">${MSG}</p>`;
+h+=`<img class="abs" src="img/logo-completo-transparente.png" style="left:84px;bottom:64px;width:250px">`;
+document.getElementById('pz').innerHTML=h;
+document.fonts.ready.then(()=>{const t=document.getElementById('t');const m=document.getElementById('m'),y0=t.offsetTop+t.offsetHeight,y1=1130;m.style.top=Math.max(y0+60,(y0+y1-m.offsetHeight)/2+40)+'px';});
+</script></body></html>

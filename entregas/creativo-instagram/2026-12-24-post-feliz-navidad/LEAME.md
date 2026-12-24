@@ -15,3 +15,10 @@ Pedido de JARVIS para Nicolas: 1080 × 1350, colores del manual, todo en Eras Bo
 - v3 «ventana» no le gustó. Nicolas eligió la idea «tarjeta elegante» y pidió varias versiones (`fuente/tarjeta.html?v=A|B|C`,
   `node fuente/capturar-tarjeta.js`): A asimétrica (título Playfair a la izquierda), B centrada con marco doble y letra
   manuscrita (Great Vibes), C título en Eras espaciado y franja azul abajo. Fondo blanco, detalles dorados finos.
+- Nicolas eligió la A. Mejoras: sin la etiqueta «Santa Helena del Valle IPS…» arriba, 4 letras de título y 4 mensajes
+  (`fuente/tarjeta-a.html?f=1..4&m=1..4`; `node fuente/capturar-tarjeta-a.js` → `tarjeta-A1..A4`):
+  A1 Dancing Script · «Gracias por dejarnos cuidar de su familia durante 20 años.»
+  A2 Cormorant Garamond · «Que esta Navidad llegue a su hogar con salud, paz y unión.»
+  A3 Parisienne · «20 años cuidando a las familias del Cesar y La Guajira. Gracias por su confianza.»
+  A4 Cinzel · «Gracias por confiarnos la salud de su familia. Le deseamos una Navidad llena de bendiciones.»
+  Letras libres (OFL) en `fuente/img/`. Se puede combinar cualquier letra con cualquier mensaje.
