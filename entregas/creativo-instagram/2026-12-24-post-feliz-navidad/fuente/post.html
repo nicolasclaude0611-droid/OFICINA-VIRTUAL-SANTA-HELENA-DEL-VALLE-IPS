@@ -1,34 +1,58 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><title>¡Feliz Navidad! · post 24 dic</title>
-<!-- post.html?img=img/xxx.png&modo=libre|marco · 1080 × 1350 · colores del manual · todo en Eras Bold ITC -->
+<html lang="es"><head><meta charset="utf-8"><title>¡Feliz Navidad! · post 24 dic · v2</title>
+<!-- v2 (pedido de Nicolas: más elaborado y otra letra en el título). post.html?img=img/arbol-margarita.png -->
 <style>
+@font-face{font-family:"Lobster";src:url(img/lobster.woff2) format("woff2")}
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:#888}
 #pz{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:"Eras Bold ITC",sans-serif;color:#fff;
- background:radial-gradient(circle at 50% 46%,#1A7FCB 0%,#0B5FB8 42%,#004BAD 80%)}
+ background:radial-gradient(ellipse at 55% 52%,#2A8FD6 0%,#0E62BA 38%,#004BAD 66%,#062F73 100%)}
 .capa{position:absolute;inset:0}
-h1{position:absolute;left:0;right:0;top:70px;text-align:center;font-size:112px;line-height:1;color:#FFF212;font-weight:400;text-shadow:0 6px 0 rgba(10,34,51,.28)}
-.heroe{position:absolute;left:50%;transform:translateX(-50%)}
-.marco{border-radius:44px;overflow:hidden;border:10px solid #fff;box-shadow:0 14px 0 #FFCC29}
-.marco img{display:block;width:100%;height:100%;object-fit:cover}
-.linea{position:absolute;left:90px;right:90px;text-align:center;font-size:44px;line-height:1.2}
-.linea b{font-weight:400;color:#FFF212}
-.logo{position:absolute;left:50%;transform:translateX(-50%);bottom:34px;width:250px}
+.marca{position:absolute;opacity:.045;width:700px;left:-230px;top:330px}
+h1{position:absolute;left:0;right:0;top:168px;text-align:center;font-family:"Lobster";font-weight:400;font-size:140px;line-height:1;
+ color:#FFF212;text-shadow:0 6px 0 #C79A00,0 12px 24px rgba(6,47,115,.55)}
+.pre{position:absolute;left:0;right:0;top:134px;text-align:center;font-size:26px;letter-spacing:.12em;color:#fff;text-transform:uppercase}
+.heroe{position:absolute;left:50%;top:345px;height:690px;transform:translateX(calc(-50% - 28px));filter:drop-shadow(0 18px 18px rgba(6,47,115,.35))}
+.cinta{position:absolute;left:110px;right:110px;top:1040px;background:#fff;color:#0A2233;border-radius:26px;padding:22px 34px;text-align:center;
+ font-size:38px;line-height:1.2;box-shadow:0 9px 0 #FFCC29}
+.cinta b{font-weight:400;color:#004BAD}
+.logo{position:absolute;left:50%;transform:translateX(-50%);bottom:28px;width:230px}
 </style></head><body>
 <section id="pz"></section>
 <script>
-const q=new URLSearchParams(location.search),IMG=q.get('img')||'img/helenita-navidad.png',MODO=q.get('modo')||'libre';
-const W=1080,H=1350;let seed=11;const r=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
-let s=`<svg class="capa" viewBox="0 0 ${W} ${H}">`;
-for(let i=0;i<120;i++){const x=r()*W,y=r()*H,R=[2,2,3,3,4,5][Math.floor(r()*6)];s+=`<circle cx="${x}" cy="${y}" r="${R}" fill="#fff" opacity="${(.2+r()*.45).toFixed(2)}"/>`}
-const est=(x,y,k,o=.9)=>`<path transform="translate(${x} ${y}) scale(${k})" d="M0,-20 L5,-6 20,-6 8,3 12,18 0,9 -12,18 -8,3 -20,-6 -5,-6Z" fill="#FFF212" opacity="${o}"/>`;
-s+=est(60,250,.8)+est(1020,260,.8)+est(70,700,.6,.7)+est(1010,640,.7,.7)+est(150,1060,.5,.6)+est(940,1080,.55,.6);
+const IMG=new URLSearchParams(location.search).get('img')||'img/arbol-margarita.png';
+const W=1080,H=1350;let seed=5;const r=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+let s=`<svg class="capa" viewBox="0 0 ${W} ${H}"><defs>
+ <radialGradient id="glow"><stop offset="0" stop-color="#FFF212" stop-opacity=".55"/><stop offset=".45" stop-color="#FFCC29" stop-opacity=".18"/><stop offset="1" stop-color="#FFCC29" stop-opacity="0"/></radialGradient>
+ <radialGradient id="bok"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="nieve" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#D6ECF8"/></linearGradient></defs>`;
+// resplandor detrás del árbol y rayos
+s+=`<circle cx="575" cy="560" r="430" fill="url(#glow)"/>`;
+for(let i=0;i<16;i++){const a=i*Math.PI/8+.1;s+=`<path d="M575 560 L${575+Math.cos(a-.05)*620} ${560+Math.sin(a-.05)*620} L${575+Math.cos(a+.05)*620} ${560+Math.sin(a+.05)*620}Z" fill="#FFF212" opacity=".045"/>`}
+// bokeh
+for(let i=0;i<26;i++){const x=r()*W,y=230+r()*820,R=10+r()*34;s+=`<circle cx="${x}" cy="${y}" r="${R}" fill="url(#bok)" opacity="${(.25+r()*.4).toFixed(2)}"/>`}
+// nieve que cae
+for(let i=0;i<140;i++){const x=r()*W,y=r()*H,R=[1.5,2,2.5,3,4][Math.floor(r()*5)];s+=`<circle cx="${x}" cy="${y}" r="${R}" fill="#fff" opacity="${(.25+r()*.5).toFixed(2)}"/>`}
+// copos
+const copo=(x,y,k,o)=>{let p='';for(let j=0;j<6;j++){const a=j*60;p+=`<g transform="rotate(${a})"><line x1="0" y1="0" x2="0" y2="-20" /><line x1="0" y1="-12" x2="-6" y2="-18"/><line x1="0" y1="-12" x2="6" y2="-18"/></g>`}return `<g transform="translate(${x} ${y}) scale(${k})" stroke="#fff" stroke-width="2.6" stroke-linecap="round" opacity="${o}">${p}</g>`};
+s+=copo(110,420,1.6,.55)+copo(960,470,1.3,.5)+copo(80,860,1.1,.45)+copo(1000,840,1.5,.5)+copo(190,640,.8,.4)+copo(900,660,.8,.4);
+// guirnalda de luces arriba
+s+=`<path d="M-10 40 Q270 110 540 52 Q810 -6 1090 64" stroke="#0A2233" stroke-width="3" fill="none" opacity=".7"/>`;
+const pts=[[40,52],[130,72],[220,86],[310,88],[400,76],[490,60],[580,48],[670,40],[760,40],[850,44],[940,52],[1030,60]];
+const cs=['#FFF212','#fff','#FFCC29','#1894D1'];
+pts.forEach(([x,y],k)=>{const c=cs[k%4];s+=`<circle cx="${x}" cy="${y+16}" r="22" fill="${c}" opacity=".25"/><rect x="${x-5}" y="${y-2}" width="10" height="9" rx="2" fill="#0A2233"/><ellipse cx="${x}" cy="${y+16}" rx="8" ry="11" fill="${c}"/>`});
+// esferas colgantes
+const esf=(x,len,R,c,b)=>`<line x1="${x}" y1="0" x2="${x}" y2="${len}" stroke="#FFCC29" stroke-width="2.5"/><rect x="${x-R*.32}" y="${len-4}" width="${R*.64}" height="11" rx="3" fill="#FFCC29"/><circle cx="${x}" cy="${len+R+5}" r="${R}" fill="${c}"/><path d="M${x-R*.8} ${len+R+5} Q${x} ${len+R*1.3+5} ${x+R*.8} ${len+R+5}" stroke="${b}" stroke-width="4" fill="none" opacity=".8"/><circle cx="${x-R*.35}" cy="${len+R*.6+5}" r="${R*.25}" fill="#fff" opacity=".6"/>`;
+s+=esf(46,110,26,'#FFF212','#FFCC29')+esf(1034,120,26,'#1894D1','#fff');
+// suelo de nieve
+s+=`<path d="M0 985 Q240 930 540 960 Q820 990 1080 940 L1080 1128 Q810 1160 540 1140 Q270 1120 0 1150Z" fill="url(#nieve)" opacity=".96"/>`;
+s+=`<path d="M0 1010 Q300 975 560 995 Q830 1015 1080 985" stroke="#BFE0F4" stroke-width="5" fill="none"/>`;
+
 s+=`</svg>`;
-let h=s+`<h1>¡Feliz Navidad!</h1>`;
-h+=MODO==='marco'
- ?`<div class="heroe marco" style="top:215px;width:800px;height:780px"><img src="${IMG}"></div>`
- :`<img class="heroe" src="${IMG}" style="top:210px;height:790px;transform:translateX(calc(-50% - 30px))">`;
-h+=`<p class="linea" style="top:1022px">Gracias por dejarnos cuidar de su familia <b>durante 20 años.</b></p>`;
+let h=`<img class="marca" src="img/icono-margarita-con-S-transparente.png">`+s;
+h+=`<p class="pre">Santa Helena del Valle IPS le desea una</p><h1>¡Feliz Navidad!</h1>`;
+h+=`<img class="heroe" src="${IMG}">`;
+h+=`<div class="cinta">Gracias por dejarnos cuidar de su familia <b>durante 20 años.</b></div>`;
 h+=`<img class="logo" src="img/logo-con-lema-transparente.png">`;
 document.getElementById('pz').innerHTML=h;
 </script></body></html>
