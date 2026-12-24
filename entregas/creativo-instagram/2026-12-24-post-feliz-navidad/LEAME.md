@@ -9,3 +9,6 @@ Pedido de JARVIS para Nicolas: 1080 × 1350, colores del manual, todo en Eras Bo
 - 24 dic, v2 (Nicolas: «muy simple» y no le gustó la letra del título): título en Lobster (la letra navideña de la Vacunatón aprobada),
   frase «Santa Helena del Valle IPS le desea una», guirnalda de luces, esferas colgantes, resplandor detrás del árbol,
   copos, suelo de nieve y la frase de los 20 años en una tarjeta blanca. La v1 queda en `post-v1.jpg` y `fuente/post-v1.html`.
+- 24 dic, v3 (Nicolas: «diseño nuevo, idea nueva»): «ventana navideña». Arco con borde dorado, cuentas de luces y moño;
+  dentro, cielo de invierno con nieve y Helenita con el árbol. Título «Feliz» en Great Vibes (blanco) + «Navidad» en
+  Playfair Display cursiva (amarillo); ambas letras son libres (OFL), van en `fuente/img/`. v2 en `post-v2.jpg` / `fuente/post-v2.html`.
