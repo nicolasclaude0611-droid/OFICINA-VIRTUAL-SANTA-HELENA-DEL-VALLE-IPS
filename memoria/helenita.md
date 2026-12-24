@@ -93,3 +93,8 @@ Actualizado: 2026-12-11. Leer después de `agentes/helenita.md`. Lo detallado de
 - El scratchpad y las instalaciones se borran entre contenedores: reinstalar OpenCV y volver a clonar el repo de
   la web si hace falta. Los scripts útiles están en `marca/helenita/tools/` (keyer.py, gorro.py, base-gorro.py).
 - Las URLs firmadas de ElevenLabs vencen: descargar apenas termine la generación.
+
+## 14 al 24-dic-2026
+- 14-dic: estimé precios de boca sincronizada para el reel de la pólvora (tabla en RECETA-ELEVENLABS.md). Nicolas no ha dicho «sí» a las pruebas de 5 s (Sync v2 Pro / HeyGen Turbo).
+- 24-dic: imagen de Navidad «Helenita pone la margarita en el árbol» (GPT Image 2.5, 370 créditos, flujo `70zzXtd0TkEKOSOr8Y9k`). APROBADA. Entregada al Creativo Instagram y subida al Drive: 05 Helenita / 2026-12 Diciembre / 2026-12-24 Navidad Helenita árbol margarita.
+- Aprendido: con referencias, GPT Image cuesta más que sin ellas (estimó 740, cobró 370). Optimizar los PNG sin pérdida (PIL optimize=True) para que bajen de 3 MB y se puedan subir al Drive.
