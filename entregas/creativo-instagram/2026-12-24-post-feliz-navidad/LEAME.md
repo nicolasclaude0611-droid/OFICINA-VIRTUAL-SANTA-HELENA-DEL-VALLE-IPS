@@ -12,3 +12,6 @@ Pedido de JARVIS para Nicolas: 1080 × 1350, colores del manual, todo en Eras Bo
 - 24 dic, v3 (Nicolas: «diseño nuevo, idea nueva»): «ventana navideña». Arco con borde dorado, cuentas de luces y moño;
   dentro, cielo de invierno con nieve y Helenita con el árbol. Título «Feliz» en Great Vibes (blanco) + «Navidad» en
   Playfair Display cursiva (amarillo); ambas letras son libres (OFL), van en `fuente/img/`. v2 en `post-v2.jpg` / `fuente/post-v2.html`.
+- v3 «ventana» no le gustó. Nicolas eligió la idea «tarjeta elegante» y pidió varias versiones (`fuente/tarjeta.html?v=A|B|C`,
+  `node fuente/capturar-tarjeta.js`): A asimétrica (título Playfair a la izquierda), B centrada con marco doble y letra
+  manuscrita (Great Vibes), C título en Eras espaciado y franja azul abajo. Fondo blanco, detalles dorados finos.
