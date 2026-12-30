@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>¡Feliz 2027! · post 31 dic</title>
+<!-- Mismo estilo del post de Navidad que eligió Nicolas (v2/v4), adaptado a Año Nuevo. Sin pólvora (campaña «Celebre sin pólvora»).
+     post.html?img=img/xxx.png · título en Lobster, resto en Eras -->
+<style>
+@font-face{font-family:"Lobster";src:url(img/lobster.woff2) format("woff2")}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#888}
+#pz{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:"Eras Bold ITC",sans-serif;color:#fff;
+ background:radial-gradient(ellipse at 50% 50%,#2A8FD6 0%,#0E62BA 38%,#004BAD 66%,#062F73 100%)}
+.capa{position:absolute;inset:0}
+.marca{position:absolute;opacity:.045;width:700px;right:-230px;top:300px}
+h1{position:absolute;left:0;right:0;top:92px;text-align:center;font-family:"Lobster";font-weight:400;font-size:170px;line-height:1;
+ color:#FFF212;text-shadow:0 7px 0 #C79A00,0 14px 26px rgba(6,47,115,.55)}
+.heroe{position:absolute;left:50%;top:330px;height:640px;transform:translateX(-50%);filter:drop-shadow(0 18px 18px rgba(6,47,115,.35))}
+.cinta{position:absolute;left:110px;right:110px;top:1000px;background:#fff;color:#0A2233;border-radius:26px;padding:22px 30px;text-align:center;
+ font-size:35px;line-height:1.25;box-shadow:0 9px 0 #FFCC29}
+.cinta b{font-weight:400;color:#004BAD}
+.logo{position:absolute;left:50%;transform:translateX(-50%);bottom:22px;width:205px}
+</style></head><body>
+<section id="pz"></section>
+<script>
+const IMG=new URLSearchParams(location.search).get('img')||'img/helenita-navidad.png';
+const W=1080,H=1350;let seed=9;const r=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+let s=`<svg class="capa" viewBox="0 0 ${W} ${H}"><defs>
+ <radialGradient id="glow"><stop offset="0" stop-color="#FFF212" stop-opacity=".5"/><stop offset=".45" stop-color="#FFCC29" stop-opacity=".16"/><stop offset="1" stop-color="#FFCC29" stop-opacity="0"/></radialGradient>
+ <radialGradient id="bok"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>`;
+s+=`<circle cx="540" cy="640" r="440" fill="url(#glow)"/>`;
+for(let i=0;i<16;i++){const a=i*Math.PI/8+.1;s+=`<path d="M540 640 L${540+Math.cos(a-.05)*640} ${640+Math.sin(a-.05)*640} L${540+Math.cos(a+.05)*640} ${640+Math.sin(a+.05)*640}Z" fill="#FFF212" opacity=".045"/>`}
+for(let i=0;i<24;i++){const x=r()*W,y=260+r()*760,R=10+r()*32;s+=`<circle cx="${x}" cy="${y}" r="${R}" fill="url(#bok)" opacity="${(.25+r()*.4).toFixed(2)}"/>`}
+// confeti y destellos (sin pólvora)
+const cols=['#FFF212','#FFCC29','#fff','#1894D1'];
+for(let i=0;i<90;i++){const x=r()*W,y=r()*H,c=cols[i%4],rot=Math.floor(r()*180),k=r();
+ s+=k<.5?`<rect x="${x}" y="${y}" width="${8+r()*8}" height="${4+r()*4}" rx="2" fill="${c}" opacity="${(.55+r()*.45).toFixed(2)}" transform="rotate(${rot} ${x} ${y})"/>`
+        :`<circle cx="${x}" cy="${y}" r="${2+r()*3.5}" fill="${c}" opacity="${(.5+r()*.5).toFixed(2)}"/>`}
+const ser=(x,y,c,k=1,rot=0)=>`<path transform="translate(${x} ${y}) rotate(${rot}) scale(${k})" d="M0 0 C20 -24 40 24 60 0 S100 -24 120 0 S160 24 180 0" stroke="${c}" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+s+=ser(30,300,'#FFF212',.9,-20)+ser(880,330,'#1894D1',.9,25)+ser(40,880,'#fff',.8,15)+ser(890,860,'#FFCC29',.85,-15)+ser(70,60,'#1894D1',.7,10)+ser(860,50,'#FFF212',.7,-8);
+const est=(x,y,k,o=1)=>`<path transform="translate(${x} ${y}) scale(${k})" d="M0,-20 L4,-4 20,0 4,4 0,20 -4,4 -20,0 -4,-4Z" fill="#FFF212" opacity="${o}"/>`;
+s+=est(120,470,1.3)+est(960,520,1.1)+est(170,760,.8,.8)+est(920,720,.9,.8)+est(60,200,.7,.8)+est(1020,230,.7,.8);
+s+=`</svg>`;
+let h=`<img class="marca" src="img/icono-margarita-con-S-transparente.png">`+s;
+h+=`<h1>¡Feliz 2027!</h1>`;
+h+=`<img class="heroe" src="${IMG}">`;
+h+=`<div class="cinta">Gracias por confiarnos su salud <b>en este 2026.</b><br>Seguimos cuidando de su familia<br>en el Cesar y La Guajira.</div>`;
+h+=`<img class="logo" src="img/logo-con-lema-transparente.png">`;
+document.getElementById('pz').innerHTML=h;
+</script></body></html>
