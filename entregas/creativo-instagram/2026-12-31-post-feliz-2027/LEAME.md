@@ -1,6 +1,7 @@
 # Post ¡Feliz 2027! (31 dic 2026) · PLANTILLA, espera imagen
 
 Pedido de JARVIS para Nicolas. 1080 × 1350, colores del manual. Mismo estilo del post de Navidad que eligió Nicolas
+- v2 (30 dic): Nicolas dijo que la v1 se veía «económica». Ahora: azul profundo, dorado fino, marco doble, título «Feliz» (Great Vibes) + «Año Nuevo» (Cormorant) en dorado, texto a la izquierda y Helenita a la derecha. v1 en `plantilla-v1.png` y `fuente/post-v1.html`.
 (fondo azul con resplandor, título en Lobster porque no le gustó el título en Eras, tarjeta blanca y logo con lema).
 Confeti y serpentinas, **sin fuegos artificiales** (campaña «Celebre sin pólvora»). Sin horarios.
 - Falta la imagen de Helenita con el «2027» (Agente Helenita). `plantilla.png` usa una Helenita de relleno.
