@@ -1,41 +1,31 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><title>Gracias 2026 · post 31 dic · v2</title>
-<!-- v2: fondo blanco para que no se parezca al de Año Nuevo (azul). Dos tarjetas: pacientes y colaboradores. -->
+<html lang="es"><head><meta charset="utf-8"><title>Gracias 2026 · post 31 dic · v3</title>
+<!-- v3 «carta» (v2 se veía «muy IA»): hoja de papel con una nota de agradecimiento, sin tarjetas ni íconos. -->
 <style>
-@font-face{font-family:"CG";font-style:italic;font-weight:700;src:url(img/cormorant-italic.woff2) format("woff2")}
-@font-face{font-family:"CZ";font-weight:700;src:url(img/cinzel.woff2) format("woff2")}
+@font-face{font-family:"GV";src:url(img/great-vibes.woff2) format("woff2")}
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:#888}
-#pz{position:relative;width:1080px;height:1350px;overflow:hidden;background:#fff;color:#0A2233;font-family:"Eras Demi ITC",sans-serif}
-.capa{position:absolute;inset:0}
-.sup{position:absolute;left:0;right:0;top:140px;text-align:center;font-family:"CZ";font-weight:700;font-size:40px;letter-spacing:.3em;padding-left:.3em;color:#C79A00}
-.tit{position:absolute;left:0;right:0;top:185px;text-align:center;font-family:"CG";font-style:italic;font-weight:700;font-size:250px;line-height:1;color:#004BAD}
-.sub{position:absolute;left:0;right:0;top:460px;text-align:center;font-size:40px;color:#0A2233}
-.cards{position:absolute;left:80px;right:80px;top:560px;display:grid;grid-template-columns:1fr 1fr;gap:32px}
-.card{background:#004BAD;color:#fff;border-radius:30px;padding:40px 34px 44px;text-align:center;box-shadow:0 10px 0 #FFCC29}
-.card .ic{width:110px;height:110px;border-radius:50%;background:#fff;margin:0 auto;display:flex;align-items:center;justify-content:center}
-.card h3{font-family:"Eras Bold ITC";font-weight:400;font-size:40px;color:#FFF212;margin-top:24px;line-height:1.1}
-.card p{font-size:33px;line-height:1.3;margin-top:14px}
-.fin{position:absolute;left:0;right:0;top:1050px;text-align:center;font-family:"Eras Bold ITC";font-size:40px;color:#004BAD}
-.logo{position:absolute;left:50%;transform:translateX(-50%);bottom:72px;width:230px}
+#pz{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:"Eras Demi ITC",sans-serif;
+ background:linear-gradient(160deg,#004BAD 0%,#0B5FB8 50%,#1679C6 100%)}
+.hoja{position:absolute;left:110px;top:150px;width:860px;height:860px;background:#FFFDF7;transform:rotate(-2.2deg);
+ box-shadow:0 30px 50px rgba(2,30,85,.45),0 2px 0 rgba(0,0,0,.05);border-radius:6px;padding:90px 90px 0 96px;color:#0A2233}
+.hoja::after{content:"";position:absolute;left:66px;top:0;bottom:0;width:2px;background:rgba(217,174,30,.55)}
+.g{position:relative;font-family:"GV";font-size:190px;line-height:.9;color:#004BAD;margin-left:-10px}
+.t{position:relative;font-size:37px;line-height:66px;margin-top:40px;background:repeating-linear-gradient(180deg,transparent 0 58px,rgba(24,148,209,.22) 58px 60px,transparent 60px 66px);margin-right:-30px}
+.t b{font-family:"Eras Bold ITC";font-weight:400;color:#004BAD}
+.firma{position:relative;margin-top:26px;font-family:"GV";font-size:58px;color:#1894D1;text-align:right;white-space:nowrap}
+.cinta{position:absolute;width:190px;height:54px;background:rgba(255,242,18,.75);top:126px;left:440px;transform:rotate(3deg);box-shadow:0 3px 6px rgba(0,0,0,.12)}
+.logo{position:absolute;left:50%;transform:translateX(-50%);bottom:46px;width:240px}
 </style></head><body>
-<section id="pz"></section>
-<script>
-const W=1080,H=1350,ORO='#D9AE1E';let seed=7;const r=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
-const est=(x,y,k,c=ORO)=>`<path transform="translate(${x} ${y}) scale(${k})" d="M0,-20 L3,-3 20,0 3,3 0,20 -3,3 -20,0 -3,-3Z" fill="${c}"/>`;
-let s=`<svg class="capa" viewBox="0 0 ${W} ${H}"><circle cx="-60" cy="140" r="260" fill="#EAF5FC"/><circle cx="1140" cy="1240" r="300" fill="#EAF5FC"/>`;
-for(let i=0;i<34;i++)s+=`<circle cx="${r()*W}" cy="${r()*H}" r="${1.5+r()*2.5}" fill="${['#1894D1',ORO,'#BFE0F4'][i%3]}" opacity="${(.4+r()*.4).toFixed(2)}"/>`;
-s+=est(170,330,.9)+est(910,320,.8)+est(130,1060,.6)+est(950,1050,.6,'#FFCC29');
-s+=`<rect x="34" y="34" width="${W-68}" height="${H-68}" fill="none" stroke="${ORO}" stroke-width="3"/><rect x="46" y="46" width="${W-92}" height="${H-92}" fill="none" stroke="${ORO}" stroke-width="1.2"/>
- <line x1="330" y1="1020" x2="510" y2="1020" stroke="${ORO}" stroke-width="2"/>${est(540,1020,.5)}<line x1="570" y1="1020" x2="750" y2="1020" stroke="${ORO}" stroke-width="2"/></svg>`;
-const S='stroke="#004BAD" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"';
-const corazon=`<svg width="64" height="64" viewBox="0 0 48 48" ${S}><path d="M24 41S6 30 6 17a9 9 0 0 1 18-3 9 9 0 0 1 18 3c0 13-18 24-18 24z"/><path d="M14 22h6l3-5 4 9 3-4h4"/></svg>`;
-const equipo=`<svg width="66" height="66" viewBox="0 0 48 48" ${S}><circle cx="16" cy="13" r="6"/><circle cx="33" cy="13" r="6"/><path d="M4 40c0-8 5-14 12-14s12 6 12 14"/><path d="M22 40c0-8 4-14 11-14s11 6 11 14"/></svg>`;
-let h=s+`<p class="sup">ESTE 2026</p><p class="tit">Gracias</p><p class="sub">a quienes hacen posible nuestro compromiso</p>
-<div class="cards">
- <div class="card"><div class="ic">${corazon}</div><h3>A nuestros pacientes</h3><p>por confiarnos su salud y la de su familia.</p></div>
- <div class="card"><div class="ic">${equipo}</div><h3>A nuestros colaboradores</h3><p>por cuidar cada día con vocación y compromiso.</p></div></div>
-<p class="fin">Juntos hicimos posible este año.</p>
-<img class="logo" src="img/logo-con-lema-transparente.png">`;
-document.getElementById('pz').innerHTML=h;
-</script></body></html>
+<section id="pz">
+ <div class="hoja">
+  <p class="g">Gracias,</p>
+  <p class="t">a nuestros <b>pacientes</b>, por confiarnos su salud y la de su familia.<br>
+  A nuestros <b>colaboradores</b>, por cuidar cada día con vocación y compromiso.<br>
+  Este 2026 fue posible<br>gracias a ustedes.</p>
+  <p class="firma">Santa Helena del Valle IPS</p>
+ </div>
+ <div class="cinta"></div>
+ <img class="logo" src="img/logo-con-lema-transparente.png">
+</section>
+</body></html>
