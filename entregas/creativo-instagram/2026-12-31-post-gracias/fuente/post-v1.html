@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Gracias 2026 · post 31 dic</title>
+<!-- v4: cartel sobrio y adulto (v3 «infantil»). 2027 dorado metálico en Cinzel, sin globos, sin tarjeta, marco fino. -->
+<style>
+@font-face{font-family:"CZ";font-weight:700;src:url(img/cinzel.woff2) format("woff2")}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#888}
+#pz{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:"Eras Demi ITC",sans-serif;color:#fff;
+ background:radial-gradient(ellipse at 50% 34%,#0D4FA3 0%,#06357F 38%,#03215C 72%,#021645 100%)}
+.capa{position:absolute;inset:0}
+.oro{background:linear-gradient(180deg,#FFF7C9 0%,#F5D774 22%,#D4A537 48%,#F7E08A 62%,#B8862A 85%,#E9C766 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sup{position:absolute;left:0;right:0;top:270px;text-align:center;font-family:"CZ";font-weight:700;font-size:62px;letter-spacing:.24em;color:#fff;padding-left:.24em}
+.num{position:absolute;left:0;right:0;top:345px;text-align:center;font-family:"CZ";font-weight:700;font-size:178px;line-height:1;letter-spacing:.04em;padding:30px 0 10px;filter:drop-shadow(0 6px 0 rgba(2,22,69,.7)) drop-shadow(0 0 30px rgba(245,215,116,.25))}
+.heroe{position:absolute;left:50%;top:455px;height:590px;transform:translateX(-50%);filter:drop-shadow(0 14px 18px rgba(2,22,69,.55))}
+.sub{position:absolute;left:0;right:0;top:590px;text-align:center;font-family:"Eras Bold ITC";font-size:44px;color:#fff}
+.msg{position:absolute;left:70px;right:70px;top:790px;text-align:center;font-size:36px;line-height:1.35;color:#EAF5FC}
+.msg b{font-family:"Eras Bold ITC";font-weight:400;color:#F5D774}
+.logo{position:absolute;left:50%;transform:translateX(-50%);bottom:70px;width:230px}
+</style></head><body>
+<section id="pz"></section>
+<script>
+const IMG=new URLSearchParams(location.search).get('img')||'img/helenita-navidad.png';
+const W=1080,H=1350,ORO='#D4A537';let seed=17;const r=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+let s=`<svg class="capa" viewBox="0 0 ${W} ${H}"><defs><filter id="bl"><feGaussianBlur stdDeviation="7"/></filter>
+ <radialGradient id="hal"><stop offset="0" stop-color="#F5D774" stop-opacity=".22"/><stop offset="1" stop-color="#F5D774" stop-opacity="0"/></radialGradient></defs>
+ <ellipse cx="540" cy="530" rx="480" ry="300" fill="url(#hal)"/>`;
+for(let i=0;i<26;i++){const x=r()*W,y=r()*H,R=8+r()*26;s+=`<circle cx="${x}" cy="${y}" r="${R}" fill="#F5D774" opacity="${(.06+r()*.14).toFixed(2)}" filter="url(#bl)"/>`}
+for(let i=0;i<70;i++)s+=`<circle cx="${r()*W}" cy="${r()*H}" r="${.6+r()*1.6}" fill="#FFF7C9" opacity="${(.3+r()*.5).toFixed(2)}"/>`;
+const est=(x,y,k,o=1)=>`<path transform="translate(${x} ${y}) scale(${k})" d="M0,-20 L2.5,-2.5 20,0 2.5,2.5 0,20 -2.5,2.5 -20,0 -2.5,-2.5Z" fill="#F5D774" opacity="${o}"/>`;
+for(let i=0;i<70;i++){const x=r()*W,y=r()*H,c=['#F5D774','#E9C766','#FFF7C9','#B8862A'][i%4];if((x>110&&x<970&&y>780&&y<1040)||(x>90&&x<990&&y>260&&y<660))continue;s+=`<rect x="${x}" y="${y}" width="${3+r()*4}" height="${10+r()*12}" rx="1.5" fill="${c}" opacity="${(.35+r()*.5).toFixed(2)}" transform="rotate(${Math.floor(r()*180)} ${x} ${y})"/>`}
+s+=est(150,250,.9)+est(935,240,.8)+est(170,1000,.6,.7)+est(910,1010,.7,.7);
+s+=`<rect x="36" y="36" width="${W-72}" height="${H-72}" fill="none" stroke="${ORO}" stroke-width="2" opacity=".9"/><rect x="48" y="48" width="${W-96}" height="${H-96}" fill="none" stroke="${ORO}" stroke-width=".8" opacity=".6"/>
+ <line x1="130" y1="302" x2="205" y2="302" stroke="${ORO}" stroke-width="1.5"/><line x1="875" y1="302" x2="950" y2="302" stroke="${ORO}" stroke-width="1.5"/>
+ <line x1="300" y1="735" x2="510" y2="735" stroke="${ORO}" stroke-width="1.5"/>${est(540,735,.55)}<line x1="570" y1="735" x2="780" y2="735" stroke="${ORO}" stroke-width="1.5"/></svg>`;
+let h=s+`<p class="sup">ESTE 2026</p><p class="num oro">GRACIAS</p><p class="sub">a nuestros pacientes y colaboradores</p>`;
+h+=`<p class="msg"><b>A ustedes, pacientes,</b> por confiarnos su salud.<br><b>A ustedes, colaboradores,</b> por cuidar cada día<br>con vocación y compromiso.<br>Juntos hicimos posible este año.</p>`;
+h+=`<img class="logo" src="img/logo-con-lema-transparente.png">`;
+document.getElementById('pz').innerHTML=h;
+</script></body></html>
